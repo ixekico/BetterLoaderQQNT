@@ -1,0 +1,72 @@
+--- a/main.js
++++ b/main.js
+@@ -123,7 +123,7 @@
+     return videoServer
+       .startServer()
+       .then((port) => {
+-        return `http://localhost:${port}/${path.basename(src)}`;
++        return `http://127.0.0.1:${port}${videoServer.route}`;
+       })
+       .catch((err) => {
+         output("Start video server errror,", err);
+--- a/rangesServer.js
++++ b/rangesServer.js
+@@ -2,7 +2,7 @@
+ // 该模块修改自：https://www.codeproject.com/Articles/813480/HTTP-Partial-Content-In-Node-js
+ // 初始化需要的对象
+ const http = require("http");
+-const net = require("net");
++const { randomUUID } = require("node:crypto");
+ const fs = require("fs");
+ const { extname } = require("path");
+ 
+@@ -18,29 +18,20 @@
+   }
+   setFilePath(path) {
+     this.filePath = path;
++    this.route = "/" + randomUUID();
+   }
+   startServer() {
+-    return new Promise((res, rej) => {
+-      if (this.filePath) {
+-        if (this.server.listening) {
+-          res(this.server.address().port);
+-        } else {
+-          this.port = (() => {
+-            const server = net.createServer();
+-            server.listen(0);
+-            const { port } = server.address();
+-            server.close();
+-            return port;
+-          })();
+-          this.server.on("listening", () => {
+-            res(this.server.address().port);
+-          });
+-          this.server.listen(this.port);
+-        }
+-      } else {
+-        rej("没有提供文件地址");
+-      }
+-    });
++    if (!this.filePath) return Promise.reject(new Error("请选择背景媒体"));
++    if (this.starting) return this.starting;
++    if (this.server.listening) return Promise.resolve(this.server.address().port);
++    this.starting = new Promise((resolve, reject) => {
++      const onError = error => { this.server.off("listening", onReady); reject(error); };
++      const onReady = () => { this.server.off("error", onError); resolve(this.server.address().port); };
++      this.server.once("error", onError);
++      this.server.once("listening", onReady);
++      this.server.listen(0, "127.0.0.1");
++    }).finally(() => { this.starting = null; });
++    return this.starting;
+   }
+   stopServer() {
+     if (this.server.listening) {
+@@ -48,6 +39,7 @@
+     }
+   }
+   httpListener(request, response) {
++    if (!this.route || request.url !== this.route) { response.writeHead(404).end(); return; }
+     // 仅响应 GET 请求
+     if (request.method != "GET") {
+       this.sendResponse(response, 405, { Allow: "GET" }, null);

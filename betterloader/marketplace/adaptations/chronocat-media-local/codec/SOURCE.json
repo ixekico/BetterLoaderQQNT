@@ -1,0 +1,8 @@
+{
+  "package": "silk-wasm",
+  "version": "3.7.1",
+  "tarball": "https://registry.npmjs.org/silk-wasm/-/silk-wasm-3.7.1.tgz",
+  "integrity": "sha512-mXPwLRtZxrYV3TZx41jMAeKc80wvmyrcXIcs8HctFxK15Ahz2OJQENYhNgEPeCEOdI6Mbx1NxQsqxzwc3DKerw==",
+  "source": "https://github.com/idranme/silk-wasm/tree/v3.7.1",
+  "sdkNotice": "https://raw.githubusercontent.com/idranme/silk-wasm/v3.7.1/binding/libSilkCodec/silk/src/SILK_SDK_SRC_ARM_v1.0.9/interface/SKP_Silk_SDK_API.h"
+}

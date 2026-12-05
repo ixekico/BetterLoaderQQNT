@@ -1,0 +1,132 @@
+{
+  "lite_tools": {
+    "version": "2.33.14",
+    "files": {
+      "src/render_modules/options.js": {
+        "bytes": 10463,
+        "sha256": "e01abafdf827446a534c1a4faa480a64ea0199ba5c44fa94ddeae4c4a3092323"
+      },
+      "src/renderer.js": {
+        "bytes": 1986,
+        "sha256": "d975b70f75d20a54f7340b7eb01589baf673cc1e331832759ce0019fdf61e3f3"
+      },
+      "src/render_modules/addOptionLi.js": {
+        "bytes": 1373,
+        "sha256": "e2d05c472f9e743ff5c58ddeaaec20c9918ce9cb92a689811697e38121f28a6f"
+      },
+      "src/render_modules/addSwitchEventlistener.js": {
+        "bytes": 1321,
+        "sha256": "ef93985ea0e43d5ec5573f83277bca92d627198d658c47af7f4647f4f47ce7b0"
+      },
+      "src/render_modules/tailList.js": {
+        "bytes": 4617,
+        "sha256": "81b971fb3e40deec5f716095cda1015aba61030dee7cfa4bded61f93333ae158"
+      },
+      "src/pages/configView.js": {
+        "bytes": 31452,
+        "sha256": "7badca2e05dca6408634a4453b540dc597e492c704a2818dfa7a969b17656f29"
+      },
+      "src/main_modules/config.js": {
+        "bytes": 4085,
+        "sha256": "b099eae2a86fa0b9cf6036b04d2f83c642b2555498203759c73815cf965b8a50"
+      },
+      "dist/main.js": {
+        "bytes": 1147919,
+        "sha256": "9c3069cc898ce689bfbd83b91b5b6b45db0c9140784765348e44283c3bf42fa7"
+      },
+      "src/preload.js": {
+        "bytes": 9312,
+        "sha256": "ddeff685f3de59cbfd550b35fdd0d91a68db9699c5690ac63d2b2b5b584e9a8b"
+      },
+      "src/main_modules/recursiveAssignment.js": {
+        "bytes": 1259,
+        "sha256": "25cdb67464afbb916b6f0e70332db5c7faf4115f400f74e4cce553a74189b4bd"
+      },
+      "src/pages/mainMessage.js": {
+        "bytes": 11793,
+        "sha256": "397f24c798ce7de1e432cc3a2b5e4309f0c2dabec553ed182ee2f510ad9de9c3"
+      },
+      "src/pages/chatMessage.js": {
+        "bytes": 2313,
+        "sha256": "e80f603b5a6b7f0ad0ed138f9f81944422234c62c2a3fd777454ee6e579c8f2d"
+      },
+      "src/main.js": {
+        "bytes": 3913,
+        "sha256": "0fa2f761a2fbfed9580725e64166d4b574b39f75f626cab0c1641ad94d7cbb60"
+      },
+      "src/main_modules/preventEscape.js": {
+        "bytes": 491,
+        "sha256": "d57405079a53f68e6f7d0c4616783a92a67abc1d0fc74aaf649e853b7c41b26c"
+      },
+      "src/render_modules/observerMessageList.js": {
+        "bytes": 26017,
+        "sha256": "097b91917af9ea73c128f3b7c8d949250d3ed243b747900f92c1647d41bb443b"
+      },
+      "src/render_modules/chatMessageList.js": {
+        "bytes": 1197,
+        "sha256": "5a0de4ad58a8b119adffea3dbf8516b6cabf8bf2864d172a9ced9771ff9b5248"
+      }
+    },
+    "assets": {
+      "src/render_modules/betterloader-appearance.mjs": "common/chat-style/toolbox-appearance.mjs",
+      "src/render_modules/toolbox-unread.mjs": "common/chat-style/toolbox-unread.mjs",
+      "src/render_modules/toolbox-list-mount.mjs": "common/chat-style/toolbox-list-mount.mjs",
+      "src/render_modules/toolbox-message-groups.mjs": "common/chat-style/toolbox-message-groups.mjs",
+      "src/render_modules/toolbox-group-avatar.mjs": "common/chat-style/toolbox-group-avatar.mjs"
+    }
+  },
+  "socket_qqnt": {
+    "version": "1.0.1",
+    "files": {
+      "src/renderer.js": {
+        "bytes": 744,
+        "sha256": "5b8e57d768df3edc6cb4d40ec63d63a5f3b91c24891cba45b2ab78253351ece6"
+      }
+    }
+  },
+  "transitio": {
+    "version": "1.1.3",
+    "files": {
+      "renderer.js": {
+        "bytes": 7343,
+        "sha256": "bd3280366fc96591976224b0876a7167d7116bd885c542b95b62d5fd3c76c54c"
+      }
+    }
+  },
+  "auto_format_message": {
+    "version": "0.0.1",
+    "files": {
+      "src/renderer.js": {
+        "bytes": 99,
+        "sha256": "64e96828717e1fb67325041b9ecc17bd622305c9b9fb9dbf96f2f82ff47c6023"
+      }
+    }
+  },
+  "lib_moremenu": {
+    "version": "1.0.0",
+    "files": {
+      "renderer/index.js": {
+        "bytes": 3993,
+        "sha256": "102de5eff6b3726382310585f94411b4d62bb3ec2a0be8a957b18e604e2d6dd4"
+      }
+    }
+  },
+  "merge_messages": {
+    "version": "0.1.0",
+    "files": {
+      "src/renderer.js": {
+        "bytes": 1478,
+        "sha256": "78f34785ad1c918bc1edb8862a99525dc7a5419896084f8e21df7a5d8bfa4e67"
+      }
+    }
+  },
+  "encrypt_chat": {
+    "version": "3.0.0",
+    "files": {
+      "src/utils/SettingListeners.js": {
+        "bytes": 9050,
+        "sha256": "41a5711b16ef00164cc5a5ffa6091797f5b667597fc54f0521066b4ac8bbea7c"
+      }
+    }
+  }
+}

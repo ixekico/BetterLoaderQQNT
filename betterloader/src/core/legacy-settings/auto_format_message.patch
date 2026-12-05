@@ -1,0 +1,15 @@
+Index: src/renderer.js
+===================================================================
+--- src/renderer.js
++++ src/renderer.js
+@@ -1,9 +1,2 @@
+ 
+ 
+-async function onSettingWindowCreated(view) {
+-    return
+-}
+-
+-export {
+-    onSettingWindowCreated
+-}
+\ No newline at end of file

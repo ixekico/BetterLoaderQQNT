@@ -1,0 +1,21 @@
+name: 功能建议
+description: 建议改进 BetterLoaderQQNT 框架、官网或插件商城
+title: "[Feat] "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        插件上架、更新和下架请走 [市场投稿流程](https://github.com/ixekico/BetterLoaderQQNT/blob/HEAD/betterloader/marketplace/README.md)。
+  - type: textarea
+    id: problem
+    attributes:
+      label: 使用场景和当前问题
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 希望如何改进
+    validations:
+      required: true

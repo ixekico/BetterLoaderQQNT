@@ -1,0 +1,24 @@
+{
+  "manifest_version": 4,
+  "type": "extension",
+  "name": "窗口置顶",
+  "slug": "window_on_top",
+  "description": "在标题栏或设置中切换当前窗口置顶，状态保持同步。",
+  "version": "0.2.0-beta.3",
+  "authors": [
+    {
+      "name": "沫烬染",
+      "link": "https://github.com/mo-jinran"
+    }
+  ],
+  "platform": [
+    "win32",
+    "linux",
+    "darwin"
+  ],
+  "injects": {
+    "main": "./main.js",
+    "preload": "./preload.js",
+    "renderer": "./renderer.js"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "manifest_version": 4, "name": "Hello BetterLoader", "slug": "hello_betterloader",
+  "description": "最小插件示例", "version": "1.0.0",
+  "authors": [{ "name": "Example", "link": "" }],
+  "platform": ["win32", "linux", "darwin"], "injects": { "renderer": "./renderer.js" }
+}

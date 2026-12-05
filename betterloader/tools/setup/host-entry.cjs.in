@@ -1,0 +1,12 @@
+const path = require('node:path');
+const { app } = require('electron');
+const { betterloaderHost } = require('./package.json');
+
+const appPath = path.join(process.resourcesPath, 'app');
+app.setAppPath(appPath);
+if (path.basename(process.execPath).toLowerCase() === 'qqex.exe') {
+    require(path.join(appPath, 'application.asar/app_launcher/index.js'));
+} else {
+    if (!process.env.LITELOADERQQNT_PROFILE) process.env.LITELOADERQQNT_PROFILE = betterloaderHost.profile;
+    require(betterloaderHost.framework);
+}

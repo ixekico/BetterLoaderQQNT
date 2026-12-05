@@ -1,0 +1,11 @@
+{
+  "manifest_version": 4,
+  "type": "extension",
+  "name": "Telegram 风格聊天",
+  "slug": "telegram_chat",
+  "description": "合并同一发送者的连续消息，缩短气泡间距，滚动时让头像跟随消息组。",
+  "version": "0.1.0",
+  "authors": [{ "name": "BetterLoaderQQNT" }],
+  "platform": ["win32", "linux", "darwin"],
+  "injects": { "renderer": "./renderer.js" }
+}

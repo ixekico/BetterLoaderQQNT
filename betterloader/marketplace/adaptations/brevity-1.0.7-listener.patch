@@ -1,0 +1,110 @@
+--- a/src/renderer.js
++++ b/src/renderer.js
+@@ -8,7 +8,7 @@
+ if (LiteLoader.os.platform != "darwin") {
+   macOSstyle = ''
+ }
+-const BTN_HTML = `
++const buttonMarkup = () => `
+ <div id="brevityBtn" style="background: transparent;transition: all .3s ease-in-out; ${macOSstyle}" role="button" tabindex="0" aria-label="侧栏收缩">
+   <i class="q-icon " id="brevity-btn-icon" >
+    ${settingsConfig.icon}
+@@ -124,45 +124,59 @@
+ 
+ }
+ 
+-const findFuncMenuInterval = setInterval(() => {
+-  // 获取功能菜单
+-  let areaMenu = document.querySelector('.window-control-area')
+-  if (LiteLoader.os.platform === "darwin") {
+-    areaMenu = document.querySelector('#app')
+-
+-  }
+-  const funcMenu = document.querySelector('.func-menu')
+-  if (areaMenu && funcMenu) {
+-    clearInterval(findFuncMenuInterval)
+-    // 插入按钮
+-    areaMenu.insertAdjacentHTML('afterbegin', BTN_HTML)
+-    // 监听按钮点击
+-    const brevityBtn = document.querySelector('#brevityBtn')
+-    switchStatus(settingsConfig.mini)
+-    brevityBtn.addEventListener('click', () => {
+-
+-      if (isCssSectionExist('BrevityBtn')) {
+-        removeCssSection('BrevityBtn')
+-        document.querySelector('#brevityBtn').style.transform = 'scaleX(1)'
+-        settingsConfig.mini = false
+-      } else {
+-        insertCssSection('BrevityBtn', customCssCode);
+-        document.querySelector('#brevityBtn').style.transform = 'scaleX(-1)'
+-        settingsConfig.mini = true
+-      }
+-      btnBrevity.setSettings(settingsConfig);
+-    })
+-  }
+-  //监听主进程发来的消息
+-  btnBrevity.updateSettings((event, config) => {
+-    settingsConfig.icon = config.icon
+-    const btn = document.querySelector('#brevityBtn')
+-    if (btn) {
+-      btn.innerHTML = `<i class="q-icon " id="brevity-btn-icon" >${config.icon}</div>`
+-    }
+-  });
+-}, 100)
+-
++// The settings subscription belongs to the window, independently of its toolbar.
++btnBrevity.updateSettings((_event, config) => {
++  if (config.icon === settingsConfig.icon) return
++  settingsConfig.icon = config.icon
++  const icon = document.getElementById('brevity-btn-icon')
++  if (icon) icon.innerHTML = config.icon
++})
++
++const barSelector = LiteLoader.os.platform === 'darwin' ? '#app' : '.window-control-area'
++function mountButton() {
++  const areaMenu = document.querySelector(barSelector)
++  if (!areaMenu || !document.querySelector('.func-menu')) return false
++  if (document.getElementById('brevityBtn')) return true
++  // 插入按钮
++  areaMenu.insertAdjacentHTML('afterbegin', buttonMarkup())
++  // 监听按钮点击
++  const brevityBtn = document.querySelector('#brevityBtn')
++  switchStatus(settingsConfig.mini)
++  brevityBtn.addEventListener('click', () => {
++
++    if (isCssSectionExist('BrevityBtn')) {
++      removeCssSection('BrevityBtn')
++      document.querySelector('#brevityBtn').style.transform = 'scaleX(1)'
++      settingsConfig.mini = false
++    } else {
++      insertCssSection('BrevityBtn', customCssCode);
++      document.querySelector('#brevityBtn').style.transform = 'scaleX(-1)'
++      settingsConfig.mini = true
++    }
++    btnBrevity.setSettings(settingsConfig);
++  })
++  return true
++}
++
++if (!mountButton()) {
++  const targets = barSelector + ', .func-menu'
++  const observer = new MutationObserver(records => {
++    for (const record of records) {
++      const candidates = record.type === 'attributes' ? [record.target] : record.addedNodes
++      for (const node of candidates) {
++        if (node.nodeType !== Node.ELEMENT_NODE) continue
++        if (node.matches(targets) || (record.type === 'childList' && node.childElementCount && node.querySelector(targets))) {
++          if (mountButton()) observer.disconnect()
++          return
++        }
++      }
++    }
++  })
++  observer.observe(document, {
++    childList: true, subtree: true, attributes: true,
++    attributeFilter: LiteLoader.os.platform === 'darwin' ? ['class', 'id'] : ['class']
++  })
++}
+ 
+ // 打开设置界面时触发
+ export const onSettingWindowCreated = async view => {

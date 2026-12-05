@@ -1,0 +1,17 @@
+* text=auto eol=lf
+*.patch -text whitespace=-blank-at-eol,-blank-at-eof
+*.zip binary
+*.png binary
+*.wasm binary
+
+# Preserve existing release bytes for bundled licenses and imported plugin sources.
+*LICENSE text eol=crlf
+marketplace/adaptations/**/LICENSE text eol=lf
+marketplace/adaptations/chronocat-media-local/codec/SILK-LICENSE.txt whitespace=-blank-at-eof
+plugins/qr_code/vendor/jsQR-LICENSE whitespace=-blank-at-eof
+plugins/mspring-theme/theme-source/**/*.scss whitespace=-blank-at-eol
+plugins/LiteLoaderQQNT-Esc-Shortcut-Key/main.js text eol=crlf
+plugins/LiteLoaderQQNT-Esc-Shortcut-Key/preload.js text eol=crlf
+plugins/mspring-theme/main.js text eol=crlf
+plugins/mspring-theme/theme-source/**/*.scss text eol=crlf
+plugins/mspring-theme/theme-source/settings.html text eol=crlf

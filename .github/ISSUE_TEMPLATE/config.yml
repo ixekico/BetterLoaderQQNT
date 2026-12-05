@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 安装与反馈指南
+    url: https://github.com/ixekico/BetterLoaderQQNT/blob/HEAD/betterloader/docs/install.md
+    about: 查看安装、升级和回退说明。
+  - name: 私密报告安全漏洞
+    url: https://github.com/ixekico/BetterLoaderQQNT/security/policy
+    about: 从安全政策进入漏洞报告。

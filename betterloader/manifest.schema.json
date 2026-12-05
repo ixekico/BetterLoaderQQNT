@@ -1,0 +1,215 @@
+{
+  "type": "object",
+  "title": "BetterLoaderQQNT · Manifest v4",
+  "description": "Json schema for LiteLoaderQQNT Plugin manifest.json.",
+  "required": [
+    "manifest_version",
+    "name",
+    "slug",
+    "description",
+    "version",
+    "platform"
+  ],
+  "properties": {
+    "manifest_version": {
+      "type": "integer",
+      "description": "必填, 当前版本为4",
+      "enum": [
+        4
+      ],
+      "default": 4
+    },
+    "type": {
+      "type": "string",
+      "description": "可选，插件类型，可写 extension | theme | framework",
+      "enum": [
+        "extension",
+        "theme",
+        "framework"
+      ]
+    },
+    "name": {
+      "type": "string",
+      "description": "必选，插件名字",
+      "pattern": "\\S"
+    },
+    "slug": {
+      "type": "string",
+      "description": "跨平台插件标识；排除设备名、JavaScript 保留对象键及框架名 LiteLoader。",
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,99}$"
+    },
+    "description": {
+      "type": "string",
+      "description": "必选，插件描述",
+      "pattern": "\\S"
+    },
+    "version": {
+      "type": "string",
+      "description": "必选，版本号",
+      "pattern": "\\S"
+    },
+    "icon": {
+      "description": "可选，插件图标",
+      "oneOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "thumb": {
+      "description": "可选，设置选项的图标，写入相对路径字符串",
+      "oneOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "authors": {
+      "type": "array",
+      "description": "必选，作者信息",
+      "items": {
+        "type": "object",
+        "required": [
+          "name"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "必选, 作者名字",
+            "pattern": "\\S"
+          },
+          "link": {
+            "type": "string",
+            "description": "可选，作者主页"
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "dependencies": {
+      "type": "array",
+      "description": "可选，插件依赖项，写入插件slug名",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,99}$"
+      }
+    },
+    "platform": {
+      "type": "array",
+      "description": "必选，插件支持的系统平台，Windows: win32 | Linux: linux | MacOS: darwin",
+      "items": {
+        "type": "string",
+        "enum": [
+          "win32",
+          "linux",
+          "darwin"
+        ]
+      },
+      "minItems": 1
+    },
+    "injects": {
+      "type": "object",
+      "description": "可选，要注入的脚本",
+      "properties": {
+        "main": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "可选，主进程注入脚本",
+          "minLength": 1
+        },
+        "preload": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "可选，preload注入脚本",
+          "minLength": 1
+        },
+        "renderer": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "可选，渲染进程注入脚本",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "repository": {
+      "type": "object",
+      "description": "可选，插件仓库信息",
+      "required": [
+        "branch"
+      ],
+      "properties": {
+        "repo": {
+          "type": "string",
+          "description": "必选，仓库短地址"
+        },
+        "branch": {
+          "type": "string",
+          "description": "必选，仓库分支",
+          "default": "main"
+        },
+        "release": {
+          "type": "object",
+          "required": [
+            "tag"
+          ],
+          "properties": {
+            "tag": {
+              "type": "string",
+              "description": "必选，tag名称，不推荐写latest",
+              "default": "0.1.0"
+            },
+            "url": {
+              "type": "string",
+              "description": "可选，release内文件名，不填写会直接下载tag的源码"
+            }
+          }
+        }
+      }
+    },
+    "author": {
+      "type": "object",
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "必选, 作者名字",
+          "pattern": "\\S"
+        },
+        "link": {
+          "type": "string",
+          "description": "可选，作者主页"
+        }
+      },
+      "deprecated": true,
+      "description": "仅用于兼容早期 v4 清单。新插件写 authors 数组；同时存在时优先使用 authors。"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "anyOf": [
+    {
+      "required": [
+        "authors"
+      ]
+    },
+    {
+      "required": [
+        "author"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+Index: renderer/index.js
+===================================================================
+--- renderer/index.js
++++ renderer/index.js
+@@ -111,8 +111,3 @@
+ window.MoreMenuManager = c;
+ c.initialize();
+-const w = (o) => {
+-  console.log("hello");
+-};
+-export {
+-  w as onSettingWindowCreated
+-};
++

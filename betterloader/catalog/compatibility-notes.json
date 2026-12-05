@@ -1,0 +1,8 @@
+{
+  "LateDreamXD/llqqnt-custom_msgbub": "市场适配版按框架配置目录保存气泡样式，可在插件设置中导入原版的账号 JSON。",
+  "ghostflyby/LiteLoaderQQNT-Native-Menu": "作者说明多级菜单需要 hook-vue，但此版本未在清单中声明该依赖。单独安装前请核对多级菜单要求。",
+  "XiaWuSharve/LiteLoaderQQNT-MergeMessage": "0.1.0 使用原版 Euphony。请先安装并启用 euphony，再安装消息聚合。插件本身没有设置页。",
+  "QWXL/LiteLoaderQQNT-socket.io-support": "安装 1.0.1 时会修正渲染入口的空回调，保留原版客户端和等待就绪接口。",
+  "xiyuesaves/LiteLoaderQQNT-lite_tools": "2.33.14 可在设置里直接编辑通用配置。账号独立配置就绪后由工具箱接管。",
+  "MingxuanGame/LiteLoaderQQNT-emojifix": "原版使用旧的 author 字段。本框架在读取时将它转成作者列表，原始文件不需改动。"
+}

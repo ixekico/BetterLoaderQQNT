@@ -1,0 +1,122 @@
+[
+  {
+    "id": "kokonut-labs/background-paths",
+    "version": "1.0.0",
+    "registry": "https://layro.dev/r/kokonut-labs/background-paths.json",
+    "upstream": "https://github.com/kokonut-labs/kokonutui",
+    "license": "MIT",
+    "files": [
+      {
+        "path": "components/kokonutui/background-paths.tsx",
+        "sha256": "bea199d074e836713a43d1c3adb790230ab32d44c8f3fd074a8a750311c19472",
+        "originalSha256": "448b66cd4b860cc52f740030c05fc7b95b9be995c1fd2d40fe49299dde69ecf8"
+      }
+    ],
+    "adaptation": "保留入场与指针交互，静止时停止重绘，并响应动态偏好与主题变化。"
+  },
+  {
+    "id": "preetsuthar17/button",
+    "version": "1.0.0",
+    "registry": "https://layro.dev/r/preetsuthar17/button.json",
+    "upstream": "https://github.com/preetsuthar17/hextaui",
+    "license": "MIT",
+    "files": [
+      {
+        "path": "components/ui/button.tsx",
+        "sha256": "4147443bf92d906c912b94fbc4bbbb902c080c3015bbdfffda21fa8fe811b232"
+      },
+      {
+        "path": "components/ui/spinner.tsx",
+        "sha256": "11416d802b91f183c8d44e90d1fcad72444ee070864061d14feb234ae6973ce6"
+      },
+      {
+        "path": "hooks/use-button-feedback.ts",
+        "sha256": "7b386be8e3289fee145cb2f9e80a9b3fa61457381f1c71a762c884cb84a89f2c"
+      },
+      {
+        "path": "hooks/use-delayed-loading.ts",
+        "sha256": "bc9d2e5b03261b159a72f528ff35e31251eedc8302b9276e10431323fcf9795e"
+      }
+    ]
+  },
+  {
+    "id": "ncdai/apple-accordion",
+    "version": "1.0.0",
+    "registry": "https://layro.dev/r/ncdai/apple-accordion.json",
+    "upstream": "https://github.com/ncdai/chanhdai.com",
+    "license": "MIT",
+    "files": [
+      {
+        "path": "components/apple-accordion.tsx",
+        "sha256": "992b619d1e3b6199d5fa390f11f6727fa8cf435de5fa83092ad5b7245ecff6af"
+      }
+    ]
+  },
+  {
+    "id": "educlopez/menubar",
+    "version": "1.0.0",
+    "registry": "https://layro.dev/r/educlopez/menubar.json",
+    "upstream": "https://github.com/educlopez/smoothui",
+    "license": "MIT",
+    "files": [
+      {
+        "path": "components/smoothui/menubar/index.tsx",
+        "sha256": "bacf485a501ed3dd791bf8d20a6ccf4ca3e6808e6e0bb92815955a60c5780726"
+      }
+    ]
+  },
+  {
+    "id": "preetsuthar17/table",
+    "version": "1.0.0",
+    "registry": "https://layro.dev/r/preetsuthar17/table.json",
+    "upstream": "https://github.com/preetsuthar17/hextaui",
+    "license": "MIT",
+    "files": [
+      {
+        "path": "components/ui/table.tsx",
+        "sha256": "21dc98db051c853d21baafe97a248fab633613b61601380d15c809da5fdcd66a"
+      }
+    ]
+  },
+  {
+    "id": "preetsuthar17/select",
+    "version": "1.0.0",
+    "registry": "https://layro.dev/r/preetsuthar17/select.json",
+    "upstream": "https://github.com/preetsuthar17/hextaui",
+    "license": "MIT",
+    "files": [
+      {
+        "path": "components/ui/select.tsx",
+        "sha256": "795b8b8e8c48923554e245e89541654e6863b2baf809d0d99849efd390b70aa1"
+      }
+    ]
+  },
+  {
+    "id": "nolly-studio/halo-input",
+    "version": "1.0.0",
+    "registry": "https://layro.dev/r/nolly-studio/halo-input.json",
+    "upstream": "https://github.com/nolly-studio/cult-ui",
+    "license": "MIT",
+    "files": [
+      {
+        "path": "components/ui/halo-input.tsx",
+        "sha256": "d79f6b7ac277ef4a894e684749df11e13fca6c0fd4da6a47150377c92a8f5688",
+        "originalSha256": "35ef9e33e14858ec0eeb13f9ea407f04ca36f15fb657ddc64aeea1669e07acf8"
+      }
+    ],
+    "adaptation": "边缘使用静态主题渐变，焦点反馈沿用输入控件样式。"
+  },
+  {
+    "id": "nolly-studio/texture-card",
+    "version": "1.0.0",
+    "registry": "https://layro.dev/r/nolly-studio/texture-card.json",
+    "upstream": "https://github.com/nolly-studio/cult-ui",
+    "license": "MIT",
+    "files": [
+      {
+        "path": "components/ui/texture-card.tsx",
+        "sha256": "5a1084d98795fdd84b9802d545835604920f7550cbbb06afa809f3c246f8a33a"
+      }
+    ]
+  }
+]

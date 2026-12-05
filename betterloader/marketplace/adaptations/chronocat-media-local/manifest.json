@@ -1,0 +1,27 @@
+{
+  "manifest_version": 4,
+  "type": "extension",
+  "name": "Chronocat Media · WAV 转 SILK",
+  "slug": "chronocat-media-local",
+  "version": "0.2.19-wav.1",
+  "description": "把两分钟以内的单声道或双声道 16 位 PCM WAV 转为 SILK 文件，支持保存到本机。",
+  "authors": [
+    {
+      "name": "BetterLoader 适配",
+      "link": "https://github.com/chrononeko/LiteLoaderQQNT-Plugin-Chronocat-Engine-Media"
+    }
+  ],
+  "platform": [
+    "win32",
+    "linux",
+    "darwin"
+  ],
+  "dependencies": [
+    "chronocat-local-engines"
+  ],
+  "injects": {
+    "main": "./main.cjs",
+    "preload": "./preload.js",
+    "renderer": "./renderer.mjs"
+  }
+}

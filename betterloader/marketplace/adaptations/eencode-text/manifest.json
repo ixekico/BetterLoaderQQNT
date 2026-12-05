@@ -1,0 +1,25 @@
+{
+  "manifest_version": 4,
+  "type": "extension",
+  "name": "歪比巴卜 · 文本编解码",
+  "slug": "eencode-text",
+  "version": "2.1.4-text.1",
+  "description": "从聊天工具栏或插件设置转换原版 pge: 文本，支持选中文字和复制结果。",
+  "authors": [
+    {
+      "name": "BetterLoader 适配",
+      "link": "https://github.com/yuyumoko/LiteLoaderQQNT-Plugin-Eencode"
+    }
+  ],
+  "platform": [
+    "win32",
+    "linux",
+    "darwin"
+  ],
+  "dependencies": [
+    "euphony-message-model"
+  ],
+  "injects": {
+    "renderer": "./renderer.mjs"
+  }
+}

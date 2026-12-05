@@ -1,0 +1,9 @@
+node_modules/
+dist/
+local-packages/
+__pycache__/
+.impeccable/
+*.tmp
+verification/research-cache-path.txt
+verification/site-reflow/active-*
+verification/site-reflow/staging-*

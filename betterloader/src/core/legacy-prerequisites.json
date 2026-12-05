@@ -1,0 +1,30 @@
+{
+  "merge_messages": {
+    "requires": "euphony",
+    "marketLocalHost": true,
+    "manifests": ["2f7e798f280bb2661e51de14a45d44caed6862e5acbe3d7c0ff36b32fca6d5f5"]
+  },
+  "daily_card": {
+    "requires": "euphony",
+    "manifests": [
+      "6fbfbe87694fed1056f5e1d5a826091a480d5c28ea477b8c142592bec381c694",
+      "82a0097b1b50ebec6fc879c752af9a39ac7ef784eef0fe03caeb4f4a0c1f0a5d"
+    ]
+  },
+  "chronocat-engine-chronocat-api": {
+    "requires": "chronocat",
+    "manifests": ["1cfeaff5d1693235dce60591c820b1a956ea2104d659c3946b7c6dfd0023ce51"]
+  },
+  "chronocat-engine-chronocat-event": {
+    "requires": "chronocat",
+    "manifests": ["3d383964fb6d81cbdb5ea8d788bbcc6c3874e2951c65ab48b4b539f597e1634c"]
+  },
+  "chronocat-engine-media": {
+    "requires": "chronocat",
+    "manifests": ["6f1cccebeb9c9d1bb10802ebdfc90e8250f9b740fbf29a9e380beafd7f12188b"]
+  },
+  "chronocat-engine-crychiccat": {
+    "requires": "chronocat",
+    "manifests": ["bfb925a3b2f10f7d1775deb783754d38d753c87769a0d668affc5ea29a8d6686"]
+  }
+}

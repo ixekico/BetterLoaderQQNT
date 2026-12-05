@@ -1,0 +1,252 @@
+{
+  "verifiedOn": "2026-12-03",
+  "platform": "Windows x64",
+  "electron": "37.1.0",
+  "node": "22.16.0",
+  "accountConnected": false,
+  "scope": "isolated original archives; full account workflows pending",
+  "cleanProfileInstalls": [
+    {
+      "slug": "fake_message",
+      "version": "1.0.2",
+      "authorDeclared": [
+        "euphony"
+      ],
+      "queued": [
+        "euphony",
+        "fake_message"
+      ],
+      "dependenciesSatisfied": "ready",
+      "withoutProviders": "blocked"
+    },
+    {
+      "slug": "eencode",
+      "version": "2.1.4",
+      "authorDeclared": [
+        "euphony"
+      ],
+      "queued": [
+        "euphony",
+        "eencode"
+      ],
+      "dependenciesSatisfied": "ready",
+      "withoutProviders": "blocked"
+    },
+    {
+      "slug": "euphony",
+      "version": "1.1.1",
+      "authorDeclared": [],
+      "queued": [
+        "euphony"
+      ],
+      "dependenciesSatisfied": "ready",
+      "withoutProviders": "provider removed"
+    },
+    {
+      "slug": "auto_send_messages",
+      "version": "1.7.0",
+      "authorDeclared": [
+        "euphony",
+        "LiteLoaderQQNT_CheckUpdateModule"
+      ],
+      "queued": [
+        "euphony",
+        "LiteLoaderQQNT_CheckUpdateModule",
+        "auto_send_messages"
+      ],
+      "dependenciesSatisfied": "ready",
+      "withoutProviders": "blocked"
+    },
+    {
+      "slug": "daily_card",
+      "version": "1.0.3",
+      "authorDeclared": [],
+      "queued": [
+        "euphony",
+        "daily_card"
+      ],
+      "dependenciesSatisfied": "ready",
+      "withoutProviders": "blocked"
+    },
+    {
+      "slug": "chronocat",
+      "version": "0.2.19",
+      "authorDeclared": [],
+      "queued": [
+        "chronocat"
+      ],
+      "dependenciesSatisfied": "ready",
+      "withoutProviders": "provider removed"
+    },
+    {
+      "slug": "chronocat-engine-chronocat-api",
+      "version": "0.2.19",
+      "authorDeclared": [],
+      "queued": [
+        "chronocat",
+        "chronocat-engine-chronocat-api"
+      ],
+      "dependenciesSatisfied": "ready",
+      "withoutProviders": "blocked"
+    },
+    {
+      "slug": "chronocat-engine-chronocat-event",
+      "version": "0.2.19",
+      "authorDeclared": [],
+      "queued": [
+        "chronocat",
+        "chronocat-engine-chronocat-event"
+      ],
+      "dependenciesSatisfied": "ready",
+      "withoutProviders": "blocked"
+    },
+    {
+      "slug": "chronocat-engine-media",
+      "version": "0.2.19",
+      "authorDeclared": [],
+      "queued": [
+        "chronocat",
+        "chronocat-engine-media"
+      ],
+      "dependenciesSatisfied": "ready",
+      "withoutProviders": "blocked"
+    },
+    {
+      "slug": "chronocat-engine-crychiccat",
+      "version": "0.2.19",
+      "authorDeclared": [],
+      "queued": [
+        "chronocat",
+        "chronocat-engine-crychiccat"
+      ],
+      "dependenciesSatisfied": "ready",
+      "withoutProviders": "blocked"
+    },
+    {
+      "slug": "AutoForward",
+      "version": "0.3.1",
+      "authorDeclared": [
+        "euphony"
+      ],
+      "queued": [
+        "euphony",
+        "AutoForward"
+      ],
+      "dependenciesSatisfied": "ready",
+      "withoutProviders": "blocked"
+    },
+    {
+      "slug": "arknights_plugin",
+      "version": "1.0.1",
+      "authorDeclared": [
+        "euphony"
+      ],
+      "queued": [
+        "euphony",
+        "arknights_plugin"
+      ],
+      "dependenciesSatisfied": "ready",
+      "withoutProviders": "blocked"
+    }
+  ],
+  "runtime": {
+    "euphony": {
+      "originalMainLoaded": true,
+      "windowHookReturned": true,
+      "preloadErrors": [],
+      "originalRendererSdk": {
+        "exports": 20,
+        "text": "原版 SDK",
+        "elements": [
+          "原版",
+          " SDK"
+        ]
+      }
+    },
+    "eencode": {
+      "version": "2.1.4",
+      "originalTextRoundtrip": true,
+      "originalBinaryRoundtripBytes": 4097
+    },
+    "chronocat": {
+      "loaded": [
+        "chronocat",
+        "chronocat-engine-media"
+      ],
+      "originalMediaInitialized": true,
+      "networkAttempts": 0,
+      "verifiedCodecCalls": 1,
+      "blockedChild": "conhost",
+      "consumer": {
+        "duration": 100,
+        "methodRegistered": true
+      },
+      "matchedIndependentEngineCall": true
+    },
+    "media": {
+      "publishedEngine": "engine-media",
+      "version": "0.2.19",
+      "methodsChecked": 1,
+      "input": "1 s, 440 Hz, mono PCM WAV, 24000 Hz",
+      "actualConverterExecuted": true,
+      "sourceBytes": 48044,
+      "silkBytes": 3326,
+      "reportedCentiseconds": 100,
+      "independentDecoderMs": 1040,
+      "positiveCrossings": 438,
+      "outputSha256": "1e2ea590cd676f3a859456a71972878f69c23bc5a00506b370cc69a2a960c2ab"
+    }
+  },
+  "originalReleaseChecks": [
+    {
+      "slug": "euphony",
+      "publisherTag": "1.1.2",
+      "manifestVersion": "1.1.1",
+      "releaseSha256": "fc6e28038257056c474b695571f1718570486a9e3e0dcf45d1ac12c0b39501f8",
+      "filesCompared": 27,
+      "filesDifferingFromEarlierArchive": []
+    },
+    {
+      "slug": "chronocat",
+      "publisherTag": "v0.2.19",
+      "manifestVersion": "0.2.19",
+      "releaseSha256": "8fdb7972be26facc11c60ebf02d204386ef737fa52faf0cc871b5b5d6195233c",
+      "filesCompared": 3,
+      "filesDifferingFromEarlierArchive": []
+    },
+    {
+      "slug": "chronocat-engine-chronocat-api",
+      "publisherTag": "v0.2.19",
+      "manifestVersion": "0.2.19",
+      "releaseSha256": "460c017ea871b5a3f32dbcecaa21cdfed1767cf1c44e0fb11dd8d816d7d752dd",
+      "filesCompared": 4,
+      "filesDifferingFromEarlierArchive": []
+    },
+    {
+      "slug": "chronocat-engine-chronocat-event",
+      "publisherTag": "v0.2.19",
+      "manifestVersion": "0.2.19",
+      "releaseSha256": "243ad1b338409c9055d9a7be264eb5167ec22d225702e03c947964e27685e93a",
+      "filesCompared": 4,
+      "filesDifferingFromEarlierArchive": []
+    },
+    {
+      "slug": "chronocat-engine-media",
+      "publisherTag": "v0.2.19",
+      "manifestVersion": "0.2.19",
+      "releaseSha256": "67aae04e22d1f4c61684ff0e06e4f7e953e6ec9e133172f2a91f7fdd689b5d32",
+      "filesCompared": 4,
+      "filesDifferingFromEarlierArchive": [
+        "src/media.engine.js"
+      ]
+    },
+    {
+      "slug": "chronocat-engine-crychiccat",
+      "publisherTag": "v0.2.19",
+      "manifestVersion": "0.2.19",
+      "releaseSha256": "2775629f7b81328ad34702ecbf790f32f442b4295735814b08a02a1e6f1780a4",
+      "filesCompared": 3,
+      "filesDifferingFromEarlierArchive": []
+    }
+  ]
+}

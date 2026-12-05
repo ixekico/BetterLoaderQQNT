@@ -1,0 +1,4962 @@
+{
+  "schemaVersion": 1,
+  "capturedOn": "2026-11-27",
+  "categories": [
+    {
+      "id": "theme",
+      "label": "主题美化"
+    },
+    {
+      "id": "interface",
+      "label": "界面优化"
+    },
+    {
+      "id": "chat",
+      "label": "聊天消息"
+    },
+    {
+      "id": "media",
+      "label": "媒体工具"
+    },
+    {
+      "id": "productivity",
+      "label": "效率工具"
+    },
+    {
+      "id": "development",
+      "label": "开发扩展"
+    }
+  ],
+  "source": "https://github.com/LiteLoaderQQNT/Plugin-List/blob/cc8b1193c3aab8ddafc0ae501a45b6f353cefdaf/plugins.json",
+  "communityCount": 89,
+  "plugins": [
+    {
+      "id": "mo-jinran--chii-devtools",
+      "repo": "mo-jinran/chii-devtools",
+      "branch": "v4",
+      "source": "https://github.com/mo-jinran/chii-devtools",
+      "name": "Chii DevTools",
+      "description": "使用 Chii 进行远程调试，在窗口按 F12 或 Ctrl + Shift + I 即可打开 DevTools 窗口",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "MIT",
+      "categoryId": "development",
+      "category": "开发扩展",
+      "summary": "用 F12 或 Ctrl + Shift + I 打开 Chii 调试工具，检查 QQ 窗口。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "main",
+        "preload"
+      ],
+      "slug": "chii_devtools",
+      "version": "1.0.3",
+      "authors": [
+        {
+          "name": "沫烬染",
+          "link": "https://github.com/mo-jinran"
+        }
+      ],
+      "manifestSha256": "64608fed28e929e40897305b49b8d202ef5dfca2320a5dfc52bff58f7cb56379",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/mo-jinran/chii-devtools/releases/tag/1.0.3",
+        "asset": "chii-devtools.zip"
+      },
+      "marketReason": "远程调试服务尚未限定到用户授权的调试连接。"
+    },
+    {
+      "id": "mukapp--liteloaderqqnt-mspring-theme",
+      "repo": "MUKAPP/LiteLoaderQQNT-MSpring-Theme",
+      "branch": "v4",
+      "source": "https://github.com/MUKAPP/LiteLoaderQQNT-MSpring-Theme",
+      "name": "MSpring Theme",
+      "description": "LiteLoaderQQNT 主题，优雅 · 粉粉 · 细致",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "MIT",
+      "categoryId": "theme",
+      "category": "主题美化",
+      "summary": "把 QQ 的窗口、聊天气泡和控件换成粉色系的 MSpring 主题。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "mspring_theme",
+      "version": "1.5.3",
+      "authors": [
+        {
+          "name": "MUKAPP",
+          "link": "https://github.com/MUKAPP"
+        }
+      ],
+      "manifestSha256": "d9b3734842b3f07c9f5e9e7547208f6dd71ac2de72626aea7808341f93d21306",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/MUKAPP/LiteLoaderQQNT-MSpring-Theme/releases/latest",
+        "asset": "LiteLoaderQQNT-MSpring-Theme.zip"
+      },
+      "pack": {
+        "repo": "MUKAPP/LiteLoaderQQNT-MSpring-Theme",
+        "sourceUrl": "https://codeload.github.com/MUKAPP/LiteLoaderQQNT-MSpring-Theme/zip/refs/heads/v4",
+        "sourceKind": "branch",
+        "localFile": "MUKAPP--LiteLoaderQQNT-MSpring-Theme.zip",
+        "slug": "mspring_theme",
+        "version": "1.5.3",
+        "inputSha256": "59aff95fba66d93970a3be3a736ded1422ab22929c1e52c56e05f302eea580e6",
+        "packedSha256": "c722dfb08bd92dc27450102650742030225c99384fb9d54bf69c5ede2867f83f",
+        "inputBytes": 4960606,
+        "packedBytes": 4618572,
+        "rootLifted": true,
+        "filesKept": 29,
+        "filesRemoved": 0,
+        "protected": [
+          "main/liteloader.js",
+          "manifest.json",
+          "preload/index.js",
+          "renderer/liteloader.js"
+        ]
+      }
+    },
+    {
+      "id": "pro-2684--scriptio",
+      "repo": "PRO-2684/Scriptio",
+      "branch": "main",
+      "source": "https://github.com/PRO-2684/Scriptio",
+      "name": "Scriptio",
+      "description": "未能取得清单，可到原仓查看。",
+      "maintained": false,
+      "status": "unavailable",
+      "license": "未核实",
+      "categoryId": "development",
+      "category": "开发扩展",
+      "summary": "在 QQ 的渲染进程加载自定义 JavaScript 脚本。",
+      "platforms": [],
+      "dependencies": [],
+      "entrypoints": [],
+      "note": "目录快照中没有可读取的 v4 清单。",
+      "marketReason": "已找到作者的 v4 源码，但原包向页面提供通用的主进程网络读取接口，需要限定来源和权限。"
+    },
+    {
+      "id": "pro-2684--transitio",
+      "repo": "PRO-2684/transitio",
+      "branch": "main",
+      "source": "https://github.com/lianquke/transitio-QQNT",
+      "name": "Transitio",
+      "description": "加载自定义 CSS 片段，按需组合或切换界面样式。",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "未核实",
+      "categoryId": "theme",
+      "category": "主题美化",
+      "summary": "加载自定义 CSS 片段，按需组合或切换界面样式。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "transitio",
+      "version": "1.1.3",
+      "authors": [
+        {
+          "name": "PRO-2684",
+          "link": "https://github.com/PRO-2684"
+        }
+      ],
+      "marketArchive": {
+        "repository": "lianquke/transitio-QQNT",
+        "url": "https://codeload.github.com/lianquke/transitio-QQNT/zip/fea5e89c40781ae48024818af175372358ba8afb",
+        "bytes": 178396,
+        "sha256": "f08f8ba27b5af4ce0db09f694c87824335828f3bb9dc1bf97a48cec958095cb1"
+      },
+      "delivery": {
+        "kind": "source",
+        "url": "https://github.com/lianquke/transitio-QQNT/tree/fea5e89c40781ae48024818af175372358ba8afb"
+      }
+    },
+    {
+      "id": "xiyuesaves--liteloaderqqnt-lite_tools",
+      "repo": "xiyuesaves/LiteLoaderQQNT-lite_tools",
+      "branch": "v4",
+      "source": "https://github.com/xiyuesaves/lite-tools",
+      "name": "轻量工具箱",
+      "description": "轻量 · 优雅 · 高效",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "GPL-3.0",
+      "categoryId": "productivity",
+      "category": "效率工具",
+      "summary": "集中管理本地表情、图片搜索、消息时间显示等常用功能。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "lite_tools",
+      "version": "2.33.14",
+      "authors": [
+        {
+          "name": "曦月",
+          "link": "https://github.com/xiyuesaves"
+        }
+      ],
+      "manifestSha256": "0e465511ddaf7453440cbfc3cfbfc50271f2382875e90a97213a775fb6e5f7c2",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/xiyuesaves/lite-tools/releases/tag/v2.33.14"
+      },
+      "note": "2.33.14 可在设置里直接编辑通用配置。账号独立配置就绪后由工具箱接管。",
+      "marketArchive": {
+        "repository": "xiyuesaves/lite-tools",
+        "url": "https://github.com/xiyuesaves/lite-tools/releases/download/v2.33.14/lite_tools_v4.zip",
+        "bytes": 522291,
+        "sha256": "6b37491dc61a6a31b375a7ecb8d877a94f814115b802b384a58c2802049b1358"
+      }
+    },
+    {
+      "id": "mo-jinran--window-on-top",
+      "repo": "mo-jinran/window-on-top",
+      "branch": "v4",
+      "source": "https://github.com/mo-jinran/window-on-top",
+      "name": "窗口置顶",
+      "description": "添加窗口置顶按钮",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "MIT",
+      "categoryId": "interface",
+      "category": "界面优化",
+      "summary": "在 QQ 窗口添加置顶按钮，让当前窗口保持在其他窗口上方。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "main",
+        "preload"
+      ],
+      "slug": "window_on_top",
+      "version": "0.1.7",
+      "authors": [
+        {
+          "name": "沫烬染",
+          "link": "https://github.com/mo-jinran"
+        }
+      ],
+      "manifestSha256": "4b56049d2bbe16d576118b10be52447700c87fe875e51b15be4acd6de4ca7827",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/mo-jinran/window-on-top/releases/tag/0.1.7",
+        "asset": ""
+      },
+      "pack": {
+        "repo": "mo-jinran/window-on-top",
+        "sourceUrl": "https://codeload.github.com/mo-jinran/window-on-top/zip/refs/tags/0.1.7",
+        "sourceKind": "tag",
+        "localFile": "mo-jinran--window-on-top.zip",
+        "slug": "window_on_top",
+        "version": "0.1.7",
+        "inputSha256": "7d8433efa8bedf41582e3bfc9c1b58a56f08996d18b5f6c0ecff0783ce09b52d",
+        "packedSha256": "b69ea568e36d3a4e161e06ff605874489c479423c5faaa993773231fa5928bca",
+        "inputBytes": 2979,
+        "packedBytes": 2712,
+        "rootLifted": true,
+        "filesKept": 5,
+        "filesRemoved": 0,
+        "protected": [
+          "manifest.json",
+          "src/main.js",
+          "src/preload.js"
+        ]
+      }
+    },
+    {
+      "id": "hacker-frok--liteloaderqqnt-plugin-nostalgic",
+      "repo": "hacker-frok/LiteLoaderQQNT-Plugin-Nostalgic",
+      "branch": "main",
+      "source": "https://github.com/hacker-frok/LiteLoaderQQNT-Plugin-Nostalgic",
+      "name": "QQ怀旧模式",
+      "description": "让QQNT变回旧版本QQ(非NT版本)的界面布局，小面板和常规面板自动切换对应模式,让喜欢旧版QQ的朋友回味无穷(各位常觉得好用的给个star( ^_^ )).",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "MIT",
+      "categoryId": "interface",
+      "category": "界面优化",
+      "summary": "恢复旧版 QQ 的界面布局，随窗口大小切换小面板与常规面板。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "nostalgic",
+      "version": "1.1.11",
+      "authors": [
+        {
+          "name": "hacker",
+          "link": "https://github.com/hacker-frok"
+        }
+      ],
+      "manifestSha256": "e18bfea5f483045de911c0a722c0d7d897e865c2b6ca20f8b2ef544deb9eb770",
+      "delivery": {
+        "kind": "source",
+        "url": "https://github.com/hacker-frok/LiteLoaderQQNT-Plugin-Nostalgic/tree/acc0fa3a561e7635ec1c0fad9ff05389209625c7"
+      },
+      "pack": {
+        "repo": "hacker-frok/LiteLoaderQQNT-Plugin-Nostalgic",
+        "sourceUrl": "https://codeload.github.com/hacker-frok/LiteLoaderQQNT-Plugin-Nostalgic/zip/refs/tags/1.1.11",
+        "sourceKind": "tag",
+        "localFile": "hacker-frok--LiteLoaderQQNT-Plugin-Nostalgic.zip",
+        "slug": "nostalgic",
+        "version": "1.1.11",
+        "inputSha256": "50890e31744dc5f0a2640df5ad690588e4e9c02e73f40b6b3649bca5057f196e",
+        "packedSha256": "2713c0aff50f4248875f4830b9da2d4cb3451d684f4f0a6f15113abecd90d122",
+        "inputBytes": 524794,
+        "packedBytes": 522978,
+        "rootLifted": true,
+        "filesKept": 12,
+        "filesRemoved": 0,
+        "protected": [
+          "manifest.json",
+          "src/main.js",
+          "src/preload.js",
+          "src/renderer.js"
+        ]
+      },
+      "marketArchive": {
+        "repository": "hacker-frok/LiteLoaderQQNT-Plugin-Nostalgic",
+        "url": "https://codeload.github.com/hacker-frok/LiteLoaderQQNT-Plugin-Nostalgic/zip/acc0fa3a561e7635ec1c0fad9ff05389209625c7",
+        "bytes": 263579,
+        "sha256": "1fe2c239b28a060dc98fbbee6ccd24fb7a97e86da63365c2d6710cf95a711c0b"
+      }
+    },
+    {
+      "id": "xh321--liteloaderqqnt-anti-recall",
+      "repo": "xh321/LiteLoaderQQNT-Anti-Recall",
+      "branch": "master",
+      "source": "https://github.com/xh321/LiteLoaderQQNT-Anti-Recall",
+      "name": "防撤回",
+      "description": "防止QQNT撤回消息",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "MIT",
+      "categoryId": "chat",
+      "category": "聊天消息",
+      "summary": "在本机保留聊天中已经撤回的消息。",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "main",
+        "preload",
+        "renderer"
+      ],
+      "slug": "anti_recall",
+      "version": "0.3.0",
+      "authors": [
+        {
+          "name": "XiaoHe321",
+          "link": "https://github.com/xh321"
+        }
+      ],
+      "manifestSha256": "47080e47150f6c57e5886dda5501f84868f5d49f6a779bd43f6a2e3b1652ef66",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/xh321/LiteLoaderQQNT-Anti-Recall/releases/tag/0.3.0"
+      },
+      "marketArchive": {
+        "repository": "xh321/LiteLoaderQQNT-Anti-Recall",
+        "url": "https://github.com/xh321/LiteLoaderQQNT-Anti-Recall/releases/download/0.3.0/qq-anti-recall.zip",
+        "bytes": 2814664,
+        "sha256": "5299ce623e8b6a394cc6834ad3ca44f2345db8321c9066d6a1bc7ae733e9b16f"
+      },
+      "featured": 1
+    },
+    {
+      "id": "xh321--liteloaderqqnt-media-local-view",
+      "repo": "xh321/LiteLoaderQQNT-Media-Local-View",
+      "branch": "master",
+      "source": "https://github.com/xh321/LiteLoaderQQNT-Media-Local-View",
+      "name": "本地查看图片和视频",
+      "description": "绕过QQ自带的媒体预览，直接用默认图片查看器或视频播放器查看图片或视频",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "MIT",
+      "categoryId": "media",
+      "category": "媒体工具",
+      "summary": "用系统默认的图片查看器或播放器打开聊天里的图片和视频。",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "main",
+        "preload",
+        "renderer"
+      ],
+      "slug": "media_local_view",
+      "version": "0.1.15",
+      "authors": [
+        {
+          "name": "XiaoHe321",
+          "link": "https://github.com/xh321"
+        }
+      ],
+      "manifestSha256": "4ae03f2b0b08ceff0c5b35de2d6d5fbbe2e6dba39e0732f5eb8d9e4e689f7dea",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/xh321/LiteLoaderQQNT-Media-Local-View/releases/tag/0.1.15"
+      },
+      "pack": {
+        "repo": "xh321/LiteLoaderQQNT-Media-Local-View",
+        "sourceUrl": "https://github.com/xh321/LiteLoaderQQNT-Media-Local-View/releases/download/0.1.15/media-local-view.zip",
+        "sourceKind": "release",
+        "localFile": "xh321--LiteLoaderQQNT-Media-Local-View.zip",
+        "slug": "media_local_view",
+        "version": "0.1.15",
+        "inputSha256": "46850c0f596046c4362f2f2badc66f2f4ee0c6cf4ef4654380b5bd035ed54713",
+        "packedSha256": "b3ca2d081f1036a95a61f4798809af9792ebb47ff43eabc5f17dbbc53023e7c6",
+        "inputBytes": 12541,
+        "packedBytes": 12666,
+        "rootLifted": false,
+        "filesKept": 7,
+        "filesRemoved": 0,
+        "protected": [
+          "main.js",
+          "manifest.json",
+          "preload.js",
+          "renderer.js"
+        ]
+      },
+      "marketArchive": {
+        "repository": "xh321/LiteLoaderQQNT-Media-Local-View",
+        "url": "https://github.com/xh321/LiteLoaderQQNT-Media-Local-View/releases/download/0.1.15/media-local-view.zip",
+        "bytes": 12541,
+        "sha256": "46850c0f596046c4362f2f2badc66f2f4ee0c6cf4ef4654380b5bd035ed54713"
+      }
+    },
+    {
+      "id": "xh321--liteloaderqqnt-qr-decode",
+      "repo": "xh321/LiteLoaderQQNT-QR-Decode",
+      "branch": "master",
+      "source": "https://github.com/xh321/LiteLoaderQQNT-QR-Decode",
+      "name": "二维码解析",
+      "description": "对聊天消息中的二维码进行解析",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "MIT",
+      "categoryId": "media",
+      "category": "媒体工具",
+      "summary": "识别聊天图片中的二维码，读取其中的内容。",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "qr_code",
+      "version": "1.3.12",
+      "authors": [
+        {
+          "name": "XiaoHe321",
+          "link": "https://github.com/xh321"
+        }
+      ],
+      "manifestSha256": "1ce426434c2b26643f467515b8b59a54246b2b6684bce1cb436f7d0c19905699",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/xh321/LiteLoaderQQNT-QR-Decode/releases/tag/1.3.12",
+        "asset": ""
+      },
+      "pack": {
+        "repo": "xh321/LiteLoaderQQNT-QR-Decode",
+        "sourceUrl": "https://codeload.github.com/xh321/LiteLoaderQQNT-QR-Decode/zip/refs/tags/1.3.12",
+        "sourceKind": "tag",
+        "localFile": "xh321--LiteLoaderQQNT-QR-Decode.zip",
+        "slug": "qr_code",
+        "version": "1.3.12",
+        "inputSha256": "39023e8908c768efab2d9c9be14bda84f37d1f51f6e4fd1b5e2b8595d1cd139b",
+        "packedSha256": "050b3fcc9d9b28b326f3ef07cebb4c3dd7043e48a50679ab0dd3fb199bb54b1b",
+        "inputBytes": 21534,
+        "packedBytes": 20519,
+        "rootLifted": true,
+        "filesKept": 10,
+        "filesRemoved": 0,
+        "protected": [
+          "manifest.json",
+          "src/main.js",
+          "src/preload.js",
+          "src/renderer.js"
+        ]
+      }
+    },
+    {
+      "id": "xh321--liteloaderqqnt-kill-update",
+      "repo": "xh321/LiteLoaderQQNT-Kill-Update",
+      "branch": "master",
+      "source": "https://github.com/xh321/LiteLoaderQQNT-Kill-Update",
+      "name": "彻底禁用更新",
+      "description": "彻底禁用NTQQ恼人的更新提示",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "MIT",
+      "categoryId": "interface",
+      "category": "界面优化",
+      "summary": "关闭 QQ 客户端的更新提示。",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main"
+      ],
+      "slug": "kill-update",
+      "version": "0.1.6",
+      "authors": [
+        {
+          "name": "XiaoHe321",
+          "link": "https://github.com/xh321"
+        }
+      ],
+      "manifestSha256": "c5cb8013a89773302d0f76f25dc531a5d063f91b48183459e49cd10f879b82ab",
+      "delivery": {
+        "kind": "source",
+        "url": "https://github.com/xh321/LiteLoaderQQNT-Kill-Update/tree/2b836aa4f3dd6dff00b839bf82c037fa5c7eeb4a"
+      },
+      "marketArchive": {
+        "repository": "xh321/LiteLoaderQQNT-Kill-Update",
+        "url": "https://codeload.github.com/xh321/LiteLoaderQQNT-Kill-Update/zip/2b836aa4f3dd6dff00b839bf82c037fa5c7eeb4a",
+        "bytes": 7132,
+        "sha256": "77cae33c6d6a18c3c6b68e2f05c92b9fccb80a37b31e5284065aab921278c70f"
+      }
+    },
+    {
+      "id": "xh321--liteloaderqqnt-directly-jump",
+      "repo": "xh321/LiteLoaderQQNT-Directly-Jump",
+      "branch": "master",
+      "source": "https://github.com/xh321/LiteLoaderQQNT-Directly-Jump",
+      "name": "使用自定义浏览器打开链接并跳过拦截页",
+      "description": "QQNT内打开外链直接跳转，而不经过拦截页；同时你还可以自定义浏览器，而不一定是默认浏览器打开链接。",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "MIT",
+      "categoryId": "productivity",
+      "category": "效率工具",
+      "summary": "用自己选择的浏览器直接打开聊天中的外部链接。",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "main"
+      ],
+      "slug": "directly_jump",
+      "version": "0.1.3",
+      "authors": [
+        {
+          "name": "XiaoHe321",
+          "link": "https://github.com/xh321"
+        }
+      ],
+      "manifestSha256": "c7ef62f5dd6e75ab1e3d29600c856162f2eb7ea69c494993905130fb03b52546",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/xh321/LiteLoaderQQNT-Directly-Jump/releases/tag/0.1.3",
+        "asset": ""
+      },
+      "marketReason": "原包把链接拼入系统命令，需改为按协议校验的打开方式。"
+    },
+    {
+      "id": "xh321--liteloaderqqnt-custom-css",
+      "repo": "xh321/LiteLoaderQQNT-Custom-CSS",
+      "branch": "master",
+      "source": "https://github.com/xh321/LiteLoaderQQNT-Custom-CSS",
+      "name": "自定义 CSS 样式",
+      "description": "用来自定义 CSS 样式",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "MIT",
+      "categoryId": "theme",
+      "category": "主题美化",
+      "summary": "用自定义 CSS 修改 QQ 界面的字体、颜色和布局。",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "custom_css",
+      "version": "0.1.1",
+      "authors": [
+        {
+          "name": "XiaoHe321",
+          "link": "https://github.com/xh321"
+        }
+      ],
+      "manifestSha256": "b36cfeabd4635a086aa934043b650cf56b80fb24699bee1d726fe5011b829b9c",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/xh321/LiteLoaderQQNT-Custom-CSS/releases/tag/0.1.1",
+        "asset": ""
+      },
+      "pack": {
+        "repo": "xh321/LiteLoaderQQNT-Custom-CSS",
+        "sourceUrl": "https://codeload.github.com/xh321/LiteLoaderQQNT-Custom-CSS/zip/refs/tags/0.1.1",
+        "sourceKind": "tag",
+        "localFile": "xh321--LiteLoaderQQNT-Custom-CSS.zip",
+        "slug": "custom_css",
+        "version": "0.1.1",
+        "inputSha256": "ad3182272877c6f287c7455cf46b6c764fb350a597f24c66f9851c56fca3b67e",
+        "packedSha256": "25a9d5c4fca81c9ca3782c174caf43af6f0cc178ba7a99756947805f01c87871",
+        "inputBytes": 7864,
+        "packedBytes": 7389,
+        "rootLifted": true,
+        "filesKept": 8,
+        "filesRemoved": 0,
+        "protected": [
+          "main.js",
+          "manifest.json",
+          "preload.js",
+          "renderer.js"
+        ]
+      }
+    },
+    {
+      "id": "xh321--liteloaderqqnt-background-plugin",
+      "repo": "xh321/LiteLoaderQQNT-Background-Plugin",
+      "branch": "master",
+      "source": "https://github.com/xh321/LiteLoaderQQNT-Background-Plugin",
+      "name": "背景插件",
+      "description": "在QQNT聊天界面轮播展示背景图，同时让QQNT界面透明化以便更好地展示背景图。",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "MIT",
+      "categoryId": "theme",
+      "category": "主题美化",
+      "summary": "在聊天窗口轮播背景图片，并调整界面透明效果。",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "background_plugin",
+      "version": "0.2.24",
+      "authors": [
+        {
+          "name": "XiaoHe321",
+          "link": "https://github.com/xh321"
+        }
+      ],
+      "manifestSha256": "da31b40bb6e227370cef8d0bf1a4460b8f8d7728509b022584f445c368c8c106",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/xh321/LiteLoaderQQNT-Background-Plugin/releases/tag/0.2.24",
+        "asset": "Background.zip"
+      },
+      "pack": {
+        "repo": "xh321/LiteLoaderQQNT-Background-Plugin",
+        "sourceUrl": "https://github.com/xh321/LiteLoaderQQNT-Background-Plugin/releases/download/0.2.24/Background.zip",
+        "sourceKind": "release",
+        "localFile": "xh321--LiteLoaderQQNT-Background-Plugin.zip",
+        "slug": "background_plugin",
+        "version": "0.2.24",
+        "inputSha256": "9e3a5ac99693622f170f8a3841abf33d50f906d7cf0376a8e402444f020ee0a9",
+        "packedSha256": "5c40e89eed480de7e546108c9c92698096c1098a874411ed45caa036129260be",
+        "inputBytes": 297179,
+        "packedBytes": 290615,
+        "rootLifted": false,
+        "filesKept": 87,
+        "filesRemoved": 0,
+        "protected": [
+          "main.js",
+          "manifest.json",
+          "preload.js",
+          "renderer.js"
+        ]
+      }
+    },
+    {
+      "id": "hacker-frok--liteloaderqqnt-plugin-brevity-btn",
+      "repo": "hacker-frok/LiteLoaderQQNT-Plugin-Brevity-btn",
+      "branch": "main",
+      "source": "https://github.com/hacker-frok/LiteLoaderQQNT-Plugin-Brevity-btn",
+      "name": "QQ纯享模式",
+      "description": "完全隐藏QQNT整个左边侧栏部位，并在顶部添加快速显示/隐藏按钮，不用再烦恼左边杂乱的图标了，带来纯纯的聊天模式.",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "MIT",
+      "categoryId": "interface",
+      "category": "界面优化",
+      "summary": "用标题栏按钮一键收起或展开左侧栏，腾出聊天空间。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "brevity-btn",
+      "version": "1.0.7",
+      "authors": [
+        {
+          "name": "hacker",
+          "link": "https://github.com/hacker-frok"
+        }
+      ],
+      "manifestSha256": "5c344593c2bf8b0951da3d44f70b5e05742a1bf70301a841214e07094fdd0f54",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/hacker-frok/LiteLoaderQQNT-Plugin-Brevity-btn/releases/tag/1.0.7",
+        "asset": ""
+      },
+      "pack": {
+        "repo": "hacker-frok/LiteLoaderQQNT-Plugin-Brevity-btn",
+        "sourceUrl": "https://codeload.github.com/hacker-frok/LiteLoaderQQNT-Plugin-Brevity-btn/zip/refs/tags/1.0.7",
+        "sourceKind": "tag",
+        "localFile": "hacker-frok--LiteLoaderQQNT-Plugin-Brevity-btn.zip",
+        "slug": "brevity-btn",
+        "version": "1.0.7",
+        "inputSha256": "8523d03572146648ad4b3d872309abebffd38cfa4c6df5a13246380f0a366d99",
+        "packedSha256": "3c5a4cab8ba9b185c43c77e735ac615eb1ea458645c4c7dbb34b3a93b69ef558",
+        "inputBytes": 33237,
+        "packedBytes": 31264,
+        "rootLifted": true,
+        "filesKept": 8,
+        "filesRemoved": 1,
+        "protected": [
+          "manifest.json",
+          "src/main.js",
+          "src/preload.js",
+          "src/renderer.js"
+        ]
+      }
+    },
+    {
+      "id": "mukapp--liteloaderqqnt-deepl",
+      "repo": "MUKAPP/LiteLoaderQQNT-DeepL",
+      "branch": "main",
+      "source": "https://github.com/MUKAPP/LiteLoaderQQNT-DeepL",
+      "name": "DeepL",
+      "description": "将 DeepL 翻译接入你的 QQNT",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "MIT",
+      "categoryId": "chat",
+      "category": "聊天消息",
+      "summary": "在 QQ 内使用 DeepL 翻译文字。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "deepl_plugin",
+      "version": "1.2.4",
+      "authors": [
+        {
+          "name": "MUKAPP",
+          "link": "https://github.com/MUKAPP"
+        }
+      ],
+      "manifestSha256": "a4a26eedb0e535a0f369b3cdbeb91991a050211bbc0c8092857c709ff4ba2e98",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/MUKAPP/LiteLoaderQQNT-DeepL/releases/tag/v1.2.4"
+      },
+      "pack": {
+        "repo": "MUKAPP/LiteLoaderQQNT-DeepL",
+        "sourceUrl": "https://github.com/MUKAPP/LiteLoaderQQNT-DeepL/releases/latest/download/LiteLoaderQQNT-DeepL.zip",
+        "sourceKind": "release",
+        "localFile": "MUKAPP--LiteLoaderQQNT-DeepL.zip",
+        "slug": "deepl_plugin",
+        "version": "1.2.4",
+        "inputSha256": "7792cce82df6a89f50fa13d4b0de0cf2927fdd6daa22dc31ae4b8f0d71902331",
+        "packedSha256": "adc87fc00b01f7b101a5f9fca518b2c6e3a6ec4833878ff0d7012dc20cd59ce9",
+        "inputBytes": 58759,
+        "packedBytes": 56690,
+        "rootLifted": false,
+        "filesKept": 37,
+        "filesRemoved": 0,
+        "protected": [
+          "manifest.json",
+          "src/main.js",
+          "src/preload.js",
+          "src/renderer.js"
+        ]
+      },
+      "marketArchive": {
+        "repository": "MUKAPP/LiteLoaderQQNT-DeepL",
+        "url": "https://github.com/MUKAPP/LiteLoaderQQNT-DeepL/releases/download/v1.2.4/LiteLoaderQQNT-DeepL.zip",
+        "bytes": 58759,
+        "sha256": "7792cce82df6a89f50fa13d4b0de0cf2927fdd6daa22dc31ae4b8f0d71902331"
+      }
+    },
+    {
+      "id": "qianxuu--liteloaderqqnt-plugin-demo-mode",
+      "repo": "qianxuu/LiteLoaderQQNT-Plugin-Demo-mode",
+      "branch": "main",
+      "source": "https://github.com/qianxuu/LiteLoaderQQNT-Plugin-Demo-mode",
+      "name": "演示模式",
+      "description": "对 QQ 界面上的元素进行模糊处理以便演示或截图",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "MIT",
+      "categoryId": "interface",
+      "category": "界面优化",
+      "summary": "演示或截图时模糊 QQ 界面中的内容。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "main",
+        "preload",
+        "renderer"
+      ],
+      "slug": "DemoMode",
+      "version": "2.2.3",
+      "authors": [
+        {
+          "name": "谦虚",
+          "link": "https://github.com/qianxuu"
+        }
+      ],
+      "manifestSha256": "d860b5e96c9a2290b61640129530d58413889d1e471b69b1fb2cbec1e597fb2a",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/qianxuu/LiteLoaderQQNT-Plugin-Demo-mode/releases/tag/v2.2.3"
+      },
+      "pack": {
+        "repo": "qianxuu/LiteLoaderQQNT-Plugin-Demo-mode",
+        "sourceUrl": "https://codeload.github.com/qianxuu/LiteLoaderQQNT-Plugin-Demo-mode/zip/refs/heads/main",
+        "sourceKind": "branch",
+        "localFile": "qianxuu--LiteLoaderQQNT-Plugin-Demo-mode.zip",
+        "slug": "DemoMode",
+        "version": "2.2.3",
+        "inputSha256": "279d9d36a36ae37d8d6d0e6ce9c14b6484d6d50846787e6e96b4c58420700ab4",
+        "packedSha256": "a19e77dd058b93353a6b9a388a3bfe84337cc589bcee8405b0066c58f10188d7",
+        "inputBytes": 10409,
+        "packedBytes": 9286,
+        "rootLifted": true,
+        "filesKept": 10,
+        "filesRemoved": 0,
+        "protected": [
+          "manifest.json",
+          "src/main.js",
+          "src/preload.js",
+          "src/renderer.js"
+        ]
+      },
+      "marketArchive": {
+        "repository": "qianxuu/LiteLoaderQQNT-Plugin-Demo-mode",
+        "url": "https://github.com/qianxuu/LiteLoaderQQNT-Plugin-Demo-Mode/releases/download/v2.2.3/LiteLoaderQQNT-Plugin-Demo-Mode.zip",
+        "bytes": 9536,
+        "sha256": "2c26197d7a947a2a4a15bd63500edce2b915349baa39fa886a6e3b770e16dbd7"
+      }
+    },
+    {
+      "id": "festoney8--liteloaderqqnt-telegram-theme",
+      "repo": "festoney8/LiteLoaderQQNT-Telegram-Theme",
+      "branch": "v4",
+      "source": "https://github.com/festoney8/LiteLoaderQQNT-Telegram-Theme",
+      "name": "Telegram Theme",
+      "description": "高仿 Telegram 风格的 QQNT 主题",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "MIT",
+      "categoryId": "theme",
+      "category": "主题美化",
+      "summary": "将 QQ 界面换成 Telegram 风格。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "telegram_theme",
+      "version": "4.5.3",
+      "authors": [
+        {
+          "name": "festoney8",
+          "link": "https://github.com/festoney8"
+        }
+      ],
+      "manifestSha256": "9d1fe8660f4f49919c20bdcbd9e3443636142fb6905fa11859df9415fd6ca9ff",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/festoney8/LiteLoaderQQNT-Telegram-Theme/releases/tag/v4.5.3"
+      },
+      "pack": {
+        "repo": "festoney8/LiteLoaderQQNT-Telegram-Theme",
+        "sourceUrl": "https://github.com/festoney8/LiteLoaderQQNT-Telegram-Theme/releases/latest/download/LiteLoaderQQNT-Telegram-Theme.zip",
+        "sourceKind": "release",
+        "localFile": "festoney8--LiteLoaderQQNT-Telegram-Theme.zip",
+        "slug": "telegram_theme",
+        "version": "4.5.3",
+        "inputSha256": "432505d44cce65c5aa9f73bb1b92302f4ae0c4555cca84d9f51ea0184c178b80",
+        "packedSha256": "8c45aaeba07047224a71f354103c6056ef8ca2d78922cee4787248e631026e34",
+        "inputBytes": 1389354,
+        "packedBytes": 1385832,
+        "rootLifted": true,
+        "filesKept": 22,
+        "filesRemoved": 0,
+        "protected": [
+          "manifest.json",
+          "src/main.js",
+          "src/preload.js",
+          "src/renderer.js"
+        ]
+      },
+      "marketArchive": {
+        "repository": "festoney8/LiteLoaderQQNT-Telegram-Theme",
+        "url": "https://github.com/festoney8/LiteLoaderQQNT-Telegram-Theme/releases/download/v4.5.3/LiteLoaderQQNT-Telegram-Theme.zip",
+        "bytes": 1389354,
+        "sha256": "432505d44cce65c5aa9f73bb1b92302f4ae0c4555cca84d9f51ea0184c178b80"
+      }
+    },
+    {
+      "id": "xinyihl--liteloaderqqnt-justf5",
+      "repo": "xinyihl/LiteLoaderQQNT-JustF5",
+      "branch": "main",
+      "source": "https://github.com/xinyihl/LiteLoaderQQNT-JustF5",
+      "name": "JustF5",
+      "description": "添加F5刷新页面功能",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "MIT",
+      "categoryId": "development",
+      "category": "开发扩展",
+      "summary": "开发或调试时按 F5 即可刷新当前 QQ 页面。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "main"
+      ],
+      "slug": "justf5",
+      "version": "0.1.0",
+      "authors": [
+        {
+          "name": "xinyihl",
+          "link": "https://github.com/xinyihl"
+        }
+      ],
+      "manifestSha256": "fbed2bf893c0af91db5a4113bb7cd6b895b4ef09f211d7f1a2a1a60be36965fa",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/xinyihl/LiteLoaderQQNT-JustF5/releases/tag/0.1.0"
+      },
+      "pack": {
+        "repo": "xinyihl/LiteLoaderQQNT-JustF5",
+        "sourceUrl": "https://codeload.github.com/xinyihl/LiteLoaderQQNT-JustF5/zip/refs/heads/main",
+        "sourceKind": "branch",
+        "localFile": "xinyihl--LiteLoaderQQNT-JustF5.zip",
+        "slug": "justf5",
+        "version": "0.1.0",
+        "inputSha256": "8a37a2b786af975335a1d74b5e27dd9e2e79a12f5122be10964a046b67ba228a",
+        "packedSha256": "be10cc83a7bdb53e02077172d36e1a670cc262c2bc6cdcbb532d7df1704910c6",
+        "inputBytes": 27149,
+        "packedBytes": 26887,
+        "rootLifted": true,
+        "filesKept": 5,
+        "filesRemoved": 0,
+        "protected": [
+          "main.js",
+          "manifest.json"
+        ]
+      },
+      "marketArchive": {
+        "repository": "xinyihl/LiteLoaderQQNT-JustF5",
+        "url": "https://github.com/xinyihl/LiteLoaderQQNT-JustF5/releases/download/0.1.0/LiteLoaderQQNT-JustF5-main.zip",
+        "bytes": 27149,
+        "sha256": "8a37a2b786af975335a1d74b5e27dd9e2e79a12f5122be10964a046b67ba228a"
+      }
+    },
+    {
+      "id": "xtaw--liteloaderqqnt-audio-sender",
+      "repo": "xtaw/LiteLoaderQQNT-Audio-Sender",
+      "branch": "master",
+      "source": "https://github.com/xtaw/LiteLoaderQQNT-Audio-Sender",
+      "name": "Audio Sender",
+      "description": "一个用于直接以语音形式发送音频文件的插件",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "未核实",
+      "categoryId": "media",
+      "category": "媒体工具",
+      "summary": "选择本地音频文件，以 QQ 语音消息的形式发送。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "main",
+        "preload",
+        "renderer"
+      ],
+      "slug": "audio_sender",
+      "version": "1.0.4",
+      "authors": [
+        {
+          "name": "xtaw",
+          "link": "https://github.com/xtaw"
+        }
+      ],
+      "manifestSha256": "1454272190a2435192b5bcc960dacdb708432d4797da70099694724ea0927fd2",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/xtaw/LiteLoaderQQNT-Audio-Sender/releases/tag/1.0.4"
+      },
+      "pack": {
+        "repo": "xtaw/LiteLoaderQQNT-Audio-Sender",
+        "sourceUrl": "https://codeload.github.com/xtaw/LiteLoaderQQNT-Audio-Sender/zip/refs/tags/1.0.4",
+        "sourceKind": "tag",
+        "localFile": "xtaw--LiteLoaderQQNT-Audio-Sender.zip",
+        "slug": "audio_sender",
+        "version": "1.0.4",
+        "inputSha256": "6792a11d01dd2abe6e973306aed827e4681e5da8f5b7a4f4c033f89dd204934d",
+        "packedSha256": "cca8990013fa80485d9c5ed4e01b99b14abedb7bae95bdc72f61453919875200",
+        "inputBytes": 119256,
+        "packedBytes": 114023,
+        "rootLifted": true,
+        "filesKept": 32,
+        "filesRemoved": 0,
+        "protected": [
+          "manifest.json",
+          "src/main.js",
+          "src/preload.js",
+          "src/renderer.js"
+        ]
+      },
+      "marketArchive": {
+        "repository": "xtaw/LiteLoaderQQNT-Audio-Sender",
+        "url": "https://github.com/xtaw/LiteLoaderQQNT-Audio-Sender/releases/download/1.0.4/LiteLoaderQQNT-Audio-Sender.zip",
+        "bytes": 115925,
+        "sha256": "da87ad8ca145b639d92d8f0dd2732f0911e3ef288f9ffc4fbde9fd735a275ce2"
+      }
+    },
+    {
+      "id": "miyakolol--momotalkntqq-theme",
+      "repo": "MiyakoLol/MomoTalkNTQQ-Theme",
+      "branch": "v4",
+      "source": "https://github.com/MiyakoLol/MomoTalkNTQQ-Theme",
+      "name": "MomotalkNTQQ 主题",
+      "description": "低仿 MomotalkNTQQ 风格的 QQNT 主题 （基于Telegram-Theme修改而成）",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "MIT",
+      "categoryId": "theme",
+      "category": "主题美化",
+      "summary": "为聊天窗口换上《蔚蓝档案》MomoTalk 风格的主题。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "momotalk_theme",
+      "version": "4.0.1",
+      "authors": [
+        {
+          "name": "MiyakoLol",
+          "link": "https://github.com/MiyakoLol"
+        }
+      ],
+      "manifestSha256": "eea207b9f0983a5be66a6d24303c0d97910cfaebefd2710bf37bc6509223e1c8",
+      "delivery": {
+        "kind": "source",
+        "url": "https://github.com/MiyakoLol/MomoTalkNTQQ-Theme/tree/3079bfca0d829793883d44de17d61be4883bc439"
+      },
+      "pack": {
+        "repo": "MiyakoLol/MomoTalkNTQQ-Theme",
+        "sourceUrl": "https://github.com/MiyakoLol/MomoTalkNTQQ-Theme/releases/latest/download/MomoTalkNTQQ-Theme.zip",
+        "sourceKind": "release",
+        "localFile": "MiyakoLol--MomoTalkNTQQ-Theme.zip",
+        "slug": "momotalk_theme",
+        "version": "4.0.1",
+        "inputSha256": "9045fd6f61e05ed61471e37688ef951bc2bd5adf866513b9a891fba56acc96cd",
+        "packedSha256": "30fb5d04fb59d689ef02a448b051dfdff2c274420da01224ead83ad395df6b78",
+        "inputBytes": 208925,
+        "packedBytes": 207730,
+        "rootLifted": false,
+        "filesKept": 18,
+        "filesRemoved": 0,
+        "protected": [
+          "manifest.json",
+          "src/main.js",
+          "src/preload.js",
+          "src/renderer.js"
+        ]
+      },
+      "marketArchive": {
+        "repository": "MiyakoLol/MomoTalkNTQQ-Theme",
+        "url": "https://codeload.github.com/MiyakoLol/MomoTalkNTQQ-Theme/zip/3079bfca0d829793883d44de17d61be4883bc439",
+        "bytes": 211233,
+        "sha256": "a98d1d62ccb29f36e8d02756c847ce8ec2e6539c3dadd6899ddb2538a33ff23c"
+      }
+    },
+    {
+      "id": "xtaw--liteloaderqqnt-fake-message",
+      "repo": "xtaw/LiteLoaderQQNT-Fake-Message",
+      "branch": "master",
+      "source": "https://github.com/xtaw/LiteLoaderQQNT-Fake-Message",
+      "name": "Fake Message",
+      "description": "一个用于伪造转发聊天记录的插件",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "未核实",
+      "categoryId": "chat",
+      "category": "聊天消息",
+      "summary": "自定义转发聊天记录的内容，用于生成模拟对话。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [
+        "euphony"
+      ],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "fake_message",
+      "version": "1.0.2",
+      "authors": [
+        {
+          "name": "xtaw",
+          "link": "https://github.com/xtaw"
+        }
+      ],
+      "manifestSha256": "7d3265422479519ba812f36431af1136aba562210ab7200f983f844be9b84478",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/xtaw/LiteLoaderQQNT-Fake-Message/releases/tag/1.0.2",
+        "asset": ""
+      },
+      "marketReason": "原包自带旧客户端；转发记录构造与发送依赖原生消息接口。"
+    },
+    {
+      "id": "mo-jinran--more-materials",
+      "repo": "mo-jinran/more-materials",
+      "branch": "main",
+      "source": "https://github.com/mo-jinran/more-materials",
+      "name": "More Materials",
+      "description": "添加更多的背景材质，替换原本的透明效果（Windows 11 22H2 及以上，Linux + KDE + X11）",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "MIT",
+      "categoryId": "theme",
+      "category": "主题美化",
+      "summary": "为窗口添加背景材质，替换 QQ 默认的透明效果。",
+      "platforms": [
+        "win32",
+        "linux"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "more_materials",
+      "version": "1.1.2",
+      "authors": [
+        {
+          "name": "沫烬染",
+          "link": "https://github.com/mo-jinran"
+        }
+      ],
+      "manifestSha256": "76f4db72e8b89437272e3338a313f6e6bdf65aba60f9a896f83c5659d5821a82",
+      "delivery": {
+        "kind": "source",
+        "url": "https://github.com/mo-jinran/more-materials/tree/2fc9d9d57fc8042d7f433abaea639768c8ef1003"
+      },
+      "pack": {
+        "repo": "mo-jinran/more-materials",
+        "sourceUrl": "https://codeload.github.com/mo-jinran/more-materials/zip/refs/tags/1.1.2",
+        "sourceKind": "tag",
+        "localFile": "mo-jinran--more-materials.zip",
+        "slug": "more_materials",
+        "version": "1.1.2",
+        "inputSha256": "6380ece662bb5243141b12c4b111c608a2241c85ace515f6fbc1e4f6e5ce0490",
+        "packedSha256": "64bcb4450ea137f3cf53b3c9cc21fa571cc0d1dc59611e8f43e13da5ee4b2a8e",
+        "inputBytes": 6096,
+        "packedBytes": 5521,
+        "rootLifted": true,
+        "filesKept": 8,
+        "filesRemoved": 0,
+        "protected": [
+          "manifest.json",
+          "src/main.js",
+          "src/preload.js",
+          "src/renderer.js"
+        ]
+      },
+      "marketArchive": {
+        "repository": "mo-jinran/more-materials",
+        "url": "https://codeload.github.com/mo-jinran/more-materials/zip/2fc9d9d57fc8042d7f433abaea639768c8ef1003",
+        "bytes": 6866,
+        "sha256": "46b519d9f8806875c71d745cade0ce5091536e690d136162600a4eac121465eb"
+      }
+    },
+    {
+      "id": "ghostflyby--liteloaderqqnt-native-menu",
+      "repo": "ghostflyby/LiteLoaderQQNT-Native-Menu",
+      "branch": "main",
+      "source": "https://github.com/ghostflyby/LiteLoaderQQNT-Native-Menu",
+      "name": "Native Context Menu",
+      "description": "为右键菜单使用原生形式，多级菜单支持需要hook-vue来运行",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "GPL-3.0",
+      "categoryId": "interface",
+      "category": "界面优化",
+      "summary": "将 QQ 右键菜单换成系统原生菜单，多级菜单需要 hook-vue。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "native-menu",
+      "version": "1.0.7",
+      "authors": [
+        {
+          "name": "ghostflyby",
+          "link": "https://github.com/ghostflyby/"
+        }
+      ],
+      "manifestSha256": "002f3e8798cd72545d78fd7c6a32d3c211e040d636a870097b813288dab79fe2",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/ghostflyby/LiteLoaderQQNT-Native-Menu/releases/tag/1.0.7"
+      },
+      "pack": {
+        "repo": "ghostflyby/LiteLoaderQQNT-Native-Menu",
+        "sourceUrl": "https://github.com/ghostflyby/LiteLoaderQQNT-Native-Menu/releases/download/1.0.7/LiteLoaderQQNT-Native-Menu-release.zip",
+        "sourceKind": "release",
+        "localFile": "ghostflyby--LiteLoaderQQNT-Native-Menu.zip",
+        "slug": "native-menu",
+        "version": "1.0.7",
+        "inputSha256": "66133ce1a262b014035f76fdf310412ba7789ac4d73918376f6557a22b9974d0",
+        "packedSha256": "643ea7300bbd17d3afe0af4dbac028cbe45592d959c4e9b46487a48cbf9ae57c",
+        "inputBytes": 16559,
+        "packedBytes": 16435,
+        "rootLifted": false,
+        "filesKept": 7,
+        "filesRemoved": 0,
+        "protected": [
+          "dist/main.js",
+          "dist/preload.js",
+          "dist/renderer.js",
+          "manifest.json"
+        ]
+      },
+      "note": "作者说明多级菜单需要 hook-vue，但此版本未在清单中声明该依赖。单独安装前请核对多级菜单要求。",
+      "marketArchive": {
+        "repository": "ghostflyby/LiteLoaderQQNT-Native-Menu",
+        "url": "https://github.com/ghostflyby/LiteLoaderQQNT-Native-Menu/releases/download/1.0.7/LiteLoaderQQNT-Native-Menu-release.zip",
+        "bytes": 16559,
+        "sha256": "66133ce1a262b014035f76fdf310412ba7789ac4d73918376f6557a22b9974d0"
+      }
+    },
+    {
+      "id": "lclichen--liteloaderqqnt-tts",
+      "repo": "lclichen/LiteLoaderQQNT-TTS",
+      "branch": "main",
+      "source": "https://github.com/lclichen/LiteLoaderQQNT-TTS",
+      "name": "文本转语音",
+      "description": "通过自定义TTS接口，转换输入为语音发送；同时支持直接发送音频文件。",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "GPL-3.0",
+      "categoryId": "media",
+      "category": "媒体工具",
+      "summary": "用自定义语音合成服务把文字转成语音消息，也能发送现成音频。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "text_to_speech",
+      "version": "0.7.5",
+      "authors": [
+        {
+          "name": "Mousher Lily",
+          "link": "https://github.com/lclichen"
+        }
+      ],
+      "manifestSha256": "007a4386b31fb72595befbc0abe975ffea3d0302933579bfb53ac183c0400ce2",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/lclichen/LiteLoaderQQNT-TTS/releases/tag/0.7.5"
+      },
+      "pack": {
+        "repo": "lclichen/LiteLoaderQQNT-TTS",
+        "sourceUrl": "https://codeload.github.com/lclichen/LiteLoaderQQNT-TTS/zip/refs/tags/0.7.5",
+        "sourceKind": "tag",
+        "localFile": "lclichen--LiteLoaderQQNT-TTS.zip",
+        "slug": "text_to_speech",
+        "version": "0.7.5",
+        "inputSha256": "e6fb0b4bc750310ea9253ab0fe40b372e8ef60d1937fdc28d9b712dafc399c66",
+        "packedSha256": "341d0b5b3fa50b46161178a30ae8bf7b3c9ade9124f0958589ecb3a9ecd3cd83",
+        "inputBytes": 151868,
+        "packedBytes": 148586,
+        "rootLifted": true,
+        "filesKept": 23,
+        "filesRemoved": 1,
+        "protected": [
+          "manifest.json",
+          "src/main.js",
+          "src/preload.js",
+          "src/renderer.js"
+        ]
+      },
+      "marketArchive": {
+        "repository": "lclichen/LiteLoaderQQNT-TTS",
+        "url": "https://github.com/lclichen/LiteLoaderQQNT-TTS/releases/download/0.7.5/text_to_speech.zip",
+        "bytes": 135924,
+        "sha256": "c35919c43158b880a2f6957d6c7ae84f2e231c65d5a2a364fc26ccfe158eebf1"
+      }
+    },
+    {
+      "id": "d0j1a1701--liteloaderqqnt-markdown",
+      "repo": "d0j1a1701/LiteLoaderQQNT-Markdown",
+      "branch": "v4",
+      "source": "https://github.com/Ikaleio/LiteLoaderQQNT-Markdown",
+      "name": "Markdown-it",
+      "description": "为 QQNT 提供 Markdown 渲染",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "见上游许可",
+      "categoryId": "chat",
+      "category": "聊天消息",
+      "summary": "在聊天消息中渲染 Markdown 格式的文本。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "markdown_it",
+      "version": "2.4.1",
+      "authors": [
+        {
+          "name": "d0j1a_1701",
+          "link": "https://github.com/d0j1a1701"
+        }
+      ],
+      "manifestSha256": "4cfe864cd263b44e6e1bbb638bdd15b1054e48950036700c7202a6b2c9f6b1db",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/Ikaleio/LiteLoaderQQNT-Markdown/releases/tag/2.4.1"
+      },
+      "pack": {
+        "repo": "d0j1a1701/LiteLoaderQQNT-Markdown",
+        "sourceUrl": "https://github.com/d0j1a1701/LiteLoaderQQNT-Markdown/releases/download/2.4.1/Release.zip",
+        "sourceKind": "release",
+        "localFile": "d0j1a1701--LiteLoaderQQNT-Markdown.zip",
+        "slug": "markdown_it",
+        "version": "2.4.1",
+        "inputSha256": "fbcb9927bbf189e4b1b2a6a00c81ff6c14fb1aaad3dbf425375c794289f0b1b6",
+        "packedSha256": "7135a8f3383687686fbe49cfd00ed62b104d0ecc3ca5ff24247745e575302691",
+        "inputBytes": 2860377,
+        "packedBytes": 2845615,
+        "rootLifted": false,
+        "filesKept": 112,
+        "filesRemoved": 2,
+        "protected": [
+          "dist/main.js",
+          "dist/renderer.js",
+          "manifest.json",
+          "src/preload.js"
+        ]
+      },
+      "marketArchive": {
+        "repository": "Ikaleio/LiteLoaderQQNT-Markdown",
+        "url": "https://github.com/Ikaleio/LiteLoaderQQNT-Markdown/releases/download/2.4.1/Release.zip",
+        "bytes": 2860377,
+        "sha256": "fbcb9927bbf189e4b1b2a6a00c81ff6c14fb1aaad3dbf425375c794289f0b1b6"
+      }
+    },
+    {
+      "id": "misaliu--liteloaderqqnt-qqcleaner",
+      "repo": "MisaLiu/LiteLoaderQQNT-QQCleaner",
+      "branch": "master",
+      "source": "https://github.com/MisaLiu/LiteLoaderQQNT-QQCleaner",
+      "name": "QQCleaner",
+      "description": "清理 QQ 使用过程中产生的本地缓存。",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "未核实",
+      "categoryId": "productivity",
+      "category": "效率工具",
+      "summary": "清理 QQ 使用过程中产生的本地缓存。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "main",
+        "preload",
+        "renderer"
+      ],
+      "slug": "LLQQCleaner",
+      "version": "1.0.1",
+      "authors": [
+        {
+          "name": "MisaLiu"
+        }
+      ],
+      "marketArchive": {
+        "repository": "MisaLiu/LiteLoaderQQNT-QQCleaner",
+        "url": "https://github.com/MisaLiu/LiteLoaderQQNT-QQCleaner/releases/download/1.0.1/LLQQCleaner.zip",
+        "bytes": 7032,
+        "sha256": "8bce6d7a59ce8b319b8ae70dfcdf94f1a220dade33bff81210c5595a40289006"
+      },
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/MisaLiu/LiteLoaderQQNT-QQCleaner/releases/tag/1.0.1"
+      }
+    },
+    {
+      "id": "misaliu--liteloaderqqnt-pangu",
+      "repo": "MisaLiu/LiteLoaderQQNT-Pangu",
+      "branch": "master",
+      "source": "https://github.com/MisaLiu/LiteLoaderQQNT-Pangu",
+      "name": "Pangu",
+      "description": "排版中英文混排的消息，自动在中文与英文或数字之间留空格。",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "未核实",
+      "categoryId": "chat",
+      "category": "聊天消息",
+      "summary": "排版中英文混排的消息，自动在中文与英文或数字之间留空格。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "main"
+      ],
+      "slug": "LLPangu",
+      "version": "1.0.3",
+      "authors": [
+        {
+          "name": "MisaLiu"
+        }
+      ],
+      "marketArchive": {
+        "repository": "MisaLiu/LiteLoaderQQNT-Pangu",
+        "url": "https://github.com/MisaLiu/LiteLoaderQQNT-Pangu/releases/download/1.0.3/LLPangu.zip",
+        "bytes": 2543,
+        "sha256": "c2e14a82ea5bbac5fba3d152637d808b4e0a8092f61793cf05531d7d55b74045"
+      },
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/MisaLiu/LiteLoaderQQNT-Pangu/releases/tag/1.0.3"
+      }
+    },
+    {
+      "id": "2891954521--liteloaderqqnt-onebotapi-js",
+      "repo": "2891954521/LiteLoaderQQNT-OneBotApi-JS",
+      "branch": "main",
+      "source": "https://github.com/2891954521/LiteLoaderQQNT-OneBotApi-JS",
+      "name": "OneBotApi-JS",
+      "description": "在LiteLoaderQQNT上添加OneBot协议支持",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "未核实",
+      "categoryId": "development",
+      "category": "开发扩展",
+      "summary": "为 QQ 接入 OneBot 协议，供机器人应用调用。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "OneBotApi-JS",
+      "version": "0.2.10",
+      "authors": [
+        {
+          "name": "GreenDog",
+          "link": "https://github.com/2891954521/LiteLoaderQQNT-OneBotApi-JS"
+        }
+      ],
+      "manifestSha256": "64b0dc351ed44dffbfa6b5f5940b0903e8a2bc33c49a65e22840dbacf32b24d5",
+      "delivery": {
+        "kind": "source",
+        "url": "https://github.com/2891954521/LiteLoaderQQNT-OneBotApi-JS/tree/main"
+      },
+      "marketReason": "机器人控制服务的监听与访问授权待适配。"
+    },
+    {
+      "id": "yuyumoko--liteloaderqqnt-plugin-eencode",
+      "repo": "yuyumoko/LiteLoaderQQNT-Plugin-Eencode",
+      "branch": "main",
+      "source": "https://github.com/yuyumoko/LiteLoaderQQNT-Plugin-Eencode",
+      "name": "歪比巴卜",
+      "description": "文字图片消息加密~",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "MIT",
+      "categoryId": "chat",
+      "category": "聊天消息",
+      "summary": "加密聊天中发送的文字和图片。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [
+        "euphony"
+      ],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "eencode",
+      "version": "2.1.4",
+      "authors": [
+        {
+          "name": "erinilis",
+          "link": "https://github.com/yuyumoko"
+        }
+      ],
+      "manifestSha256": "27ae49230b124d8c9873f885d9ca9d3e66499704d4f745f157e9d2bc73897bd9",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/yuyumoko/LiteLoaderQQNT-Plugin-Eencode/releases/tag/2.0.0",
+        "asset": ""
+      },
+      "pack": {
+        "repo": "yuyumoko/LiteLoaderQQNT-Plugin-Eencode",
+        "sourceUrl": "https://codeload.github.com/yuyumoko/LiteLoaderQQNT-Plugin-Eencode/zip/refs/heads/main",
+        "sourceKind": "branch",
+        "localFile": "yuyumoko--LiteLoaderQQNT-Plugin-Eencode.zip",
+        "slug": "eencode",
+        "version": "2.1.4",
+        "inputSha256": "a5b4478c733ac041c8e872a7e6f9a966ac0cc186aa64d40875897186bdb156dd",
+        "packedSha256": "77647e6896320ac8fa81be027b73ec6a93af07fe8a834f0f7f85c2eb5bc386d8",
+        "inputBytes": 1397336,
+        "packedBytes": 1304697,
+        "rootLifted": true,
+        "filesKept": 644,
+        "filesRemoved": 1,
+        "protected": [
+          "injects/main.js",
+          "injects/preload.js",
+          "injects/renderer.js",
+          "manifest.json"
+        ]
+      },
+      "marketReason": "原版文本及文件加解密已通过本地回读；聊天内收发、图片与文件传输仍待验收。"
+    },
+    {
+      "id": "pro-2684--liteloaderqqnt-purlfy",
+      "repo": "PRO-2684/LiteLoaderQQNT-pURLfy",
+      "branch": "main",
+      "source": "https://github.com/daizihan233/LiteLoaderQQNT-pURLfy",
+      "name": "pURLfy",
+      "description": "清理分享链接中的跟踪参数，让网址更便于转发。",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "未核实",
+      "categoryId": "productivity",
+      "category": "效率工具",
+      "summary": "清理分享链接中的跟踪参数，让网址更便于转发。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "purlfy",
+      "version": "0.3.6",
+      "authors": [
+        {
+          "name": "PRO-2684",
+          "link": "https://github.com/PRO-2684"
+        }
+      ],
+      "marketArchive": {
+        "repository": "daizihan233/LiteLoaderQQNT-pURLfy",
+        "url": "https://codeload.github.com/daizihan233/LiteLoaderQQNT-pURLfy/zip/c9d9825dceec6e04124c1d01936f5137da795c9f",
+        "bytes": 437715,
+        "sha256": "d03d59599d8b33965cc60bccf1c8143081f93fe893e03e9af4f3401357c7864e"
+      },
+      "delivery": {
+        "kind": "source",
+        "url": "https://github.com/daizihan233/LiteLoaderQQNT-pURLfy/tree/c9d9825dceec6e04124c1d01936f5137da795c9f"
+      }
+    },
+    {
+      "id": "xtaw--liteloaderqqnt-euphony",
+      "repo": "xtaw/LiteLoaderQQNT-Euphony",
+      "branch": "master",
+      "source": "https://github.com/xtaw/LiteLoaderQQNT-Euphony",
+      "name": "Euphony",
+      "description": "一个为LiteLoaderQQNT插件提供基础功能的依赖",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "未核实",
+      "categoryId": "development",
+      "category": "开发扩展",
+      "summary": "为其他 LiteLoader 插件提供共用功能，作为它们的前置依赖。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "euphony",
+      "version": "1.1.1",
+      "authors": [
+        {
+          "name": "xtaw",
+          "link": "https://github.com/xtaw"
+        }
+      ],
+      "manifestSha256": "c471ce6f5d3a91c55d834bfd260436dd96ee1a2f1b5b1e22e697fba6a62a0d43",
+      "delivery": {
+        "kind": "source",
+        "url": "https://github.com/xtaw/LiteLoaderQQNT-Euphony/tree/master"
+      },
+      "pack": {
+        "repo": "xtaw/LiteLoaderQQNT-Euphony",
+        "sourceUrl": "https://codeload.github.com/xtaw/LiteLoaderQQNT-Euphony/zip/refs/heads/master",
+        "sourceKind": "branch",
+        "localFile": "xtaw--LiteLoaderQQNT-Euphony.zip",
+        "slug": "euphony",
+        "version": "1.1.1",
+        "inputSha256": "481caade0a49ab4566690e3b0201ee2e164b371721a19bb60df319ad63038299",
+        "packedSha256": "f70e265e81aa6ebb4b131fbb27bd0182bc32b732e4a77f17c1d14f03d96cc6b0",
+        "inputBytes": 29685,
+        "packedBytes": 25361,
+        "rootLifted": true,
+        "filesKept": 28,
+        "filesRemoved": 0,
+        "protected": [
+          "manifest.json",
+          "src/main/main.js",
+          "src/main/preload.js",
+          "src/main/renderer.js"
+        ]
+      },
+      "marketReason": "原版三个入口和消息模型已通过独立 Electron 验收，账号接口与真实收发尚待验证。"
+    },
+    {
+      "id": "pk5ls20--liteloaderqqnt-nekoimagegallerysearch",
+      "repo": "pk5ls20/LiteLoaderQQNT-NekoImageGallerySearch",
+      "branch": "main",
+      "source": "https://github.com/NekoImageLand/LiteLoaderQQNT-NekoImageGallerySearch",
+      "name": "NekoImageGallerySearch",
+      "description": "Another web UI for NekoImageGallery, seamlessly integrated with NTQQ through LiteLoaderQQNT",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "未核实",
+      "categoryId": "media",
+      "category": "媒体工具",
+      "summary": "在 QQ 内搜索 NekoImageGallery 图库中的图片。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "image_search",
+      "version": "0.2.1",
+      "authors": [
+        {
+          "name": "pk5ls20",
+          "link": "https://github.com/pk5ls20"
+        }
+      ],
+      "manifestSha256": "3c6b9342a750a4c1efdfe7dc88f95c44e87c6370c607988fb54af5367b44b613",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/NekoImageLand/LiteLoaderQQNT-NekoImageGallerySearch/releases/tag/v0.2.1"
+      },
+      "pack": {
+        "repo": "pk5ls20/LiteLoaderQQNT-NekoImageGallerySearch",
+        "sourceUrl": "https://github.com/pk5ls20/LiteLoaderQQNT-NekoImageGallerySearch/releases/download/v0.2.1/LiteLoaderQQNT-NekoImage.zip",
+        "sourceKind": "release",
+        "localFile": "pk5ls20--LiteLoaderQQNT-NekoImageGallerySearch.zip",
+        "slug": "image_search",
+        "version": "0.2.1",
+        "inputSha256": "56310ff0ae476861099f1e0bbe962b481ee7036d5a1f3ca6ce685d8f7bd16f8e",
+        "packedSha256": "94deb7d1a52deaccd9177dc4acdbaa50b58ea42077da8a00e5c9d795f0c61e49",
+        "inputBytes": 2321143,
+        "packedBytes": 2317258,
+        "rootLifted": true,
+        "filesKept": 8,
+        "filesRemoved": 0,
+        "protected": [
+          "main/main.js",
+          "manifest.json",
+          "preload/preload.js",
+          "renderer/renderer.mjs"
+        ]
+      },
+      "marketArchive": {
+        "repository": "NekoImageLand/LiteLoaderQQNT-NekoImageGallerySearch",
+        "url": "https://github.com/NekoImageLand/LiteLoaderQQNT-NekoImageGallerySearch/releases/download/v0.2.1/LiteLoaderQQNT-NekoImage.zip",
+        "bytes": 2321143,
+        "sha256": "56310ff0ae476861099f1e0bbe962b481ee7036d5a1f3ca6ce685d8f7bd16f8e"
+      }
+    },
+    {
+      "id": "hunyan1--liteloaderqqnt-consent",
+      "repo": "hunyan1/LiteLoaderQQNT-Consent",
+      "branch": "master",
+      "source": "https://github.com/hunyan1/LiteLoaderQQNT-Consent",
+      "name": "自动同意好友",
+      "description": "一个自动同意好友的插件！",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "未核实",
+      "categoryId": "chat",
+      "category": "聊天消息",
+      "summary": "自动同意收到的好友申请。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "main"
+      ],
+      "slug": "consent",
+      "version": "0.1.0",
+      "authors": [
+        {
+          "name": "hunyan1",
+          "link": "https://github.com/hunyan1"
+        }
+      ],
+      "manifestSha256": "fe93f23420b815f404acb8f5cae2892f85794b2f65591e8e40dc84a651a02204",
+      "delivery": {
+        "kind": "source",
+        "url": "https://github.com/hunyan1/LiteLoaderQQNT-Consent/tree/7ab95ff5088c96d33ffe27ff10ee3764f82807a5"
+      },
+      "marketArchive": {
+        "repository": "hunyan1/LiteLoaderQQNT-Consent",
+        "url": "https://codeload.github.com/hunyan1/LiteLoaderQQNT-Consent/zip/7ab95ff5088c96d33ffe27ff10ee3764f82807a5",
+        "bytes": 2718,
+        "sha256": "2ffbbeb0930854bdd3e808abfced6488ca98f7f49cb54f9f9baa705bfa90a679"
+      }
+    },
+    {
+      "id": "eticeweng--liteloaderqqnt-editor-auto-script",
+      "repo": "Eticeweng/LiteLoaderQQNT-Editor-Auto-Script",
+      "branch": "main",
+      "source": "https://github.com/Eticeweng/LiteLoaderQQNT-Editor-Auto-Script",
+      "name": "Editor Auto Script",
+      "description": "为QQNT编辑区域添加拦截格式化字符串指令的功能，将对应匹配的指令字符串替换为对应指令的文字输出或者执行代码",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "未核实",
+      "categoryId": "productivity",
+      "category": "效率工具",
+      "summary": "在消息输入框用自定义指令插入文字或执行脚本。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "editor_auto_script",
+      "version": "0.1.0",
+      "authors": [
+        {
+          "name": "eticeweng",
+          "link": "https://github.com/eticeweng"
+        }
+      ],
+      "manifestSha256": "7d0f2c5fa5015af87d07f14186799cb8da80b32a35d4cac145b2d10b16f4b137",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/Eticeweng/LiteLoaderQQNT-Editor-Auto-Script/releases/tag/0.1.0"
+      },
+      "marketArchive": {
+        "repository": "Eticeweng/LiteLoaderQQNT-Editor-Auto-Script",
+        "url": "https://github.com/Eticeweng/LiteLoaderQQNT-Editor-Auto-Script/releases/download/0.1.0/LiteLoaderQQNT-Editor-Auto-Script.zip",
+        "bytes": 8560,
+        "sha256": "e44a7c953553d498f963597be39a407c9bd01c9c7d0d9de5f7ff07677ae5d719"
+      }
+    },
+    {
+      "id": "eticeweng--liteloaderqqnt-link-preview",
+      "repo": "Eticeweng/LiteLoaderQQNT-Link-Preview",
+      "branch": "master",
+      "source": "https://github.com/Eticeweng/LiteLoaderQQNT-Link-Preview",
+      "name": "Link Preview",
+      "description": "为聊天区域中的所有链接添加其网页标题和图标，适用于所有http或https协议的链接",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "未核实",
+      "categoryId": "chat",
+      "category": "聊天消息",
+      "summary": "在聊天中的网页链接旁显示网页标题和网站图标。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "link_preview",
+      "version": "0.1.3",
+      "authors": [
+        {
+          "name": "eticeweng",
+          "link": "https://github.com/eticeweng"
+        }
+      ],
+      "manifestSha256": "8dbbf95a0fefaab7387ec56ec8a5e559a3b67399ff21a11603a275535f2acdaf",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/Eticeweng/LiteLoaderQQNT-Link-Preview/releases/tag/0.1.3"
+      },
+      "pack": {
+        "repo": "Eticeweng/LiteLoaderQQNT-Link-Preview",
+        "sourceUrl": "https://github.com/Eticeweng/LiteLoaderQQNT-Link-Preview/releases/download/0.1.3/LiteLoaderQQNT-Link-Preview.zip",
+        "sourceKind": "release",
+        "localFile": "Eticeweng--LiteLoaderQQNT-Link-Preview.zip",
+        "slug": "link_preview",
+        "version": "0.1.3",
+        "inputSha256": "b971921fc7070327849d177e446ace5c4d0b0eb122679c8d1939fc5de03e7943",
+        "packedSha256": "6e9447d5ad1665ade0ced210553bcb138ab481f6d3bd86d899ef8284af40d90b",
+        "inputBytes": 7563,
+        "packedBytes": 7425,
+        "rootLifted": false,
+        "filesKept": 7,
+        "filesRemoved": 0,
+        "protected": [
+          "manifest.json",
+          "src/main.js",
+          "src/preload.js",
+          "src/renderer.js"
+        ]
+      },
+      "marketArchive": {
+        "repository": "Eticeweng/LiteLoaderQQNT-Link-Preview",
+        "url": "https://github.com/Eticeweng/LiteLoaderQQNT-Link-Preview/releases/download/0.1.3/LiteLoaderQQNT-Link-Preview.zip",
+        "bytes": 7563,
+        "sha256": "b971921fc7070327849d177e446ace5c4d0b0eb122679c8d1939fc5de03e7943"
+      }
+    },
+    {
+      "id": "server-wx--liteloaderqqnt-translate",
+      "repo": "Server-WX/LiteLoaderQQNT-Translate",
+      "branch": "master",
+      "source": "https://github.com/Server-WX/LiteLoaderQQNT-Translate",
+      "name": "LiteLoaderQQNT-Translate",
+      "description": "未能取得清单，可到原仓查看。",
+      "maintained": false,
+      "status": "unavailable",
+      "license": "未核实",
+      "categoryId": "chat",
+      "category": "聊天消息",
+      "summary": "在 QQ 聊天中翻译消息内容。",
+      "platforms": [],
+      "dependencies": [],
+      "entrypoints": [],
+      "note": "目录快照中没有可读取的 v4 清单。",
+      "marketReason": "原作者仓库和发行包地址返回 404。"
+    },
+    {
+      "id": "adproqwq--liteloaderqqnt-autosendmessages",
+      "repo": "adproqwq/LiteLoaderQQNT-AutoSendMessages",
+      "branch": "main",
+      "source": "https://github.com/adproqwq/LiteLoaderQQNT-AutoSendMessages",
+      "name": "定时消息",
+      "description": "定时自动发送消息，允许定时发送、定群发送、自定义消息内容",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "GPL-3.0",
+      "categoryId": "chat",
+      "category": "聊天消息",
+      "summary": "按预设时间向指定群聊发送写好的消息。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [
+        "euphony",
+        "LiteLoaderQQNT_CheckUpdateModule"
+      ],
+      "entrypoints": [
+        "main",
+        "preload",
+        "renderer"
+      ],
+      "slug": "auto_send_messages",
+      "version": "1.7.0",
+      "authors": [
+        {
+          "name": "Adpro",
+          "link": "https://github.com/adproqwq"
+        }
+      ],
+      "manifestSha256": "fa855ab81484d6604ad46d038708d9ad9a9b8af12cb1992b1d9907c104be90b4",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/adproqwq/LiteLoaderQQNT-AutoSendMessages/releases/tag/v1.7.0",
+        "asset": "auto_send_messages.zip"
+      },
+      "marketReason": "原版需在后台按账号解析联系人并定时投递，依赖带账号授权的发送接口。"
+    },
+    {
+      "id": "xinyihl--liteloaderqqnt-plugininstaller",
+      "repo": "xinyihl/LiteLoaderQQNT-PluginInstaller",
+      "branch": "main",
+      "source": "https://github.com/xinyihl/LiteLoaderQQNT-PluginInstaller",
+      "name": "PluginInstaller",
+      "description": "插件安装器",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "MIT",
+      "categoryId": "productivity",
+      "category": "效率工具",
+      "summary": "在 QQ 中安装 LiteLoader 插件。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "main",
+        "preload",
+        "renderer"
+      ],
+      "slug": "plugininstaller",
+      "version": "1.3.1",
+      "authors": [
+        {
+          "name": "xinyihl",
+          "link": "https://github.com/xinyihl"
+        }
+      ],
+      "manifestSha256": "0168801f7f49b802e4b87f95f29a3429c35400aeaaf0e296394715b6cc538645",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/xinyihl/LiteLoaderQQNT-PluginInstaller/releases/tag/v1.3.0",
+        "asset": "Plugininstaller-release.zip"
+      },
+      "marketReason": "系统 URL 协议可触发另一条装包流程，需要接入用户确认和包校验。"
+    },
+    {
+      "id": "ltxhhz--ll-plugin-list-viewer",
+      "repo": "ltxhhz/LL-plugin-list-viewer",
+      "branch": "main",
+      "source": "https://github.com/ltxhhz/LL-plugin-list-viewer",
+      "name": "插件列表查看",
+      "description": "插件列表查看·安装·更新",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "GPL-3.0",
+      "categoryId": "productivity",
+      "category": "效率工具",
+      "summary": "在 QQ 里浏览插件列表，安装插件并检查更新。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "main",
+        "preload",
+        "renderer"
+      ],
+      "slug": "list-viewer",
+      "version": "1.5.1",
+      "authors": [
+        {
+          "name": "ltxhhz",
+          "link": "https://github.com/ltxhhz"
+        }
+      ],
+      "manifestSha256": "dc5c37de9c76310e1ecfa9912aead31b34ed74a2bf486af19d234d5ad3a27154",
+      "delivery": {
+        "kind": "source",
+        "url": "https://github.com/ltxhhz/LL-plugin-list-viewer/tree/main"
+      },
+      "marketReason": "原版使用独立的下载和安装路径，需要接入框架安装队列。"
+    },
+    {
+      "id": "adproqwq--liteloaderqqnt-checkupdatemodule",
+      "repo": "adproqwq/LiteLoaderQQNT-CheckUpdateModule",
+      "branch": "main",
+      "source": "https://github.com/adproqwq/LiteLoaderQQNT-CheckUpdateModule",
+      "name": "插件检测更新API",
+      "description": "为LiteLoaderQQNT插件开发者提供一个插件检测、下载更新的API",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "GPL-3.0",
+      "categoryId": "development",
+      "category": "开发扩展",
+      "summary": "为插件开发者提供检查和下载插件更新的接口。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "main",
+        "preload",
+        "renderer"
+      ],
+      "slug": "LiteLoaderQQNT_CheckUpdateModule",
+      "version": "1.7.1",
+      "authors": [
+        {
+          "name": "Adpro",
+          "link": "https://github.com/adproqwq"
+        }
+      ],
+      "manifestSha256": "6de8b006ff45364bcea15ac3b0f926e751e3d93320beb7d0e12ada7fb121da84",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/adproqwq/LiteLoaderQQNT-CheckUpdateModule/releases/tag/v1.7.1"
+      },
+      "pack": {
+        "repo": "adproqwq/LiteLoaderQQNT-CheckUpdateModule",
+        "sourceUrl": "https://github.com/adproqwq/LiteLoaderQQNT-CheckUpdateModule/releases/download/v1.7.1/LiteLoaderQQNT_CheckUpdateModule.zip",
+        "sourceKind": "release",
+        "localFile": "adproqwq--LiteLoaderQQNT-CheckUpdateModule.zip",
+        "slug": "LiteLoaderQQNT_CheckUpdateModule",
+        "version": "1.7.1",
+        "inputSha256": "8a243c9528561edd22de921caa527b86d30a675c9dc51203e24aef68f84b98bf",
+        "packedSha256": "c1a55d8c70a23683bff26aa082e286aa518aefe4578f092588a7d663f2503de2",
+        "inputBytes": 123227,
+        "packedBytes": 40689,
+        "rootLifted": false,
+        "filesKept": 8,
+        "filesRemoved": 0,
+        "protected": [
+          "main/index.js",
+          "manifest.json",
+          "preload/index.js",
+          "renderer/index.js"
+        ]
+      },
+      "marketArchive": {
+        "repository": "adproqwq/LiteLoaderQQNT-CheckUpdateModule",
+        "url": "https://github.com/adproqwq/LiteLoaderQQNT-CheckUpdateModule/releases/download/v1.7.1/LiteLoaderQQNT_CheckUpdateModule.zip",
+        "bytes": 123227,
+        "sha256": "8a243c9528561edd22de921caa527b86d30a675c9dc51203e24aef68f84b98bf"
+      }
+    },
+    {
+      "id": "wangyz1999--liteloaderqqnt-gpt-reply",
+      "repo": "wangyz1999/LiteLoaderQQNT-GPT-Reply",
+      "branch": "main",
+      "source": "https://github.com/wangyz1999/LiteLoaderQQNT-GPT-Reply",
+      "name": "GPT-Reply",
+      "description": "在 QQNT 直接使用ChatGPT进行回复",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "MIT",
+      "categoryId": "chat",
+      "category": "聊天消息",
+      "summary": "通过 ChatGPT 为 QQ 对话生成回复。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "gpt_reply",
+      "version": "v2.0.1",
+      "authors": [
+        {
+          "name": "wangyz1999",
+          "link": "https://github.com/wangyz1999"
+        }
+      ],
+      "manifestSha256": "d0ace8f0992d578b3158a5e3981d29dc1959d086e3832437b9f2e31601730749",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/wangyz1999/LiteLoaderQQNT-GPT-Reply/releases/tag/v2.0.1"
+      },
+      "pack": {
+        "repo": "wangyz1999/LiteLoaderQQNT-GPT-Reply",
+        "sourceUrl": "https://codeload.github.com/wangyz1999/LiteLoaderQQNT-GPT-Reply/zip/refs/tags/v2.0.1",
+        "sourceKind": "tag",
+        "localFile": "wangyz1999--LiteLoaderQQNT-GPT-Reply.zip",
+        "slug": "gpt_reply",
+        "version": "v2.0.1",
+        "inputSha256": "436e6994fbc306ce31d5cda0d42e3268901337514094ae5e2e54c611d2573169",
+        "packedSha256": "2f312c7fe28955b8c5eb5b1e0c3edeceb42160a9d0b673b6a864c7da7b4462bd",
+        "inputBytes": 1521946,
+        "packedBytes": 1519906,
+        "rootLifted": true,
+        "filesKept": 20,
+        "filesRemoved": 0,
+        "protected": [
+          "manifest.json",
+          "src/main.js",
+          "src/preload.js",
+          "src/renderer.js"
+        ]
+      },
+      "marketArchive": {
+        "repository": "wangyz1999/LiteLoaderQQNT-GPT-Reply",
+        "url": "https://github.com/wangyz1999/LiteLoaderQQNT-GPT-Reply/releases/download/v2.0.1/LightLoaderQQNT-GPT-Reply.zip",
+        "bytes": 3313110,
+        "sha256": "ec47f4d1b71ba8c3d7538392ae593b3734798af3d2a007c5787696ecb930cd4c"
+      }
+    },
+    {
+      "id": "xtaw--liteloaderqqnt-daily-card",
+      "repo": "xtaw/LiteLoaderQQNT-Daily-Card",
+      "branch": "master",
+      "source": "https://github.com/xtaw/LiteLoaderQQNT-Daily-Card",
+      "name": "Daily Card",
+      "description": "一个用于自动抽取每日幸运字符的插件",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "未核实",
+      "categoryId": "chat",
+      "category": "聊天消息",
+      "summary": "自动抽取 QQ 的每日幸运字符。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [
+        "euphony"
+      ],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "daily_card",
+      "version": "1.0.3",
+      "authors": [
+        {
+          "name": "xtaw",
+          "link": "https://github.com/xtaw"
+        }
+      ],
+      "manifestSha256": "82a0097b1b50ebec6fc879c752af9a39ac7ef784eef0fe03caeb4f4a0c1f0a5d",
+      "delivery": {
+        "kind": "source",
+        "url": "https://github.com/xtaw/LiteLoaderQQNT-Daily-Card/tree/master"
+      },
+      "pack": {
+        "repo": "xtaw/LiteLoaderQQNT-Daily-Card",
+        "sourceUrl": "https://codeload.github.com/xtaw/LiteLoaderQQNT-Daily-Card/zip/refs/heads/master",
+        "sourceKind": "branch",
+        "localFile": "xtaw--LiteLoaderQQNT-Daily-Card.zip",
+        "slug": "daily_card",
+        "version": "1.0.3",
+        "inputSha256": "0241e5377b5660c10d542529877dae51f9ab27c93b7c23490e6685050e2e95d4",
+        "packedSha256": "84f667d13d1c9103a8d8eee8a7ac19907eeb6a556f7c22744ee087948ed3c78d",
+        "inputBytes": 17041,
+        "packedBytes": 13914,
+        "rootLifted": true,
+        "filesKept": 15,
+        "filesRemoved": 0,
+        "protected": [
+          "manifest.json",
+          "src/main.js",
+          "src/preload.js",
+          "src/renderer.js"
+        ]
+      },
+      "marketReason": "已补全原版 Euphony 依赖，账号凭据和服务端抽卡资格仍影响实际抽卡流程。"
+    },
+    {
+      "id": "syrieyume--starrail_ui",
+      "repo": "SyrieYume/starrail_ui",
+      "branch": "main",
+      "source": "https://github.com/SyrieYume/starrail_ui",
+      "name": "仿星穹铁道短信UI",
+      "description": "仿照星穹铁道中的角色短信界面的UI.",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "MIT",
+      "categoryId": "theme",
+      "category": "主题美化",
+      "summary": "将聊天界面换成《崩坏：星穹铁道》的短信样式。",
+      "platforms": [
+        "win32",
+        "darwin",
+        "linux"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "starrail_ui",
+      "version": "0.2.1",
+      "authors": [
+        {
+          "name": "Syrie",
+          "link": "https://github.com/SyrieYume"
+        }
+      ],
+      "manifestSha256": "97d031c1fd60123d5c25049b1bbbe9f9b121af538c85f91d5721f31becdcadd6",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/SyrieYume/starrail_ui/releases/tag/v0.2.1"
+      },
+      "pack": {
+        "repo": "SyrieYume/starrail_ui",
+        "sourceUrl": "https://github.com/SyrieYume/starrail_ui/releases/latest/download/starrail_ui.zip",
+        "sourceKind": "release",
+        "localFile": "SyrieYume--starrail_ui.zip",
+        "slug": "starrail_ui",
+        "version": "0.2.1",
+        "inputSha256": "9dc05061e403ecc884f629268af05b8d8953f181daea4316e3a227ec0e970b3f",
+        "packedSha256": "79f97acb87091396cd6ba37395ce4e2d8efe72faafa7a08c7dc0bd3872c8bdf0",
+        "inputBytes": 8272436,
+        "packedBytes": 8248251,
+        "rootLifted": false,
+        "filesKept": 29,
+        "filesRemoved": 0,
+        "protected": [
+          "manifest.json",
+          "src/main.js",
+          "src/preload.js",
+          "src/renderer.js"
+        ]
+      },
+      "marketArchive": {
+        "repository": "SyrieYume/starrail_ui",
+        "url": "https://github.com/SyrieYume/starrail_ui/releases/download/v0.2.1/starrail_ui.zip",
+        "bytes": 8272436,
+        "sha256": "9dc05061e403ecc884f629268af05b8d8953f181daea4316e3a227ec0e970b3f"
+      }
+    },
+    {
+      "id": "pro-2684--protocio",
+      "repo": "PRO-2684/protocio",
+      "branch": "main",
+      "source": "https://github.com/PRO-2684/protocio",
+      "name": "protocio",
+      "description": "未能取得清单，可到原仓查看。",
+      "maintained": false,
+      "status": "unavailable",
+      "license": "未核实",
+      "categoryId": "development",
+      "category": "开发扩展",
+      "summary": "注册自定义链接协议，让对应插件接收并处理链接。",
+      "platforms": [],
+      "dependencies": [],
+      "entrypoints": [],
+      "note": "目录快照中没有可读取的 v4 清单。",
+      "marketReason": "已找到作者的 v4 提交，系统协议唤起其他插件的操作还需经过用户确认。"
+    },
+    {
+      "id": "zilewang7--liteloaderqqnt-esc-shortcut-key",
+      "repo": "zilewang7/LiteLoaderQQNT-Esc-Shortcut-Key",
+      "branch": "master",
+      "source": "https://github.com/zilewang7/LiteLoaderQQNT-Esc-Shortcut-Key",
+      "name": "ESC 快捷键",
+      "description": "在 QQNT 中使用 esc 来返回上一级 (退出当前聊天)",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "GPL-3.0",
+      "categoryId": "interface",
+      "category": "界面优化",
+      "summary": "按 Esc 退出当前聊天，返回上一级界面。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "main",
+        "preload",
+        "renderer"
+      ],
+      "slug": "LiteLoaderQQNT-Esc-Shortcut-Key",
+      "version": "0.2.2",
+      "authors": [
+        {
+          "name": "DDC",
+          "link": "https://github.com/zilewang7"
+        }
+      ],
+      "manifestSha256": "cb496c181689fb7b20a0e385668b7f3770cc10d08d2a1aaf45b8f0f87b2169b5",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/zilewang7/LiteLoaderQQNT-Esc-Shortcut-Key/releases/tag/0.2.2",
+        "asset": "esc-shortcut-key.zip"
+      }
+    },
+    {
+      "id": "xiawusharve--liteloaderqqnt-mergemessage",
+      "repo": "XiaWuSharve/LiteLoaderQQNT-MergeMessage",
+      "branch": "main",
+      "source": "https://github.com/XiaWuSharve/LiteLoaderQQNT-MergeMessage",
+      "name": "消息聚合",
+      "description": "LiteLoaderQQNT消息聚合插件",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "未核实",
+      "categoryId": "chat",
+      "category": "聊天消息",
+      "summary": "把收到的消息汇成滚动文本，并保存到文件。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [
+        "euphony"
+      ],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "merge_messages",
+      "version": "0.1.0",
+      "authors": [
+        {
+          "name": "康米Commie",
+          "link": "https://github.com/XiaWuSharve"
+        }
+      ],
+      "manifestSha256": "2f7e798f280bb2661e51de14a45d44caed6862e5acbe3d7c0ff36b32fca6d5f5",
+      "delivery": {
+        "kind": "source",
+        "url": "https://github.com/XiaWuSharve/LiteLoaderQQNT-MergeMessage/tree/a59b85a7c34897e4eb8d9be255fa6068424994e3"
+      },
+      "pack": {
+        "repo": "XiaWuSharve/LiteLoaderQQNT-MergeMessage",
+        "sourceUrl": "https://codeload.github.com/XiaWuSharve/LiteLoaderQQNT-MergeMessage/zip/refs/heads/main",
+        "sourceKind": "branch",
+        "localFile": "XiaWuSharve--LiteLoaderQQNT-MergeMessage.zip",
+        "slug": "merge_messages",
+        "version": "0.1.0",
+        "inputSha256": "523e4ffe39331d438ca4e5d477f636aee863807dcc1cc3fb88e224da5aadc14f",
+        "packedSha256": "042c3d6c47cadf272d639fbcbb47947444041bf585ca76092df2d3071ad8df5c",
+        "inputBytes": 35843,
+        "packedBytes": 29988,
+        "rootLifted": true,
+        "filesKept": 34,
+        "filesRemoved": 0,
+        "protected": [
+          "manifest.json",
+          "src/main.js",
+          "src/preload.js",
+          "src/renderer.js"
+        ]
+      },
+      "note": "0.1.0 使用原版 Euphony。请先安装并启用 euphony，再安装消息聚合。插件本身没有设置页。",
+      "marketArchive": {
+        "repository": "XiaWuSharve/LiteLoaderQQNT-MergeMessage",
+        "url": "https://codeload.github.com/XiaWuSharve/LiteLoaderQQNT-MergeMessage/zip/a59b85a7c34897e4eb8d9be255fa6068424994e3",
+        "bytes": 39371,
+        "sha256": "890d183fe867701ab75d4814f342ad25b097f2bb8d2d59d20bb9619dac89d0f0"
+      }
+    },
+    {
+      "id": "brx86--liteloaderqqnt-remove-suffix",
+      "repo": "brx86/LiteLoaderQQNT-Remove-Suffix",
+      "branch": "main",
+      "source": "https://github.com/brx86/LiteLoaderQQNT-Remove-Suffix",
+      "name": "移除小尾巴",
+      "description": "LiteLoaderQQNT的去除小尾巴插件",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "未核实",
+      "categoryId": "chat",
+      "category": "聊天消息",
+      "summary": "在消息显示时移除匹配的结尾文字，例如「喵～」。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer"
+      ],
+      "slug": "plugin_remove_suffix",
+      "version": "0.1.5",
+      "authors": [
+        {
+          "name": "Ayatale",
+          "link": "https://github.com/brx86"
+        }
+      ],
+      "manifestSha256": "73ceed3b200cd4f98874b1758449b93938de67232689b41e90a369310a3f1738",
+      "delivery": {
+        "kind": "source",
+        "url": "https://github.com/brx86/LiteLoaderQQNT-Remove-Suffix/tree/da69a08fc48663de77544c0584d21ad846e5e5ef"
+      },
+      "pack": {
+        "repo": "brx86/LiteLoaderQQNT-Remove-Suffix",
+        "sourceUrl": "https://codeload.github.com/brx86/LiteLoaderQQNT-Remove-Suffix/zip/refs/tags/0.1.5",
+        "sourceKind": "tag",
+        "localFile": "brx86--LiteLoaderQQNT-Remove-Suffix.zip",
+        "slug": "plugin_remove_suffix",
+        "version": "0.1.5",
+        "inputSha256": "27b4399bb5d817f143d26396a6c074bd10807a95614d83a745e3847166035f0e",
+        "packedSha256": "a2fb8a584af71c2ee27a6061424998d29c96cc1b009bbbd1cf1c639bc3dd9253",
+        "inputBytes": 21266,
+        "packedBytes": 20810,
+        "rootLifted": true,
+        "filesKept": 6,
+        "filesRemoved": 0,
+        "protected": [
+          "manifest.json",
+          "renderer.js"
+        ]
+      },
+      "marketArchive": {
+        "repository": "brx86/LiteLoaderQQNT-Remove-Suffix",
+        "url": "https://codeload.github.com/brx86/LiteLoaderQQNT-Remove-Suffix/zip/da69a08fc48663de77544c0584d21ad846e5e5ef",
+        "bytes": 22032,
+        "sha256": "6d2852eae3d49a3ba8c8984fb5b4204a46a29b8496d27db34e4eba802d03ea68"
+      }
+    },
+    {
+      "id": "mingxuangame--liteloaderqqnt-emojifix",
+      "repo": "MingxuanGame/LiteLoaderQQNT-emojifix",
+      "branch": "main",
+      "source": "https://github.com/MingxuanGame/LiteLoaderQQNT-emojifix",
+      "name": "Emoji 修复",
+      "description": "Patch QQ 的 Emoji 字体",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "MIT",
+      "categoryId": "interface",
+      "category": "界面优化",
+      "summary": "调整 QQ 使用的 Emoji 字体，修正表情符号的显示。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer"
+      ],
+      "slug": "emojifix",
+      "version": "0.2.1",
+      "authors": [
+        {
+          "name": "MingxuanGame",
+          "link": "https://github.com/MingxuanGame"
+        }
+      ],
+      "manifestSha256": "8bc33ffb4a0d9c7bac65e81492ced698cc42577f5e71d06e852379d6c7d1e287",
+      "delivery": {
+        "kind": "source",
+        "url": "https://github.com/MingxuanGame/LiteLoaderQQNT-emojifix/tree/cedbadfda794a29779d58b43d8b442931d2fddcd"
+      },
+      "pack": {
+        "repo": "MingxuanGame/LiteLoaderQQNT-emojifix",
+        "sourceUrl": "https://codeload.github.com/MingxuanGame/LiteLoaderQQNT-emojifix/zip/refs/tags/v0.2.1",
+        "sourceKind": "tag",
+        "localFile": "MingxuanGame--LiteLoaderQQNT-emojifix.zip",
+        "slug": "emojifix",
+        "version": "0.2.1",
+        "inputSha256": "407ed772796914eafee25d94ad3a422feb3a848b64223c309a92277af67a0090",
+        "packedSha256": "88f60077334e5c5af575d728adf546324424b8b1b254d2df4fa994bfb994371b",
+        "inputBytes": 2417,
+        "packedBytes": 2203,
+        "rootLifted": true,
+        "filesKept": 4,
+        "filesRemoved": 0,
+        "protected": [
+          "manifest.json",
+          "renderer.js"
+        ]
+      },
+      "note": "原版使用旧的 author 字段。本框架在读取时将它转成作者列表，原始文件不需改动。",
+      "marketArchive": {
+        "repository": "MingxuanGame/LiteLoaderQQNT-emojifix",
+        "url": "https://codeload.github.com/MingxuanGame/LiteLoaderQQNT-emojifix/zip/cedbadfda794a29779d58b43d8b442931d2fddcd",
+        "bytes": 2767,
+        "sha256": "04475b83589610f1ae88d57ecda8e788bd09ef031b16bbf58fa98ef16d785042"
+      }
+    },
+    {
+      "id": "huankong233--liteloaderqqnt-hk-theme",
+      "repo": "huankong233/LiteLoaderQQNT-HK-Theme",
+      "branch": "main",
+      "source": "https://github.com/huankong233/LiteLoaderQQNT-HK-Theme",
+      "name": "HK主题",
+      "description": "自制轻量级主题,偏向深色",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "MIT",
+      "categoryId": "theme",
+      "category": "主题美化",
+      "summary": "为 QQ 应用偏深色的轻量主题。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "LiteLoaderQQNT-HK-Theme",
+      "version": "1.0.6",
+      "authors": [
+        {
+          "name": "huan_kong",
+          "link": "https://github.com/huankong233"
+        }
+      ],
+      "manifestSha256": "defa5caa76072f5a1745141749160d161b0489a32b0c186573fb5748a0a7a3ca",
+      "delivery": {
+        "kind": "source",
+        "url": "https://github.com/huankong233/LiteLoaderQQNT-HK-Theme/tree/ab0d55d6edaf6b3ce979b2e6421afc08049501d1"
+      },
+      "pack": {
+        "repo": "huankong233/LiteLoaderQQNT-HK-Theme",
+        "sourceUrl": "https://codeload.github.com/huankong233/LiteLoaderQQNT-HK-Theme/zip/refs/heads/main",
+        "sourceKind": "branch",
+        "localFile": "huankong233--LiteLoaderQQNT-HK-Theme.zip",
+        "slug": "LiteLoaderQQNT-HK-Theme",
+        "version": "1.0.6",
+        "inputSha256": "62a4d42bca719fc98553bd34c1b917b71a0e6a43c8d69c16071105ab21bea7c3",
+        "packedSha256": "0ec89516c0ba50ab702ed6aca038c668b28f91cbe74d6948b1fec49cbca41306",
+        "inputBytes": 25609,
+        "packedBytes": 24323,
+        "rootLifted": true,
+        "filesKept": 13,
+        "filesRemoved": 0,
+        "protected": [
+          "manifest.json",
+          "src/main.js",
+          "src/preload.js",
+          "src/renderer.js"
+        ]
+      },
+      "marketArchive": {
+        "repository": "huankong233/LiteLoaderQQNT-HK-Theme",
+        "url": "https://codeload.github.com/huankong233/LiteLoaderQQNT-HK-Theme/zip/ab0d55d6edaf6b3ce979b2e6421afc08049501d1",
+        "bytes": 26833,
+        "sha256": "7a74c1d103dd31c2c8481f6e52e6fb558a46cd690333ddf72d8ce414693f12cc"
+      }
+    },
+    {
+      "id": "bakyrd--qqscreenshotswitch",
+      "repo": "bakyrd/QQScreenshotSwitch",
+      "branch": "master",
+      "source": "https://github.com/bakyrd/QQScreenshotSwitch",
+      "name": "QQScreenshotSwitch",
+      "description": "切换 QQ 新版/旧版截图",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "未核实",
+      "categoryId": "media",
+      "category": "媒体工具",
+      "summary": "在 QQ 的新版截图工具和旧版截图工具之间切换。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "main"
+      ],
+      "slug": "qqsss",
+      "version": "1.0.2",
+      "authors": [
+        {
+          "name": "Il Harper",
+          "link": "https://github.com/ilharp"
+        }
+      ],
+      "manifestSha256": "759554cb08ddfd231ec114f2b59b30cf923e98ad397495d413efb1487ded7961",
+      "delivery": {
+        "kind": "source",
+        "url": "https://github.com/bakyrd/QQScreenshotSwitch/tree/6a496e858fd92d3175a0c7f61f7ad6389d716196"
+      },
+      "pack": {
+        "repo": "bakyrd/QQScreenshotSwitch",
+        "sourceUrl": "https://codeload.github.com/bakyrd/QQScreenshotSwitch/zip/refs/heads/master",
+        "sourceKind": "branch",
+        "localFile": "bakyrd--QQScreenshotSwitch.zip",
+        "slug": "qqsss",
+        "version": "1.0.2",
+        "inputSha256": "541bb1c03956c1b9142e3ed2d6bc7a516f6d99854227ba85eca417fc71626ae7",
+        "packedSha256": "d71c3fce1368ef0a66579dbd128ea7b0f29a36355ef06bf8abb569e2ae71b4b7",
+        "inputBytes": 32233,
+        "packedBytes": 31967,
+        "rootLifted": true,
+        "filesKept": 3,
+        "filesRemoved": 0,
+        "protected": [
+          "index.js",
+          "manifest.json"
+        ]
+      },
+      "marketArchive": {
+        "repository": "bakyrd/QQScreenshotSwitch",
+        "url": "https://codeload.github.com/bakyrd/QQScreenshotSwitch/zip/6a496e858fd92d3175a0c7f61f7ad6389d716196",
+        "bytes": 32505,
+        "sha256": "fb30fbe485b81bb01dd5f3a8ea2e39da9efbfce58c709c95423578cdda9a8bf6"
+      }
+    },
+    {
+      "id": "adproqwq--liteloaderqqnt-quickreply",
+      "repo": "adproqwq/LiteLoaderQQNT-QuickReply",
+      "branch": "main",
+      "source": "https://github.com/adproqwq/LiteLoaderQQNT-QuickReply",
+      "name": "快捷回复",
+      "description": "添加快捷回复语，重复打字滚！",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "GPL-3.0",
+      "categoryId": "chat",
+      "category": "聊天消息",
+      "summary": "保存常用回复语，下次聊天时可以直接调用。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [
+        "LiteLoaderQQNT_CheckUpdateModule"
+      ],
+      "entrypoints": [
+        "main",
+        "renderer"
+      ],
+      "slug": "QuickReply",
+      "version": "1.1.1",
+      "authors": [
+        {
+          "name": "Adpro",
+          "link": "https://github.com/adproqwq"
+        }
+      ],
+      "manifestSha256": "afd3835d45d1095df32c9add5f0827d4ece717089b91f1d7f4a1d12d72dddc81",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/adproqwq/LiteLoaderQQNT-QuickReply/releases/tag/v1.1.1"
+      },
+      "pack": {
+        "repo": "adproqwq/LiteLoaderQQNT-QuickReply",
+        "sourceUrl": "https://github.com/adproqwq/LiteLoaderQQNT-QuickReply/releases/download/v1.1.1/QuickReply.zip",
+        "sourceKind": "release",
+        "localFile": "adproqwq--LiteLoaderQQNT-QuickReply.zip",
+        "slug": "QuickReply",
+        "version": "1.1.1",
+        "inputSha256": "ac8a918c69f978558cebbfaa6e495bac8c4a57df8c9daf3a46807f6e2b49364a",
+        "packedSha256": "bee619f2d67ff5d1dba13bc6da75145f9adfbd4fe3e7ab3efcb58efc4fe7b704",
+        "inputBytes": 12287,
+        "packedBytes": 5685,
+        "rootLifted": false,
+        "filesKept": 9,
+        "filesRemoved": 0,
+        "protected": [
+          "main/index.js",
+          "manifest.json",
+          "renderer/index.js"
+        ]
+      },
+      "marketArchive": {
+        "repository": "adproqwq/LiteLoaderQQNT-QuickReply",
+        "url": "https://github.com/adproqwq/LiteLoaderQQNT-QuickReply/releases/download/v1.1.1/QuickReply.zip",
+        "bytes": 12287,
+        "sha256": "ac8a918c69f978558cebbfaa6e495bac8c4a57df8c9daf3a46807f6e2b49364a"
+      }
+    },
+    {
+      "id": "jiang-taibai--liteloaderqqnt-quickly-remove-conversations",
+      "repo": "jiang-taibai/LiteLoaderQQNT-Quickly-Remove-Conversations",
+      "branch": "main",
+      "source": "https://github.com/jiang-taibai/LiteLoaderQQNT-Quickly-Remove-Conversations",
+      "name": "快速移除会话",
+      "description": "使用滚轮（或自定义快捷键）快速删除聊天会话功能，就像在各种软件中一键关闭标签页一样。",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "未核实",
+      "categoryId": "productivity",
+      "category": "效率工具",
+      "summary": "用鼠标中键或自定义快捷键快速移除会话列表中的条目。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "QuicklyRemoveConversations",
+      "version": "1.2.2",
+      "authors": [
+        {
+          "name": "jiang-taibai",
+          "link": "https://github.com/jiang-taibai"
+        }
+      ],
+      "manifestSha256": "abcb102a55284e606d072c78e97526e82a89a3aee4cf851c61c4b6605705ccc2",
+      "delivery": {
+        "kind": "source",
+        "url": "https://github.com/jiang-taibai/LiteLoaderQQNT-Quickly-Remove-Conversations/tree/a559e058f71026e79247a7211de6cfbe8e57f785"
+      },
+      "marketArchive": {
+        "repository": "jiang-taibai/LiteLoaderQQNT-Quickly-Remove-Conversations",
+        "url": "https://codeload.github.com/jiang-taibai/LiteLoaderQQNT-Quickly-Remove-Conversations/zip/a559e058f71026e79247a7211de6cfbe8e57f785",
+        "bytes": 401725,
+        "sha256": "8f22e4cc615aa7797106cc90ec8289c409fc0bdf183b8400daa52a557abd6bb8"
+      }
+    },
+    {
+      "id": "maplerecall--liteloaderqqnt-ccnd",
+      "repo": "MapleRecall/LiteLoaderQQNT-CCND",
+      "branch": "main",
+      "source": "https://github.com/MapleRecall/LiteLoaderQQNT-CCND",
+      "name": "CanCanNeed",
+      "description": "担心窥屏和社死？快来试试这个吧！还能方便界面演示和截图，美观实用，混沌有趣。",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "未核实",
+      "categoryId": "interface",
+      "category": "界面优化",
+      "summary": "混淆 QQ 界面上的文字，便于防窥屏、公开演示和截图。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "CanCanNeed",
+      "version": "0.3.0",
+      "authors": [
+        {
+          "name": "MapleRecall",
+          "link": "https://github.com/MapleRecall"
+        }
+      ],
+      "manifestSha256": "b09e2422d88741a7b195049bc00af8707941e4300b1ed36d33d4ed756c35dabd",
+      "delivery": {
+        "kind": "source",
+        "url": "https://github.com/MapleRecall/LiteLoaderQQNT-CCND/tree/26e3cde2b31c124cf69fd6f1ada325e5df3420ba"
+      },
+      "pack": {
+        "repo": "MapleRecall/LiteLoaderQQNT-CCND",
+        "sourceUrl": "https://codeload.github.com/MapleRecall/LiteLoaderQQNT-CCND/zip/refs/tags/0.3.0",
+        "sourceKind": "tag",
+        "localFile": "MapleRecall--LiteLoaderQQNT-CCND.zip",
+        "slug": "CanCanNeed",
+        "version": "0.3.0",
+        "inputSha256": "b727a527ca053c22836c46bc010130e2cda586764d0e6e68038babedebc72566",
+        "packedSha256": "4ad83c2247157bfd3ef92c1fd845c7201331ecd4d16f2be82c119b764bd4f28d",
+        "inputBytes": 3338593,
+        "packedBytes": 3336953,
+        "rootLifted": true,
+        "filesKept": 23,
+        "filesRemoved": 0,
+        "protected": [
+          "manifest.json",
+          "src/main.js",
+          "src/preload.js",
+          "src/renderer.js"
+        ]
+      },
+      "marketArchive": {
+        "repository": "MapleRecall/LiteLoaderQQNT-CCND",
+        "url": "https://codeload.github.com/MapleRecall/LiteLoaderQQNT-CCND/zip/26e3cde2b31c124cf69fd6f1ada325e5df3420ba",
+        "bytes": 3340941,
+        "sha256": "b20380c92e6db875ffaaa67e583ee92a40dcfc7ef12ded14a64fb0f1f96e0c2c"
+      }
+    },
+    {
+      "id": "ark-aak--arknights_plugin",
+      "repo": "Ark-Aak/Arknights_Plugin",
+      "branch": "main",
+      "source": "https://github.com/Ark-Aak/Arknights_Plugin",
+      "name": "明日方舟辅助插件",
+      "description": "一些有用的小功能",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "未核实",
+      "categoryId": "productivity",
+      "category": "效率工具",
+      "summary": "在 QQ 中控制明日方舟助手 MAA，例如添加任务或查看游戏截图。",
+      "platforms": [
+        "win32"
+      ],
+      "dependencies": [
+        "euphony"
+      ],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "arknights_plugin",
+      "version": "1.0.1",
+      "authors": [
+        {
+          "name": "Federico",
+          "link": "https://github.com/Ark-Aak"
+        }
+      ],
+      "manifestSha256": "0c7c5710cd03e7fdbbc73aeb87e5a2de8dd394fde0d997ca3f4b54d82c90fe86",
+      "delivery": {
+        "kind": "source",
+        "url": "https://github.com/Ark-Aak/Arknights_Plugin/tree/main"
+      },
+      "marketReason": "原包内嵌旧客户端，并根据入站聊天指令控制设备；还需独立的设备授权。"
+    },
+    {
+      "id": "adproqwq--liteloaderqqnt-kemisago",
+      "repo": "adproqwq/LiteLoaderQQNT-Kemisago",
+      "branch": "main",
+      "source": "https://github.com/adproqwq/LiteLoaderQQNT-Kemisago",
+      "name": "Kemisago",
+      "description": "由 Snoopy1866 开发的text-elementalizer的LiteLoaderQQNT移植版插件",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "GPL-3.0",
+      "categoryId": "chat",
+      "category": "聊天消息",
+      "summary": "把中文消息中的字替换为同音的化学物质用字。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [
+        "LiteLoaderQQNT_CheckUpdateModule"
+      ],
+      "entrypoints": [
+        "main",
+        "renderer"
+      ],
+      "slug": "Kemisago",
+      "version": "1.0.6",
+      "authors": [
+        {
+          "name": "Adpro",
+          "link": "https://github.com/adproqwq"
+        }
+      ],
+      "manifestSha256": "f6698e1dfebe01e8e9e808ccf6dc13276a07b8072ef67eaad524d147f9dd8bb1",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/adproqwq/LiteLoaderQQNT-Kemisago/releases/tag/v1.0.6"
+      },
+      "pack": {
+        "repo": "adproqwq/LiteLoaderQQNT-Kemisago",
+        "sourceUrl": "https://github.com/adproqwq/LiteLoaderQQNT-Kemisago/releases/download/v1.0.6/Kemisago.zip",
+        "sourceKind": "release",
+        "localFile": "adproqwq--LiteLoaderQQNT-Kemisago.zip",
+        "slug": "Kemisago",
+        "version": "1.0.6",
+        "inputSha256": "6d1e58aaf28f8d1404d1ff31ae5aaa3ccf437a6f695f71321c5a7587ce0229db",
+        "packedSha256": "d669009ee19d0cb976188063110a55d8eaab982cee7cdc2edf6b6034ae07e5c9",
+        "inputBytes": 430277,
+        "packedBytes": 151578,
+        "rootLifted": false,
+        "filesKept": 9,
+        "filesRemoved": 0,
+        "protected": [
+          "main/index.js",
+          "manifest.json",
+          "renderer/index.js"
+        ]
+      },
+      "marketArchive": {
+        "repository": "adproqwq/LiteLoaderQQNT-Kemisago",
+        "url": "https://github.com/adproqwq/LiteLoaderQQNT-Kemisago/releases/download/v1.0.6/Kemisago.zip",
+        "bytes": 430277,
+        "sha256": "6d1e58aaf28f8d1404d1ff31ae5aaa3ccf437a6f695f71321c5a7587ce0229db"
+      }
+    },
+    {
+      "id": "stapxs--stapxs-qq-lite-theme",
+      "repo": "Stapxs/Stapxs-QQ-Lite-Theme",
+      "branch": "main",
+      "source": "https://github.com/Stapxs/Stapxs-QQ-Lite-Theme",
+      "name": "Border Card UI Theme",
+      "description": "Stapxs QQ Lite 2.0 桌面版主题的 LiteLoaderQQNT 移植。",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "MIT",
+      "categoryId": "theme",
+      "category": "主题美化",
+      "summary": "把 Stapxs QQ Lite 2.0 的桌面主题应用到 QQ。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "border-card-ui-theme",
+      "version": "1.0.7",
+      "authors": [
+        {
+          "name": "stapxs",
+          "link": "https://github.com/Stapxs"
+        }
+      ],
+      "manifestSha256": "d9dc13db5ab6e5d5ddacdf5b68a363da1ab32b488a051b45c3617eac5f693079",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/Stapxs/Stapxs-QQ-Lite-Theme/releases/tag/v1.0.6"
+      },
+      "pack": {
+        "repo": "Stapxs/Stapxs-QQ-Lite-Theme",
+        "sourceUrl": "https://codeload.github.com/Stapxs/Stapxs-QQ-Lite-Theme/zip/refs/heads/main",
+        "sourceKind": "branch",
+        "localFile": "Stapxs--Stapxs-QQ-Lite-Theme.zip",
+        "slug": "border-card-ui-theme",
+        "version": "1.0.7",
+        "inputSha256": "3c7df1e1866e5ca7886f801b7ec45ce81720da1b97ef715cb4ebe1e3a172bacf",
+        "packedSha256": "cd8c92c82ea7568a9de935d77b0f249c7998bce6364c75fda8ea9526bc5f840b",
+        "inputBytes": 1420152,
+        "packedBytes": 1418374,
+        "rootLifted": true,
+        "filesKept": 21,
+        "filesRemoved": 0,
+        "protected": [
+          "manifest.json",
+          "src/main.js",
+          "src/preload.js",
+          "src/renderer.js"
+        ]
+      },
+      "marketArchive": {
+        "repository": "Stapxs/Stapxs-QQ-Lite-Theme",
+        "url": "https://github.com/Stapxs/Stapxs-QQ-Lite-Theme/releases/download/v1.0.6/stapxs-qq-lite-theme.zip",
+        "bytes": 3163075,
+        "sha256": "7bedf81d6540a05e71555c69b078c6aca910638053460abc300ec0a36920b4fa"
+      }
+    },
+    {
+      "id": "bakyrd--qqnoflash",
+      "repo": "bakyrd/QQNoFlash",
+      "branch": "master",
+      "source": "https://github.com/bakyrd/QQNoFlash",
+      "name": "QQNoFlash",
+      "description": "别用任务栏图标烦我好吗",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "未核实",
+      "categoryId": "interface",
+      "category": "界面优化",
+      "summary": "停止 QQ 在 Windows 任务栏上闪烁提醒。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "main"
+      ],
+      "slug": "qqnoflash",
+      "version": "0.1.0",
+      "authors": [
+        {
+          "name": "Il Harper",
+          "link": "https://github.com/ilharp"
+        }
+      ],
+      "manifestSha256": "cdf7cefd92f2c5c0367ddb55ea5fbbbbfc6baafea22b350a27b5ee8de3308af2",
+      "delivery": {
+        "kind": "source",
+        "url": "https://github.com/bakyrd/QQNoFlash/tree/09b5e4db838b62d28d62181f8d19629b0e79dca9"
+      },
+      "pack": {
+        "repo": "bakyrd/QQNoFlash",
+        "sourceUrl": "https://codeload.github.com/bakyrd/QQNoFlash/zip/refs/heads/master",
+        "sourceKind": "branch",
+        "localFile": "bakyrd--QQNoFlash.zip",
+        "slug": "qqnoflash",
+        "version": "0.1.0",
+        "inputSha256": "1522759ddccd8474c1c2bd9349721d58e2f75128782c8a15e7849bc9e4337b4a",
+        "packedSha256": "7b9faa7ae908f3c5f7dcc6f63ce01c4c71a312cbd4d1657d2b3d41966961fc8b",
+        "inputBytes": 18239,
+        "packedBytes": 18125,
+        "rootLifted": true,
+        "filesKept": 3,
+        "filesRemoved": 0,
+        "protected": [
+          "index.js",
+          "manifest.json"
+        ]
+      },
+      "marketArchive": {
+        "repository": "bakyrd/QQNoFlash",
+        "url": "https://codeload.github.com/bakyrd/QQNoFlash/zip/09b5e4db838b62d28d62181f8d19629b0e79dca9",
+        "bytes": 18511,
+        "sha256": "ab7dd2a24a55e57a50d20da00f4d25de87e09e2af89768926d76db12b4348c9d"
+      }
+    },
+    {
+      "id": "wjz-p--liteloaderqqnt-encrypt-chat",
+      "repo": "WJZ-P/LiteLoaderQQNT-Encrypt-Chat",
+      "branch": "main",
+      "source": "https://github.com/WJZ-P/LiteLoaderQQNT-Encrypt-Chat",
+      "name": "Encrypt Chat",
+      "description": "一个方便好用的加密通话插件(*^_^*)",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "见上游许可",
+      "categoryId": "chat",
+      "category": "聊天消息",
+      "summary": "在聊天窗口中加密发送文字、图片或文件。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "encrypt_chat",
+      "version": "3.0.0",
+      "authors": [
+        {
+          "name": "WJZ_P",
+          "link": "https://github.com/WJZ-P"
+        }
+      ],
+      "manifestSha256": "00bf04ef1c735673b6a9f83958f752adc7f3e3db785917a5ae9ee6b1f39f97b8",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/WJZ-P/LiteLoaderQQNT-Encrypt-Chat/releases/tag/v3.0.0"
+      },
+      "pack": {
+        "repo": "WJZ-P/LiteLoaderQQNT-Encrypt-Chat",
+        "sourceUrl": "https://github.com/WJZ-P/LiteLoaderQQNT-Encrypt-Chat/releases/download/v3.0.0/Encrypt-Chat-3.0.0.zip",
+        "sourceKind": "release",
+        "localFile": "WJZ-P--LiteLoaderQQNT-Encrypt-Chat.zip",
+        "slug": "encrypt_chat",
+        "version": "3.0.0",
+        "inputSha256": "3e62230901e46d561dc72f099e5c2088839e5f05e5d3d93df4d7e63f3326123a",
+        "packedSha256": "7b559b9d2c834e91e323aac1c1c0f5f7830ff716e2db9206b430c239ae0f7ed7",
+        "inputBytes": 1046429,
+        "packedBytes": 1018525,
+        "rootLifted": false,
+        "filesKept": 273,
+        "filesRemoved": 0,
+        "protected": [
+          "manifest.json",
+          "src/main.js",
+          "src/preload.js",
+          "src/renderer.js"
+        ]
+      },
+      "marketArchive": {
+        "repository": "WJZ-P/LiteLoaderQQNT-Encrypt-Chat",
+        "url": "https://github.com/WJZ-P/LiteLoaderQQNT-Encrypt-Chat/releases/download/v3.0.0/Encrypt-Chat-3.0.0.zip",
+        "bytes": 1046429,
+        "sha256": "3e62230901e46d561dc72f099e5c2088839e5f05e5d3d93df4d7e63f3326123a"
+      }
+    },
+    {
+      "id": "nyaruhodoo--liteloader-starwand",
+      "repo": "nyaruhodoo/LiteLoader-StarWand",
+      "branch": "master",
+      "source": "https://github.com/nyaruhodoo/LiteLoader-StarWand",
+      "name": "星之杖",
+      "description": "你相信魔法吗",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "未核实",
+      "categoryId": "productivity",
+      "category": "效率工具",
+      "summary": "把图片或视频附件转为聊天媒体消息，也可按使用次数整理表情。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "liteloader-star-wand",
+      "version": "0.2.0",
+      "authors": [
+        {
+          "name": "Nyaruhodo",
+          "link": "https://github.com/nyaruhodoo"
+        }
+      ],
+      "manifestSha256": "0afaae7ca10e54efab320b8828c3c1cd15e57f392208f8305a86036495346ae5",
+      "delivery": {
+        "kind": "source",
+        "url": "https://github.com/nyaruhodoo/LiteLoader-StarWand/tree/b7ce72911efdf712799ef479903e547fa1b4af10"
+      },
+      "marketArchive": {
+        "repository": "nyaruhodoo/LiteLoader-StarWand",
+        "url": "https://codeload.github.com/nyaruhodoo/LiteLoader-StarWand/zip/b7ce72911efdf712799ef479903e547fa1b4af10",
+        "bytes": 2171196,
+        "sha256": "1dafb66bf1743b4f43c3c8a84866fff5cfe3c4f50674e7b072d912157c22bd69"
+      }
+    },
+    {
+      "id": "bakyrd--liteloader-littlehammer",
+      "repo": "bakyrd/LiteLoader-LittleHammer",
+      "branch": "master",
+      "source": "https://github.com/bakyrd/LiteLoader-LittleHammer",
+      "name": "LittleHammer",
+      "description": "自用小锤，用来敲碎星之杖",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "未核实",
+      "categoryId": "development",
+      "category": "开发扩展",
+      "summary": "作者为「星之杖」提供的实验插件，当前版本的入口文件为空。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "main"
+      ],
+      "slug": "littlehammer",
+      "version": "0.0.1",
+      "authors": [
+        {
+          "name": "Il Harper",
+          "link": "https://github.com/ilharp"
+        }
+      ],
+      "manifestSha256": "4d1a6e8c5ceac7eb2e63871a422be80a94ec4419d59c253137068c08a189f0b0",
+      "delivery": {
+        "kind": "source",
+        "url": "https://github.com/bakyrd/LiteLoader-LittleHammer/tree/master"
+      },
+      "marketReason": "作者提供的插件入口为空。"
+    },
+    {
+      "id": "chrononeko--liteloaderqqnt-plugin-chronocat",
+      "repo": "chrononeko/LiteLoaderQQNT-Plugin-Chronocat",
+      "branch": "master",
+      "source": "https://github.com/chrononeko/LiteLoaderQQNT-Plugin-Chronocat",
+      "name": "Chronocat",
+      "description": "模块化的 Satori 框架",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "未核实",
+      "categoryId": "development",
+      "category": "开发扩展",
+      "summary": "在 QQ 中运行基于 Satori 协议的 Chronocat 机器人框架。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "main"
+      ],
+      "slug": "chronocat",
+      "version": "0.2.19",
+      "authors": [
+        {
+          "name": "Team Chrononeko",
+          "link": "https://github.com/chrononeko"
+        }
+      ],
+      "manifestSha256": "3d919b9d5041af4c7b3f47d97b5968e933ce8689ad2f7ef5f1ddb2fc4cdb7d04",
+      "delivery": {
+        "kind": "source",
+        "url": "https://github.com/chrononeko/LiteLoaderQQNT-Plugin-Chronocat/tree/master"
+      },
+      "marketReason": "原版宿主已进入本地媒体引擎加载流程，完整 Satori 服务和账号传输尚待验收。"
+    },
+    {
+      "id": "chrononeko--liteloaderqqnt-plugin-chronocat-engine-chronocat-api",
+      "repo": "chrononeko/LiteLoaderQQNT-Plugin-Chronocat-Engine-Chronocat-Api",
+      "branch": "master",
+      "source": "https://github.com/chrononeko/LiteLoaderQQNT-Plugin-Chronocat-Engine-Chronocat-Api",
+      "name": "Chronocat Engine: Chronocat-Api",
+      "description": "Chronocat API 引擎",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "未核实",
+      "categoryId": "development",
+      "category": "开发扩展",
+      "summary": "为 Chronocat 提供 API 引擎，供上层应用调用。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [
+        "chronocat"
+      ],
+      "entrypoints": [
+        "main"
+      ],
+      "slug": "chronocat-engine-chronocat-api",
+      "version": "0.2.19",
+      "authors": [
+        {
+          "name": "Team Chrononeko",
+          "link": "https://github.com/chrononeko"
+        }
+      ],
+      "manifestSha256": "1cfeaff5d1693235dce60591c820b1a956ea2104d659c3946b7c6dfd0023ce51",
+      "delivery": {
+        "kind": "source",
+        "url": "https://github.com/chrononeko/LiteLoaderQQNT-Plugin-Chronocat-Engine-Chronocat-Api/tree/master"
+      },
+      "marketReason": "已补全宿主依赖；联系人及消息操作仍待账号端到端验收。"
+    },
+    {
+      "id": "chrononeko--liteloaderqqnt-plugin-chronocat-engine-chronocat-event",
+      "repo": "chrononeko/LiteLoaderQQNT-Plugin-Chronocat-Engine-Chronocat-Event",
+      "branch": "master",
+      "source": "https://github.com/chrononeko/LiteLoaderQQNT-Plugin-Chronocat-Engine-Chronocat-Event",
+      "name": "Chronocat Engine: Chronocat-Event",
+      "description": "Chronocat 事件引擎",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "未核实",
+      "categoryId": "development",
+      "category": "开发扩展",
+      "summary": "为 Chronocat 提供事件引擎，处理 QQ 产生的事件。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [
+        "chronocat"
+      ],
+      "entrypoints": [
+        "main"
+      ],
+      "slug": "chronocat-engine-chronocat-event",
+      "version": "0.2.19",
+      "authors": [
+        {
+          "name": "Team Chrononeko",
+          "link": "https://github.com/chrononeko"
+        }
+      ],
+      "manifestSha256": "3d383964fb6d81cbdb5ea8d788bbcc6c3874e2951c65ab48b4b539f597e1634c",
+      "delivery": {
+        "kind": "source",
+        "url": "https://github.com/chrononeko/LiteLoaderQQNT-Plugin-Chronocat-Engine-Chronocat-Event/tree/master"
+      },
+      "marketReason": "已补全宿主依赖；真实事件接收、转换和推送仍待验收。"
+    },
+    {
+      "id": "chrononeko--liteloaderqqnt-plugin-chronocat-engine-media",
+      "repo": "chrononeko/LiteLoaderQQNT-Plugin-Chronocat-Engine-Media",
+      "branch": "master",
+      "source": "https://github.com/chrononeko/LiteLoaderQQNT-Plugin-Chronocat-Engine-Media",
+      "name": "Chronocat Engine: Media",
+      "description": "Chronocat 媒体引擎",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "未核实",
+      "categoryId": "development",
+      "category": "开发扩展",
+      "summary": "为 Chronocat 提供媒体引擎，处理框架中的媒体资源。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [
+        "chronocat"
+      ],
+      "entrypoints": [
+        "main"
+      ],
+      "slug": "chronocat-engine-media",
+      "version": "0.2.19",
+      "authors": [
+        {
+          "name": "Team Chrononeko",
+          "link": "https://github.com/chrononeko"
+        }
+      ],
+      "manifestSha256": "6f1cccebeb9c9d1bb10802ebdfc90e8250f9b740fbf29a9e380beafd7f12188b",
+      "delivery": {
+        "kind": "source",
+        "url": "https://github.com/chrononeko/LiteLoaderQQNT-Plugin-Chronocat-Engine-Media/tree/master"
+      },
+      "marketReason": "已通过正式版宿主与媒体引擎的转码联调；完整机器人会话仍需宿主通过账号验收。"
+    },
+    {
+      "id": "chrononeko--liteloaderqqnt-plugin-chronocat-engine-crychiccat",
+      "repo": "chrononeko/LiteLoaderQQNT-Plugin-Chronocat-Engine-Crychiccat",
+      "branch": "master",
+      "source": "https://github.com/chrononeko/LiteLoaderQQNT-Plugin-Chronocat-Engine-Crychiccat",
+      "name": "Chronocat Engine: Crychiccat",
+      "description": "Crychiccat 引擎",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "未核实",
+      "categoryId": "development",
+      "category": "开发扩展",
+      "summary": "在 Chronocat 中加载 Crychiccat 引擎，作为机器人框架的一部分。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [
+        "chronocat"
+      ],
+      "entrypoints": [
+        "main"
+      ],
+      "slug": "chronocat-engine-crychiccat",
+      "version": "0.2.19",
+      "authors": [
+        {
+          "name": "Team Chrononeko",
+          "link": "https://github.com/chrononeko"
+        }
+      ],
+      "manifestSha256": "bfb925a3b2f10f7d1775deb783754d38d753c87769a0d668affc5ea29a8d6686",
+      "delivery": {
+        "kind": "source",
+        "url": "https://github.com/chrononeko/LiteLoaderQQNT-Plugin-Chronocat-Engine-Crychiccat/tree/master"
+      },
+      "marketReason": "原生闭源引擎，上游列出 Windows x64 和 Linux x64；目标 QQ 构建与架构兼容性待验证。"
+    },
+    {
+      "id": "wjz-p--liteloaderqqnt-echo-message",
+      "repo": "WJZ-P/LiteLoaderQQNT-Echo-Message",
+      "branch": "main",
+      "source": "https://github.com/WJZ-P/LiteLoaderQQNT-Echo-Message",
+      "name": "Echo Message",
+      "description": "\"我要+1！\"实现接近原生手机QQ的聊天+1功能(๑>◡<๑)",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "见上游许可",
+      "categoryId": "chat",
+      "category": "聊天消息",
+      "summary": "给聊天消息添加类似手机 QQ 的「+1」复读功能。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "echo_message",
+      "version": "2.0.1",
+      "authors": [
+        {
+          "name": "WJZ_P",
+          "link": "https://github.com/WJZ-P"
+        }
+      ],
+      "manifestSha256": "cf28f1e01aa6067e9cc98735cff9251b91a32f372535f54e81fd454e9839c0f0",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/WJZ-P/LiteLoaderQQNT-Echo-Message/releases/tag/v2.0.1"
+      },
+      "pack": {
+        "repo": "WJZ-P/LiteLoaderQQNT-Echo-Message",
+        "sourceUrl": "https://github.com/WJZ-P/LiteLoaderQQNT-Echo-Message/releases/download/v2.0.1/Echo-Message-2.0.1.zip",
+        "sourceKind": "release",
+        "localFile": "WJZ-P--LiteLoaderQQNT-Echo-Message.zip",
+        "slug": "echo_message",
+        "version": "2.0.1",
+        "inputSha256": "2e0c9b962291e5d09d71446938fa74e275fdf98c5dfdcaf9d89c46f6544da427",
+        "packedSha256": "089675bd1d72ec60d1ea6052e4936131e69deed54faeda669a82ff7329d6072f",
+        "inputBytes": 18528,
+        "packedBytes": 18156,
+        "rootLifted": true,
+        "filesKept": 10,
+        "filesRemoved": 0,
+        "protected": [
+          "manifest.json",
+          "src/main.js",
+          "src/preload.js",
+          "src/renderer.js"
+        ]
+      },
+      "marketArchive": {
+        "repository": "WJZ-P/LiteLoaderQQNT-Echo-Message",
+        "url": "https://github.com/WJZ-P/LiteLoaderQQNT-Echo-Message/releases/download/v2.0.1/Echo-Message-2.0.1.zip",
+        "bytes": 18528,
+        "sha256": "2e0c9b962291e5d09d71446938fa74e275fdf98c5dfdcaf9d89c46f6544da427"
+      }
+    },
+    {
+      "id": "aliubyiero--liteloaderqqnt_hotkeychangewindow",
+      "repo": "AliubYiero/LiteLoaderQQNT_HotkeyChangeWindow",
+      "branch": "master",
+      "source": "https://github.com/AliubYiero/LiteLoaderQQNT_HotkeyChangeWindow",
+      "name": "快速切换聊天窗口",
+      "description": "通过快捷键 [Alt + 数字键] / [Alt + ↑] / [Alt + ↓] 切换聊天窗口, [Alt + Backspace] 退出群助手. ",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "MIT",
+      "categoryId": "productivity",
+      "category": "效率工具",
+      "summary": "用 Alt 加数字键或方向键切换聊天窗口。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer"
+      ],
+      "slug": "hotkey_change_window",
+      "version": "1.0.1",
+      "authors": [
+        {
+          "name": "Yiero",
+          "link": "https://github.com/AliubYiero"
+        }
+      ],
+      "manifestSha256": "8aa1c1480dbfa1786ce40f520bdb0defeffaa2536c15edb38d5efcd04d7041b6",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/AliubYiero/LiteLoaderQQNT_HotkeyChangeWindow/releases/tag/1.0.1"
+      },
+      "pack": {
+        "repo": "AliubYiero/LiteLoaderQQNT_HotkeyChangeWindow",
+        "sourceUrl": "https://github.com/AliubYiero/LiteLoaderQQNT_HotkeyChangeWindow/releases/download/1.0.1/LiteLoaderQQNT_HotkeyChangeWindow.zip",
+        "sourceKind": "release",
+        "localFile": "AliubYiero--LiteLoaderQQNT_HotkeyChangeWindow.zip",
+        "slug": "hotkey_change_window",
+        "version": "1.0.1",
+        "inputSha256": "928f07b97685ab662146e86607a007e8e870c109d62424226bbb01f001a6e19c",
+        "packedSha256": "165fafe7b9c9e15b8d42248031da3ce2ed25234d2fe07e99cb628ccbf741416e",
+        "inputBytes": 7525,
+        "packedBytes": 7392,
+        "rootLifted": false,
+        "filesKept": 5,
+        "filesRemoved": 0,
+        "protected": [
+          "dist/renderer.js",
+          "manifest.json"
+        ]
+      },
+      "marketArchive": {
+        "repository": "AliubYiero/LiteLoaderQQNT_HotkeyChangeWindow",
+        "url": "https://github.com/AliubYiero/LiteLoaderQQNT_HotkeyChangeWindow/releases/download/1.0.1/LiteLoaderQQNT_HotkeyChangeWindow.zip",
+        "bytes": 7525,
+        "sha256": "928f07b97685ab662146e86607a007e8e870c109d62424226bbb01f001a6e19c"
+      }
+    },
+    {
+      "id": "wjz-p--liteloaderqqnt-change-summary",
+      "repo": "WJZ-P/LiteLoaderQQNT-Change-Summary",
+      "branch": "main",
+      "source": "https://github.com/WJZ-P/LiteLoaderQQNT-Change-Summary",
+      "name": "修改图片概要",
+      "description": "修改图片/表情包外显消息(未进入群聊时在外部看见的简略文本)（＾∀＾）",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "见上游许可",
+      "categoryId": "chat",
+      "category": "聊天消息",
+      "summary": "修改图片和表情包在会话列表里显示的预览文字。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "change_summary",
+      "version": "3.0.0",
+      "authors": [
+        {
+          "name": "WJZ_P",
+          "link": "https://github.com/WJZ-P"
+        }
+      ],
+      "manifestSha256": "e08d15d1a0ce69eb06d5cfe6e83bc32b25e77d2d95cd0314a2302068ea23a00b",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/WJZ-P/LiteLoaderQQNT-Change-Summary/releases/tag/v3.0.0"
+      },
+      "marketArchive": {
+        "repository": "WJZ-P/LiteLoaderQQNT-Change-Summary",
+        "url": "https://github.com/WJZ-P/LiteLoaderQQNT-Change-Summary/releases/download/v3.0.0/Change-Summary-3.0.0.zip",
+        "bytes": 16337,
+        "sha256": "aeb8f0aae669650ea6011b1264ecfe53f55842c3478f9156767963a5ffe47c25"
+      }
+    },
+    {
+      "id": "wjz-p--liteloaderqqnt-grab-redbag",
+      "repo": "WJZ-P/LiteLoaderQQNT-Grab-RedBag",
+      "branch": "main",
+      "source": "https://github.com/WJZ-P/LiteLoaderQQNT-Grab-RedBag",
+      "name": "自动抢红包",
+      "description": "基于IPC通信的自动抢红包插件ヽ(＾Д＾)ﾉ",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "见上游许可",
+      "categoryId": "chat",
+      "category": "聊天消息",
+      "summary": "自动领取聊天中收到的红包。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "grab_redbag",
+      "version": "2.2.1",
+      "authors": [
+        {
+          "name": "WJZ_P",
+          "link": "https://github.com/WJZ-P"
+        }
+      ],
+      "manifestSha256": "be8b2dfaefab373fd5fd1e66cb8018508a69bc59db8cf5b1d5cb031b22510450",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/WJZ-P/LiteLoaderQQNT-Grab-RedBag/releases/tag/v2.2.1",
+        "asset": "Grab-RedBag-2.2.1.zip"
+      },
+      "marketReason": "涉及账户红包操作，现有框架没有相应的用户授权接口。"
+    },
+    {
+      "id": "latedreamxd--qqntnotips",
+      "repo": "LateDreamXD/QQNTnoTips",
+      "branch": "main",
+      "source": "https://github.com/QuiltNT/QQNTnoTips",
+      "name": "QQNTnoTips",
+      "description": "QQNT别用右下角游戏推送推送烦我好吗",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "MIT",
+      "categoryId": "interface",
+      "category": "界面优化",
+      "summary": "隐藏 QQ 窗口右下角的游戏推送。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "preload",
+        "main",
+        "renderer"
+      ],
+      "slug": "qqntnotips",
+      "version": "1.1.0",
+      "authors": [
+        {
+          "name": "晚梦",
+          "link": "https://github.com/LateDreamXD"
+        }
+      ],
+      "manifestSha256": "702b1c7468d09c8e226c1a5807f076a9dcc2bb37388550676fcc4758648934e1",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/QuiltNT/QQNTnoTips/releases/tag/v1.1.0"
+      },
+      "marketArchive": {
+        "repository": "QuiltNT/QQNTnoTips",
+        "url": "https://github.com/QuiltNT/QQNTnoTips/releases/download/v1.1.0/qqntnotips.zip",
+        "bytes": 2291,
+        "sha256": "3866f196489a0e008c645a6c564a58641bb1d6fa18925138583dcb9156e6d789"
+      }
+    },
+    {
+      "id": "bdbmzwsc--liteloaderqqnt-auto-format-message",
+      "repo": "Bdbmzwsc/LiteLoaderQQNT-Auto-Format-Message",
+      "branch": "main",
+      "source": "https://github.com/Bdbmzwsc/LiteLoaderQQNT-Auto-Format-Message",
+      "name": "auto_format_message",
+      "description": "格式化消息",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "GPL-3.0",
+      "categoryId": "chat",
+      "category": "聊天消息",
+      "summary": "发送前自动给中英文混排的消息补上空格。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "auto_format_message",
+      "version": "0.0.1",
+      "authors": [
+        {
+          "name": "Bdbmzwsc",
+          "link": "https://github.com/Bdbmzwsc"
+        }
+      ],
+      "manifestSha256": "1c84248a26749ada680d052d6382f7fe7ae397523144426e28b64178ebcd317b",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/Bdbmzwsc/LiteLoaderQQNT-Auto-Format-Message/releases/tag/0.0.1"
+      },
+      "pack": {
+        "repo": "Bdbmzwsc/LiteLoaderQQNT-Auto-Format-Message",
+        "sourceUrl": "https://github.com/Bdbmzwsc/LiteLoaderQQNT-Auto-Format-Message/releases/download/0.0.1/LiteLoaderQQNT-Auto-Format-Message.zip",
+        "sourceKind": "release",
+        "localFile": "Bdbmzwsc--LiteLoaderQQNT-Auto-Format-Message.zip",
+        "slug": "auto_format_message",
+        "version": "0.0.1",
+        "inputSha256": "f0b13476288f9a2faf66347acfe8283a9b06253aeccccc3281b7027ecc4c71bb",
+        "packedSha256": "0b4d973817c8e726ce68e8bc3cf2f2d5ba83df9bc0b92643389c7b52664d4777",
+        "inputBytes": 14416,
+        "packedBytes": 14729,
+        "rootLifted": false,
+        "filesKept": 5,
+        "filesRemoved": 0,
+        "protected": [
+          "manifest.json",
+          "src/main.js",
+          "src/preload.js",
+          "src/renderer.js"
+        ]
+      },
+      "marketArchive": {
+        "repository": "Bdbmzwsc/LiteLoaderQQNT-Auto-Format-Message",
+        "url": "https://github.com/Bdbmzwsc/LiteLoaderQQNT-Auto-Format-Message/releases/download/0.0.1/LiteLoaderQQNT-Auto-Format-Message.zip",
+        "bytes": 14416,
+        "sha256": "f0b13476288f9a2faf66347acfe8283a9b06253aeccccc3281b7027ecc4c71bb"
+      }
+    },
+    {
+      "id": "carlgao4--ll-sidebar-simplify",
+      "repo": "CarlGao4/LL-Sidebar-Simplify",
+      "branch": "main",
+      "source": "https://github.com/CarlGao4/LL-Sidebar-Simplify",
+      "name": "边栏精简",
+      "description": "精简QQNT的边栏",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "未核实",
+      "categoryId": "interface",
+      "category": "界面优化",
+      "summary": "精简 QQ 侧边栏，收起用不到的入口。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "sidebar_simplify",
+      "version": "0.2.0",
+      "authors": [
+        {
+          "name": "CarlGao4",
+          "link": "https://github.com/CarlGao4"
+        }
+      ],
+      "manifestSha256": "ac4adb882b225e97bbcecc822d1eb8137e8fad7646c196d17ca3629dc0cd7916",
+      "delivery": {
+        "kind": "source",
+        "url": "https://github.com/CarlGao4/LL-Sidebar-Simplify/tree/22efb378064f1246861c6af86a9d84c65d7910e5"
+      },
+      "pack": {
+        "repo": "CarlGao4/LL-Sidebar-Simplify",
+        "sourceUrl": "https://codeload.github.com/CarlGao4/LL-Sidebar-Simplify/zip/refs/tags/0.2.0",
+        "sourceKind": "tag",
+        "localFile": "CarlGao4--LL-Sidebar-Simplify.zip",
+        "slug": "sidebar_simplify",
+        "version": "0.2.0",
+        "inputSha256": "97dc4a827fb3524964c5e8d66d2c1bfd053f8ab8e69eeb87c2b086e794cab04f",
+        "packedSha256": "2d2cec808c60087abecbd796aadb68f6de6b69087ad047d7bff11343546820fb",
+        "inputBytes": 7069,
+        "packedBytes": 6592,
+        "rootLifted": true,
+        "filesKept": 7,
+        "filesRemoved": 0,
+        "protected": [
+          "manifest.json",
+          "src/main.js",
+          "src/preload.js",
+          "src/renderer.js"
+        ]
+      },
+      "marketArchive": {
+        "repository": "CarlGao4/LL-Sidebar-Simplify",
+        "url": "https://codeload.github.com/CarlGao4/LL-Sidebar-Simplify/zip/22efb378064f1246861c6af86a9d84c65d7910e5",
+        "bytes": 7699,
+        "sha256": "dcaef43b96becc5480fe307381faa519a08609f69e4eaba897a6749b8cab30cd"
+      }
+    },
+    {
+      "id": "qwxl--liteloaderqqnt-socket.io-support",
+      "repo": "QWXL/LiteLoaderQQNT-socket.io-support",
+      "branch": "main",
+      "source": "https://github.com/QWXL/LiteLoaderQQNT-socket.io-support",
+      "name": "Socket.io In QQNT",
+      "description": "在 LiteLoaderQQNT 中使用 socket.io (Client)",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "MIT",
+      "categoryId": "development",
+      "category": "开发扩展",
+      "summary": "为 QQ 插件提供 Socket.IO 客户端连接能力。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "socket_qqnt",
+      "version": "1.0.1",
+      "authors": [
+        {
+          "name": "QWXL (Chumenta)",
+          "link": "https://github.com/QWXL"
+        }
+      ],
+      "manifestSha256": "c200a2e90f0a39423a72f769db232f0e8a510ecc62c3a02a2a63d5e3a24486d3",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/QWXL/LiteLoaderQQNT-socket.io-support/releases/tag/1.0.1"
+      },
+      "note": "安装 1.0.1 时会修正渲染入口的空回调，保留原版客户端和等待就绪接口。",
+      "marketArchive": {
+        "repository": "QWXL/LiteLoaderQQNT-socket.io-support",
+        "url": "https://github.com/QWXL/LiteLoaderQQNT-socket.io-support/releases/download/1.0.1/LiteLoaderQQNT-socket.io.zip",
+        "bytes": 29143,
+        "sha256": "c6b134a9e5de46b4022d4a9a98785832d48e37c5a8865eb694c79ad7494363f0"
+      }
+    },
+    {
+      "id": "elegantland--qqmessageblocker",
+      "repo": "elegantland/qqMessageBlocker",
+      "branch": "main",
+      "source": "https://github.com/elegantland/qqMessageBlocker",
+      "name": "MessageBlocker",
+      "description": "消息屏蔽插件。目前QQ的唯一一个能处理消息内容的插件。支持按关键字屏蔽文字，emoji表情，图片表情包，群机器人，超级表情。觉得好用github给我点个star吧！",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "未核实",
+      "categoryId": "chat",
+      "category": "聊天消息",
+      "summary": "按关键词、表情或群机器人等条件过滤聊天消息。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "message_blocker",
+      "version": "2.1.2",
+      "authors": [
+        {
+          "name": "ele",
+          "link": "https://github.com/elegantland"
+        }
+      ],
+      "manifestSha256": "b44073257c9a86a90dbf3c0a8d22cd56b25c3872dbeb380ecaa1a8d43ac551d5",
+      "delivery": {
+        "kind": "source",
+        "url": "https://github.com/elegantland/qqMessageBlocker/tree/2c0ba2f306037084aecdad1db4eedee860c6c569"
+      },
+      "pack": {
+        "repo": "elegantland/qqMessageBlocker",
+        "sourceUrl": "https://codeload.github.com/elegantland/qqMessageBlocker/zip/refs/heads/main",
+        "sourceKind": "branch",
+        "localFile": "elegantland--qqMessageBlocker.zip",
+        "slug": "message_blocker",
+        "version": "2.1.2",
+        "inputSha256": "4a42d49ec9a8bc904969b41de2d7c02ad7a4b678b7de1ce06e240d5db6d0b6cc",
+        "packedSha256": "088a7b2c11d3aebd376bb423a27c9b79983b1a9630ebbb5825ddffd9d3e96aa6",
+        "inputBytes": 56203,
+        "packedBytes": 55343,
+        "rootLifted": true,
+        "filesKept": 7,
+        "filesRemoved": 0,
+        "protected": [
+          "manifest.json",
+          "src/main.js",
+          "src/preload.js",
+          "src/renderer.js"
+        ]
+      },
+      "marketArchive": {
+        "repository": "elegantland/qqMessageBlocker",
+        "url": "https://codeload.github.com/elegantland/qqMessageBlocker/zip/2c0ba2f306037084aecdad1db4eedee860c6c569",
+        "bytes": 56851,
+        "sha256": "2162706883b3259c802276251d9ea7013fe8229a5dd32babe67ac40787f2ae7d"
+      }
+    },
+    {
+      "id": "elegantland--qqmessagesave",
+      "repo": "elegantland/qqMessageSave",
+      "branch": "main",
+      "source": "https://github.com/elegantland/qqMessageSave",
+      "name": "MessageSave",
+      "description": "一个QQ消息保存插件,目前QQ的最简单的保存消息内容的插件。觉得好用github给我点个star吧！",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "未核实",
+      "categoryId": "chat",
+      "category": "聊天消息",
+      "summary": "将 QQ 聊天中的消息内容保存下来。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "Message_Save",
+      "version": "1.1.1",
+      "authors": [
+        {
+          "name": "ele",
+          "link": "https://github.com/elegantland"
+        }
+      ],
+      "manifestSha256": "a057ae9da4072eaebef50f5ffa519dc1fdf3331c80192e876c22bff04c1f5ac9",
+      "delivery": {
+        "kind": "source",
+        "url": "https://github.com/elegantland/qqMessageSave/tree/b6082b2f7acd71f2ce09b075488f5846f4ff380d"
+      },
+      "marketArchive": {
+        "repository": "elegantland/qqMessageSave",
+        "url": "https://codeload.github.com/elegantland/qqMessageSave/zip/b6082b2f7acd71f2ce09b075488f5846f4ff380d",
+        "bytes": 13237,
+        "sha256": "847c23217413e2ebeefec5e23e226122217824990063367b90008cd3dfca5e14"
+      }
+    },
+    {
+      "id": "wjz-p--liteloaderqqnt-stick-emoji",
+      "repo": "WJZ-P/LiteLoaderQQNT-Stick-Emoji",
+      "branch": "main",
+      "source": "https://github.com/WJZ-P/LiteLoaderQQNT-Stick-Emoji",
+      "name": "消息贴表情",
+      "description": "自动给消息贴上emoji！(๑˃ᴗ˂)ﻭ",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "见上游许可",
+      "categoryId": "chat",
+      "category": "聊天消息",
+      "summary": "自动给聊天消息贴上 Emoji 表情回应。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "stick_emoji",
+      "version": "1.0.2",
+      "authors": [
+        {
+          "name": "WJZ_P",
+          "link": "https://github.com/WJZ-P"
+        }
+      ],
+      "manifestSha256": "28405cfb39bcd02202014e6ed133d5c1a5c4f4be7e9a2606e74a9d63ac3fa247",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/WJZ-P/LiteLoaderQQNT-Stick-Emoji/releases/tag/v1.0.2"
+      },
+      "pack": {
+        "repo": "WJZ-P/LiteLoaderQQNT-Stick-Emoji",
+        "sourceUrl": "https://github.com/WJZ-P/LiteLoaderQQNT-Stick-Emoji/releases/download/v1.0.2/Stick-Emoji-1.0.2.zip",
+        "sourceKind": "release",
+        "localFile": "WJZ-P--LiteLoaderQQNT-Stick-Emoji.zip",
+        "slug": "stick_emoji",
+        "version": "1.0.2",
+        "inputSha256": "f2ad0422e712aa5ccf1ba47ff4d165ce6268b2afcaac3928d180683c0d3ab100",
+        "packedSha256": "81917766b6630a9a78bb321db0a4d6407b6caba142674037342d571d9f746a83",
+        "inputBytes": 22851,
+        "packedBytes": 22092,
+        "rootLifted": false,
+        "filesKept": 18,
+        "filesRemoved": 0,
+        "protected": [
+          "manifest.json",
+          "src/main.js",
+          "src/preload.js",
+          "src/renderer.js"
+        ]
+      },
+      "marketArchive": {
+        "repository": "WJZ-P/LiteLoaderQQNT-Stick-Emoji",
+        "url": "https://github.com/WJZ-P/LiteLoaderQQNT-Stick-Emoji/releases/download/v1.0.2/Stick-Emoji-1.0.2.zip",
+        "bytes": 22851,
+        "sha256": "f2ad0422e712aa5ccf1ba47ff4d165ce6268b2afcaac3928d180683c0d3ab100"
+      }
+    },
+    {
+      "id": "transparentlc--liteloaderqqnt-pgp-encryption",
+      "repo": "TransparentLC/LiteLoaderQQNT-PGP-Encryption",
+      "branch": "master",
+      "source": "https://github.com/TransparentLC/LiteLoaderQQNT-PGP-Encryption",
+      "name": "PGP 加密",
+      "description": "在 QQ 中使用 PGP 进行端到端加密，支持半自动加密和自动解密",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "GPL-3.0",
+      "categoryId": "chat",
+      "category": "聊天消息",
+      "summary": "使用 PGP 加密要发送的消息，并自动解密收到的内容。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "main",
+        "preload",
+        "renderer"
+      ],
+      "slug": "PGP_Encryption",
+      "version": "0.2.1",
+      "authors": [
+        {
+          "name": "TransparentLC",
+          "link": "https://github.com/TransparentLC"
+        }
+      ],
+      "manifestSha256": "6fa119e5ff83e651ccc685ff82706cae115e25230900fdba43a95adedcc2c6a9",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/TransparentLC/LiteLoaderQQNT-PGP-Encryption/releases/tag/v0.2.1"
+      },
+      "marketArchive": {
+        "repository": "TransparentLC/LiteLoaderQQNT-PGP-Encryption",
+        "url": "https://github.com/TransparentLC/LiteLoaderQQNT-PGP-Encryption/releases/download/v0.2.1/LiteLoaderQQNT-PGP-Encryption.zip",
+        "bytes": 20363,
+        "sha256": "56d8c1e236e21c6a37bd7489b1e5e5d13b86b491f752dec4dc5280545d1282bf"
+      }
+    },
+    {
+      "id": "wongjinggitt--liteloaderqqnt-autoforward",
+      "repo": "WongJingGitt/LiteLoaderQQNT-AutoForward",
+      "branch": "master",
+      "source": "https://github.com/WongJingGitt/LiteLoaderQQNT-AutoForward",
+      "name": "消息转发助手",
+      "description": "根据设定的规则，自动转发收到的消息，支持多种匹配模式和消息预处理选项。",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "未核实",
+      "categoryId": "chat",
+      "category": "聊天消息",
+      "summary": "把符合规则的消息自动转发给指定好友或群聊。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [
+        "euphony"
+      ],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "AutoForward",
+      "version": "0.3.1",
+      "authors": [
+        {
+          "name": "WongJingGit",
+          "link": "https://github.com/WongJingGitt"
+        }
+      ],
+      "manifestSha256": "961762d98e0a0f5fedcdbfb08c813fa690a9a518cd29f012997901d05dd7684a",
+      "delivery": {
+        "kind": "source",
+        "url": "https://github.com/WongJingGitt/LiteLoaderQQNT-AutoForward/tree/master"
+      },
+      "marketReason": "原包内嵌旧客户端；自动转发需要获授权的接收事件、联系人和消息发送接口。"
+    },
+    {
+      "id": "pasical--remove-custom-bubbles",
+      "repo": "pasical/Remove-Custom-Bubbles",
+      "branch": "main",
+      "source": "https://github.com/pasical/Remove-Custom-Bubbles",
+      "name": "移除自定义气泡",
+      "description": "移除自定义气泡，并替换为默认极简主题样式",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "MIT",
+      "categoryId": "theme",
+      "category": "主题美化",
+      "summary": "把自定义聊天气泡统一显示为默认的极简样式。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "Remove-Custom-Bubbles",
+      "version": "1.1.0",
+      "authors": [
+        {
+          "name": "pasical",
+          "link": "https://github.com/pasical"
+        }
+      ],
+      "manifestSha256": "c9c303d18db106ebabf7c81fdde35a7a9720ade79c8609ab8b5f48d9fb7c7830",
+      "delivery": {
+        "kind": "source",
+        "url": "https://github.com/pasical/Remove-Custom-Bubbles/tree/22e9cfb9c638ec166aa453905c83f9b4a02f3fa5"
+      },
+      "pack": {
+        "repo": "pasical/Remove-Custom-Bubbles",
+        "sourceUrl": "https://codeload.github.com/pasical/Remove-Custom-Bubbles/zip/refs/heads/main",
+        "sourceKind": "branch",
+        "localFile": "pasical--Remove-Custom-Bubbles.zip",
+        "slug": "Remove-Custom-Bubbles",
+        "version": "1.1.0",
+        "inputSha256": "d3a3e3a5c66245bd2f24d81dffe16e272c7dde8dacb03e2270d358e5852ea30c",
+        "packedSha256": "a3f443b4134a61aa3052fcde38961709f640f231d95533baee00ff07371ceb9d",
+        "inputBytes": 16770,
+        "packedBytes": 15839,
+        "rootLifted": true,
+        "filesKept": 9,
+        "filesRemoved": 0,
+        "protected": [
+          "manifest.json",
+          "src/main.js",
+          "src/preload.js",
+          "src/renderer.js"
+        ]
+      },
+      "marketArchive": {
+        "repository": "pasical/Remove-Custom-Bubbles",
+        "url": "https://codeload.github.com/pasical/Remove-Custom-Bubbles/zip/22e9cfb9c638ec166aa453905c83f9b4a02f3fa5",
+        "bytes": 17706,
+        "sha256": "3759656b5641e63672202fc27c5a4ce7bc0067064a35f42c02fb5e9e7b522d19"
+      }
+    },
+    {
+      "id": "latedreamxd--llqqnt-custom_msgbub",
+      "repo": "LateDreamXD/llqqnt-custom_msgbub",
+      "branch": "main",
+      "source": "https://github.com/LateDreamXD/llqqnt-custom_msgbub",
+      "name": "自定义聊天气泡",
+      "description": "美化你的聊天气泡 ~(￣▽￣)~",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "GPL-3.0",
+      "categoryId": "theme",
+      "category": "主题美化",
+      "summary": "为聊天消息应用自定义气泡样式。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "custom_msgbub",
+      "version": "0.1.0-pre",
+      "authors": [
+        {
+          "name": "晚梦",
+          "link": "https://latedream.us.kg/about/"
+        }
+      ],
+      "manifestSha256": "5aba72c653daaa0d0f9e281fdfa6557f10f61649c19d07b72c18d1c65d22051c",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/LateDreamXD/llqqnt-custom_msgbub/releases/tag/0.1.0-pre",
+        "asset": "custom_msgbub.zip"
+      },
+      "pack": {
+        "repo": "LateDreamXD/llqqnt-custom_msgbub",
+        "sourceUrl": "https://github.com/LateDreamXD/llqqnt-custom_msgbub/releases/download/0.1.0-pre/custom_msgbub.zip",
+        "sourceKind": "release",
+        "localFile": "LateDreamXD--llqqnt-custom_msgbub.zip",
+        "slug": "custom_msgbub",
+        "version": "0.1.0-pre",
+        "inputSha256": "c720ed08850b8c706b4c927f2489f80fe9ceace400ef4010b0cabcd746739e58",
+        "packedSha256": "62e79c5f0a12966fd3bec46b250ee20a36920b1fc59029fe428cbc546e0226b4",
+        "inputBytes": 11150,
+        "packedBytes": 10973,
+        "rootLifted": false,
+        "filesKept": 11,
+        "filesRemoved": 0,
+        "protected": [
+          "main/index.js",
+          "manifest.json",
+          "preload/index.js",
+          "renderer/index.js"
+        ]
+      },
+      "note": "市场适配版按框架配置目录保存气泡样式，可在插件设置中导入原版的账号 JSON。"
+    },
+    {
+      "id": "xcwqw1--liteloaderqqnt-theme-s4u",
+      "repo": "XCWQW1/LiteLoaderQQNT-Theme-S4U",
+      "branch": "main",
+      "source": "https://github.com/XCWQW1/LiteLoaderQQNT-Theme-S4U",
+      "name": "S4U 主题",
+      "description": "LiteLoaderQQNT 的 S4U 主题",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "未核实",
+      "categoryId": "theme",
+      "category": "主题美化",
+      "summary": "将 QQ 界面换成游戏《S4U：都市朋克2011与爱的重拳》的视觉风格。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "s4u_template",
+      "version": "1.0.0",
+      "authors": [
+        {
+          "name": "XCWQW1",
+          "link": "https://github.com/XCWQW1"
+        }
+      ],
+      "manifestSha256": "8fe4edb945c171a6335a4e21d0f49491acf3a2a9f6fced32bf0deaa9777065d6",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/XCWQW1/LiteLoaderQQNT-Theme-S4U/releases/tag/v1.0.1"
+      },
+      "pack": {
+        "repo": "XCWQW1/LiteLoaderQQNT-Theme-S4U",
+        "sourceUrl": "https://github.com/XCWQW1/LiteLoaderQQNT-Theme-S4U/releases/latest/download/LiteLoaderQQNT-Theme-S4U.zip",
+        "sourceKind": "release",
+        "localFile": "XCWQW1--LiteLoaderQQNT-Theme-S4U.zip",
+        "slug": "s4u_template",
+        "version": "1.0.0",
+        "inputSha256": "58f2ecd9bac84104e655deeb997241160a7ee7633bf34652cfc54d8d607472bc",
+        "packedSha256": "e509d3e1aee17a6b9a32576b267aa811289ed26d24691e6a619b88daa7d210ed",
+        "inputBytes": 3344067,
+        "packedBytes": 3205914,
+        "rootLifted": true,
+        "filesKept": 32,
+        "filesRemoved": 0,
+        "protected": [
+          "dist/main/index.cjs",
+          "dist/preload/index.cjs",
+          "dist/renderer/index.js",
+          "manifest.json"
+        ]
+      },
+      "marketArchive": {
+        "repository": "XCWQW1/LiteLoaderQQNT-Theme-S4U",
+        "url": "https://github.com/XCWQW1/LiteLoaderQQNT-Theme-S4U/releases/download/v1.0.1/LiteLoaderQQNT-Theme-S4U.zip",
+        "bytes": 3344067,
+        "sha256": "58f2ecd9bac84104e655deeb997241160a7ee7633bf34652cfc54d8d607472bc"
+      }
+    },
+    {
+      "id": "scarletborder--llqqnt-lib-moremenu",
+      "repo": "scarletborder/LLQQNT-lib-moremenu",
+      "branch": "main",
+      "source": "https://github.com/scarletborder/LLQQNT-lib-moremenu",
+      "name": "lib-moremenu",
+      "description": "允许用户添加左下角的更多菜单选项",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "GPL-3.0",
+      "categoryId": "development",
+      "category": "开发扩展",
+      "summary": "让插件开发者把自定义操作添加到左下角的「更多」菜单。",
+      "platforms": [
+        "win32",
+        "linux"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "main",
+        "preload",
+        "renderer"
+      ],
+      "slug": "lib_moremenu",
+      "version": "1.0.0",
+      "authors": [
+        {
+          "name": "scarletborder",
+          "link": "https://github.com/scarletborder"
+        }
+      ],
+      "manifestSha256": "07a0fd486a6093f7277bb1b51da1203b3f559a214b6e4eea5b0ea27242bd116c",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/scarletborder/LLQQNT-lib-moremenu/releases/tag/release"
+      },
+      "marketArchive": {
+        "repository": "scarletborder/LLQQNT-lib-moremenu",
+        "url": "https://github.com/scarletborder/LLQQNT-lib-moremenu/releases/download/release/lib-moremenu.zip",
+        "bytes": 3764,
+        "sha256": "2eb24a0b4c0eb1628658a67b48a6157b35adad3c95c2a169dd6117d2cd52e2ea"
+      }
+    },
+    {
+      "id": "kyuharute--ark_sender",
+      "repo": "KyuharuTE/ark_sender",
+      "branch": "main",
+      "source": "https://github.com/KyuharuTE/ark_sender",
+      "name": "ARK Sender",
+      "description": "一个用于发送 ARK 的插件",
+      "maintained": false,
+      "status": "incompatible",
+      "license": "未核实",
+      "categoryId": "chat",
+      "category": "聊天消息",
+      "summary": "从 QQ 发送 ARK 格式的消息卡片。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [
+        "euphony",
+        "NapCat.Framework"
+      ],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "ark_sender",
+      "version": "1.0.1",
+      "authors": [
+        {
+          "name": "Res91",
+          "link": "https://github.com/KyuharuTE"
+        }
+      ],
+      "manifestSha256": "59476115d6c330b8be6127edfe32b8fd693e068b3e2f78f799e36ba7bca6c5d7",
+      "note": "无效插件标识",
+      "delivery": {
+        "kind": "source",
+        "url": "https://github.com/KyuharuTE/ark_sender/tree/main"
+      },
+      "marketReason": "依赖目录外的 NapCat.Framework，当前框架不提供其接口。"
+    },
+    {
+      "id": "zhoujump--qq-fuck-sidebar",
+      "repo": "ZhouJump/qq-fuck-sidebar",
+      "branch": "master",
+      "source": "https://github.com/ZhouJump/qq-fuck-sidebar",
+      "name": "侧栏编辑",
+      "description": "so fuck you sidebar!",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "未核实",
+      "categoryId": "interface",
+      "category": "界面优化",
+      "summary": "调整 QQ 侧边栏显示的项目。",
+      "platforms": [
+        "win32",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ],
+      "slug": "fuck_sidebar",
+      "version": "0.1.2",
+      "authors": [
+        {
+          "name": "zhoujump",
+          "link": "https://github.com/zhoujump"
+        }
+      ],
+      "manifestSha256": "aa7b6db89215102c35f80f2a22ab61bf926bed79ddc69dad8be4470beccbdac3",
+      "delivery": {
+        "kind": "source",
+        "url": "https://github.com/ZhouJump/qq-fuck-sidebar/tree/a59ed80e54cf15c9f061d4aac5af086a8822e1c5"
+      },
+      "pack": {
+        "repo": "ZhouJump/qq-fuck-sidebar",
+        "sourceUrl": "https://codeload.github.com/ZhouJump/qq-fuck-sidebar/zip/refs/heads/master",
+        "sourceKind": "branch",
+        "localFile": "ZhouJump--qq-fuck-sidebar.zip",
+        "slug": "fuck_sidebar",
+        "version": "0.1.2",
+        "inputSha256": "e4c1223c64ee8ea6c38cca55fdf484ab61b92bce9952df446c288f5579b0018c",
+        "packedSha256": "93d8c1faf80a8bf3b511c6a10acf6eda5a1867a4b06d81f506be02559c98d853",
+        "inputBytes": 5165,
+        "packedBytes": 4556,
+        "rootLifted": true,
+        "filesKept": 8,
+        "filesRemoved": 0,
+        "protected": [
+          "manifest.json",
+          "src/main.js",
+          "src/preload.js",
+          "src/renderer.js"
+        ]
+      },
+      "marketArchive": {
+        "repository": "ZhouJump/qq-fuck-sidebar",
+        "url": "https://codeload.github.com/ZhouJump/qq-fuck-sidebar/zip/a59ed80e54cf15c9f061d4aac5af086a8822e1c5",
+        "bytes": 5913,
+        "sha256": "89313d5b4de66e3d56cb5966d2a786d5a4b877afad8583a4c65db46c021b7aab"
+      }
+    },
+    {
+      "id": "joeye-233--qqnt-larger-close-button",
+      "repo": "JoeYe-233/QQNT-LARGER-Close-Button",
+      "branch": "main",
+      "source": "https://github.com/JoeYe-233/QQNT-LARGER-Close-Button",
+      "name": "扩大关闭按钮",
+      "description": "把原先那一点点大的关闭按钮弄大一些",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "MIT",
+      "categoryId": "interface",
+      "category": "界面优化",
+      "summary": "扩大窗口关闭按钮的可点击区域。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "preload"
+      ],
+      "slug": "LARGER_close_button",
+      "version": "0.0.1",
+      "authors": [
+        {
+          "name": "Joe_Ye",
+          "link": "https://github.com/JoeYe-233"
+        }
+      ],
+      "manifestSha256": "b3a1659bb4cb42f28f1007e8a0a4fe3da29c5d8daade2bff401ec86e0f595c24",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/JoeYe-233/QQNT-LARGER-Close-Button/releases/tag/0.0.1"
+      },
+      "pack": {
+        "repo": "JoeYe-233/QQNT-LARGER-Close-Button",
+        "sourceUrl": "https://codeload.github.com/JoeYe-233/QQNT-LARGER-Close-Button/zip/refs/heads/main",
+        "sourceKind": "branch",
+        "localFile": "JoeYe-233--QQNT-LARGER-Close-Button.zip",
+        "slug": "LARGER_close_button",
+        "version": "0.0.1",
+        "inputSha256": "3a7e9ce643d5ee35071017323d28cfa7afc6f58c56abe89e1ef081b1cbd07804",
+        "packedSha256": "fa980b4494757592166f5f8bb158b8aa658b6a9501e11d1effb169efa517276f",
+        "inputBytes": 4231,
+        "packedBytes": 3778,
+        "rootLifted": true,
+        "filesKept": 5,
+        "filesRemoved": 0,
+        "protected": [
+          "manifest.json",
+          "src/preload.js"
+        ]
+      },
+      "marketArchive": {
+        "repository": "JoeYe-233/QQNT-LARGER-Close-Button",
+        "url": "https://github.com/JoeYe-233/QQNT-LARGER-Close-Button/releases/download/0.0.1/QQNT-LARGER-Close-Button-0.0.1.zip",
+        "bytes": 3785,
+        "sha256": "e55748d3192e8a75656015cda9b372f54950d54ab07406301a19da608d1ec54a"
+      }
+    },
+    {
+      "id": "scarletborder--liteloaderqqnt-forceexit",
+      "repo": "scarletborder/LiteLoaderQQNT-ForceExit",
+      "branch": "main",
+      "source": "https://github.com/scarletborder/LiteLoaderQQNT-ForceExit",
+      "name": "LiteLoaderQQNT-ForceExit",
+      "description": "extension which enables user to terminate QQ process in QQ Main window",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "GPL-3.0",
+      "categoryId": "productivity",
+      "category": "效率工具",
+      "summary": "从 QQ 主窗口直接终止客户端进程。",
+      "platforms": [
+        "win32",
+        "linux"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "main",
+        "preload",
+        "renderer"
+      ],
+      "slug": "lite_loader_qqnt_force_exit",
+      "version": "1.0.0",
+      "authors": [
+        {
+          "name": "scarletborder",
+          "link": "https://github.com/scarletborder"
+        }
+      ],
+      "manifestSha256": "37eb0754204bc51f5cee5a312b7951691c237aa5a01cf7652a8b117d142b91ce",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/scarletborder/LiteLoaderQQNT-ForceExit/releases/tag/release"
+      },
+      "marketArchive": {
+        "repository": "scarletborder/LiteLoaderQQNT-ForceExit",
+        "url": "https://github.com/scarletborder/LiteLoaderQQNT-ForceExit/releases/download/release/lite_loader_qqnt_force_exit.zip",
+        "bytes": 4314,
+        "sha256": "530c694c2c9f144c390ff25b826420a2f28ce784122cc52d3017aafffbb8692c"
+      }
+    },
+    {
+      "id": "komoridev--qq-wakatime",
+      "repo": "KomoriDev/qq-wakatime",
+      "branch": "master",
+      "source": "https://github.com/KomoriDev/qq-wakatime",
+      "name": "WakaTime",
+      "description": "通过 WakaTime 跟踪您的 QQ 使用情况 / Track your QQ usage with WakaTime",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "MIT",
+      "categoryId": "productivity",
+      "category": "效率工具",
+      "summary": "将 QQ 使用时长记录到 WakaTime。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "main",
+        "preload",
+        "renderer"
+      ],
+      "slug": "wakatime",
+      "version": "0.1.3",
+      "authors": [
+        {
+          "name": "KomoriDev",
+          "link": "https://github.com/KomoriDev"
+        }
+      ],
+      "manifestSha256": "d312f10b8727a33ffbae712058ad75ff1a1c61e921c48825742df993b14e3896",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/KomoriDev/qq-wakatime/releases/tag/v0.1.3"
+      },
+      "marketArchive": {
+        "repository": "KomoriDev/qq-wakatime",
+        "url": "https://github.com/KomoriDev/qq-wakatime/releases/download/v0.1.3/qq-wakatime.zip",
+        "bytes": 822377,
+        "sha256": "17731312fdbb6b62499c65a3516d634da6df5ab7d6d3e33a21a8e246165715cd"
+      }
+    },
+    {
+      "id": "0-don--liteloaderqqnt-i18n",
+      "repo": "0-don/LiteLoaderQQNT-i18n",
+      "branch": "main",
+      "source": "https://github.com/0-don/LiteLoaderQQNT-i18n",
+      "name": "QQ i18n",
+      "description": "Translate QQ's entire UI into any language",
+      "maintained": false,
+      "status": "reviewed",
+      "license": "MIT",
+      "categoryId": "interface",
+      "category": "界面优化",
+      "summary": "将 QQ 界面文字翻译成其他语言。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "main",
+        "preload",
+        "renderer"
+      ],
+      "slug": "liteloaderqqnt-i18n",
+      "version": "1.0.0",
+      "authors": [
+        {
+          "name": "Don",
+          "link": "https://github.com/0-don"
+        }
+      ],
+      "manifestSha256": "e088594d290ae05f0a7422ce1c256de629fe683200f78ff163abecf592fb70ab",
+      "delivery": {
+        "kind": "release",
+        "url": "https://github.com/0-don/LiteLoaderQQNT-i18n/releases/tag/v1.0.0"
+      },
+      "pack": {
+        "repo": "0-don/LiteLoaderQQNT-i18n",
+        "sourceUrl": "https://github.com/0-don/LiteLoaderQQNT-i18n/releases/latest/download/LiteLoaderQQNT-i18n.zip",
+        "sourceKind": "release",
+        "localFile": "0-don--LiteLoaderQQNT-i18n.zip",
+        "slug": "liteloaderqqnt-i18n",
+        "version": "1.0.0",
+        "inputSha256": "cdf994b1fe71547320e5cc7e348c9afe62a3e52476ee649c986268a2229c8796",
+        "packedSha256": "4b5d1e874d9a483134557f3c2141bb330d8f0d7cc1203e1338342aa6c3a0dc8a",
+        "inputBytes": 809138,
+        "packedBytes": 808860,
+        "rootLifted": false,
+        "filesKept": 8,
+        "filesRemoved": 0,
+        "protected": [
+          "dist/src/main.js",
+          "dist/src/preload.js",
+          "dist/src/renderer.js",
+          "manifest.json"
+        ]
+      },
+      "marketArchive": {
+        "repository": "0-don/LiteLoaderQQNT-i18n",
+        "url": "https://github.com/0-don/LiteLoaderQQNT-i18n/releases/download/v1.0.0/LiteLoaderQQNT-i18n.zip",
+        "bytes": 809138,
+        "sha256": "cdf994b1fe71547320e5cc7e348c9afe62a3e52476ee649c986268a2229c8796"
+      }
+    },
+    {
+      "id": "maintained-brevity-btn",
+      "slug": "brevity-btn",
+      "name": "QQ 纯享模式",
+      "description": "在标题栏折叠侧栏，按需隐藏标志和会员入口。",
+      "version": "1.1.0-beta.3",
+      "maintained": true,
+      "status": "reviewed",
+      "license": "MIT",
+      "categoryId": "interface",
+      "category": "界面优化",
+      "summary": "在标题栏折叠侧栏，按需隐藏标志和会员入口。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "authors": [
+        {
+          "name": "hacker",
+          "link": "https://github.com/hacker-frok"
+        }
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer"
+      ],
+      "repo": "hacker-frok/LiteLoaderQQNT-Plugin-Brevity-btn",
+      "source": "https://github.com/hacker-frok/LiteLoaderQQNT-Plugin-Brevity-btn",
+      "sha": "764fa0363a89ec0c87ba55ab3287f9ea94e1b831"
+    },
+    {
+      "id": "maintained-custom_css",
+      "slug": "custom_css",
+      "name": "自定义 CSS",
+      "description": "在本机设置字号、颜色和间距，支持独立于主题的样式覆盖。",
+      "version": "0.2.0-beta.3",
+      "maintained": true,
+      "status": "reviewed",
+      "license": "MIT",
+      "categoryId": "theme",
+      "category": "主题美化",
+      "summary": "在本机设置字号、颜色和间距，支持独立于主题的样式覆盖。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "authors": [
+        {
+          "name": "XiaoHe321",
+          "link": "https://github.com/xh321"
+        }
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer"
+      ],
+      "repo": "xh321/LiteLoaderQQNT-Custom-CSS",
+      "source": "https://github.com/xh321/LiteLoaderQQNT-Custom-CSS",
+      "sha": "ed72ceafcac23ed6697d09611542bcaf8a7e5f72"
+    },
+    {
+      "id": "maintained-LiteLoaderQQNT-Esc-Shortcut-Key",
+      "slug": "LiteLoaderQQNT-Esc-Shortcut-Key",
+      "name": "ESC 快捷键",
+      "description": "按 Esc 关闭弹窗或返回，保留输入框、菜单和组合键的原生行为。",
+      "version": "0.3.0-beta.3",
+      "maintained": true,
+      "status": "reviewed",
+      "license": "GPL-3.0",
+      "categoryId": "interface",
+      "category": "界面优化",
+      "summary": "按 Esc 关闭弹窗或返回，保留输入框、菜单和组合键的原生行为。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "authors": [
+        {
+          "name": "DDC",
+          "link": "https://github.com/zilewang7"
+        }
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "main",
+        "preload",
+        "renderer"
+      ],
+      "repo": "zilewang7/LiteLoaderQQNT-Esc-Shortcut-Key",
+      "source": "https://github.com/zilewang7/LiteLoaderQQNT-Esc-Shortcut-Key",
+      "sha": "3a5098967610f3a0fd6710b5455a559da497cb9b"
+    },
+    {
+      "id": "maintained-mspring-theme",
+      "slug": "mspring-theme",
+      "name": "MSpring Theme",
+      "description": "轻量 MSpring 主题；自动为强调色选取清晰的文字颜色。",
+      "version": "2.1.1-beta.3",
+      "maintained": true,
+      "status": "reviewed",
+      "license": "MIT",
+      "categoryId": "theme",
+      "category": "主题美化",
+      "summary": "轻量 MSpring 主题；自动为强调色选取清晰的文字颜色。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "authors": [
+        {
+          "name": "MUKAPP",
+          "link": "https://github.com/MUKAPP"
+        }
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer",
+        "main"
+      ],
+      "repo": "MUKAPP/LiteLoaderQQNT-MSpring-Theme",
+      "source": "https://github.com/MUKAPP/LiteLoaderQQNT-MSpring-Theme",
+      "sha": "aeecbc19c5de6ccabdf4f337e56c11febee7df4e"
+    },
+    {
+      "id": "maintained-qr_code",
+      "slug": "qr_code",
+      "name": "离线二维码识别",
+      "description": "手动选择或 Alt 右击图片离线识别二维码，只显示文本。",
+      "version": "1.4.0-beta.3",
+      "maintained": true,
+      "status": "reviewed",
+      "license": "MIT",
+      "categoryId": "media",
+      "category": "媒体工具",
+      "summary": "手动选择或 Alt 右击图片离线识别二维码，只显示文本。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "authors": [
+        {
+          "name": "XiaoHe321",
+          "link": "https://github.com/xh321"
+        }
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer"
+      ],
+      "repo": "xh321/LiteLoaderQQNT-QR-Decode",
+      "source": "https://github.com/xh321/LiteLoaderQQNT-QR-Decode",
+      "sha": "42f778e528f8270665d178783b66da8197b3761d"
+    },
+    {
+      "id": "maintained-telegram_chat",
+      "slug": "telegram_chat",
+      "name": "Telegram 风格聊天",
+      "description": "合并同一发送者的连续消息，缩短气泡间距，滚动时让头像跟随消息组。",
+      "version": "0.1.0",
+      "maintained": true,
+      "status": "reviewed",
+      "license": "MIT",
+      "categoryId": "chat",
+      "category": "聊天消息",
+      "summary": "合并同一发送者的连续消息，缩短气泡间距，滚动时让头像跟随消息组。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "authors": [
+        {
+          "name": "BetterLoaderQQNT"
+        }
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "renderer"
+      ],
+      "featured": 2
+    },
+    {
+      "id": "maintained-window_on_top",
+      "slug": "window_on_top",
+      "name": "窗口置顶",
+      "description": "在标题栏或设置中切换当前窗口置顶，状态保持同步。",
+      "version": "0.2.0-beta.3",
+      "maintained": true,
+      "status": "reviewed",
+      "license": "MIT",
+      "categoryId": "interface",
+      "category": "界面优化",
+      "summary": "在标题栏或设置中切换当前窗口置顶，状态保持同步。",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "authors": [
+        {
+          "name": "沫烬染",
+          "link": "https://github.com/mo-jinran"
+        }
+      ],
+      "dependencies": [],
+      "entrypoints": [
+        "main",
+        "preload",
+        "renderer"
+      ],
+      "repo": "mo-jinran/window-on-top",
+      "source": "https://github.com/mo-jinran/window-on-top",
+      "sha": "30262f38bc43f9985363d3f17cd720e3e854c649"
+    }
+  ]
+}

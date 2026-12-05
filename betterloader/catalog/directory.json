@@ -1,0 +1,127 @@
+[
+  {
+    "id": "theme",
+    "label": "主题美化",
+    "summaries": {
+      "MUKAPP/LiteLoaderQQNT-MSpring-Theme": "把 QQ 的窗口、聊天气泡和控件换成粉色系的 MSpring 主题。",
+      "PRO-2684/transitio": "加载自定义 CSS 片段，按需组合或切换界面样式。",
+      "xh321/LiteLoaderQQNT-Custom-CSS": "用自定义 CSS 修改 QQ 界面的字体、颜色和布局。",
+      "xh321/LiteLoaderQQNT-Background-Plugin": "在聊天窗口轮播背景图片，并调整界面透明效果。",
+      "festoney8/LiteLoaderQQNT-Telegram-Theme": "将 QQ 界面换成 Telegram 风格。",
+      "MiyakoLol/MomoTalkNTQQ-Theme": "为聊天窗口换上《蔚蓝档案》MomoTalk 风格的主题。",
+      "mo-jinran/more-materials": "为窗口添加背景材质，替换 QQ 默认的透明效果。",
+      "SyrieYume/starrail_ui": "将聊天界面换成《崩坏：星穹铁道》的短信样式。",
+      "huankong233/LiteLoaderQQNT-HK-Theme": "为 QQ 应用偏深色的轻量主题。",
+      "Stapxs/Stapxs-QQ-Lite-Theme": "把 Stapxs QQ Lite 2.0 的桌面主题应用到 QQ。",
+      "pasical/Remove-Custom-Bubbles": "把自定义聊天气泡统一显示为默认的极简样式。",
+      "LateDreamXD/llqqnt-custom_msgbub": "为聊天消息应用自定义气泡样式。",
+      "XCWQW1/LiteLoaderQQNT-Theme-S4U": "将 QQ 界面换成游戏《S4U：都市朋克2011与爱的重拳》的视觉风格。"
+    }
+  },
+  {
+    "id": "interface",
+    "label": "界面优化",
+    "summaries": {
+      "mo-jinran/window-on-top": "在 QQ 窗口添加置顶按钮，让当前窗口保持在其他窗口上方。",
+      "hacker-frok/LiteLoaderQQNT-Plugin-Nostalgic": "恢复旧版 QQ 的界面布局，随窗口大小切换小面板与常规面板。",
+      "xh321/LiteLoaderQQNT-Kill-Update": "关闭 QQ 客户端的更新提示。",
+      "hacker-frok/LiteLoaderQQNT-Plugin-Brevity-btn": "用标题栏按钮一键收起或展开左侧栏，腾出聊天空间。",
+      "qianxuu/LiteLoaderQQNT-Plugin-Demo-mode": "演示或截图时模糊 QQ 界面中的内容。",
+      "ghostflyby/LiteLoaderQQNT-Native-Menu": "将 QQ 右键菜单换成系统原生菜单，多级菜单需要 hook-vue。",
+      "zilewang7/LiteLoaderQQNT-Esc-Shortcut-Key": "按 Esc 退出当前聊天，返回上一级界面。",
+      "MingxuanGame/LiteLoaderQQNT-emojifix": "调整 QQ 使用的 Emoji 字体，修正表情符号的显示。",
+      "MapleRecall/LiteLoaderQQNT-CCND": "混淆 QQ 界面上的文字，便于防窥屏、公开演示和截图。",
+      "bakyrd/QQNoFlash": "停止 QQ 在 Windows 任务栏上闪烁提醒。",
+      "LateDreamXD/QQNTnoTips": "隐藏 QQ 窗口右下角的游戏推送。",
+      "CarlGao4/LL-Sidebar-Simplify": "精简 QQ 侧边栏，收起用不到的入口。",
+      "ZhouJump/qq-fuck-sidebar": "调整 QQ 侧边栏显示的项目。",
+      "JoeYe-233/QQNT-LARGER-Close-Button": "扩大窗口关闭按钮的可点击区域。",
+      "0-don/LiteLoaderQQNT-i18n": "将 QQ 界面文字翻译成其他语言。"
+    }
+  },
+  {
+    "id": "chat",
+    "label": "聊天消息",
+    "summaries": {
+      "xh321/LiteLoaderQQNT-Anti-Recall": "在本机保留聊天中已经撤回的消息。",
+      "MUKAPP/LiteLoaderQQNT-DeepL": "在 QQ 内使用 DeepL 翻译文字。",
+      "xtaw/LiteLoaderQQNT-Fake-Message": "自定义转发聊天记录的内容，用于生成模拟对话。",
+      "d0j1a1701/LiteLoaderQQNT-Markdown": "在聊天消息中渲染 Markdown 格式的文本。",
+      "MisaLiu/LiteLoaderQQNT-Pangu": "排版中英文混排的消息，自动在中文与英文或数字之间留空格。",
+      "yuyumoko/LiteLoaderQQNT-Plugin-Eencode": "加密聊天中发送的文字和图片。",
+      "hunyan1/LiteLoaderQQNT-Consent": "自动同意收到的好友申请。",
+      "Eticeweng/LiteLoaderQQNT-Link-Preview": "在聊天中的网页链接旁显示网页标题和网站图标。",
+      "Server-WX/LiteLoaderQQNT-Translate": "在 QQ 聊天中翻译消息内容。",
+      "adproqwq/LiteLoaderQQNT-AutoSendMessages": "按预设时间向指定群聊发送写好的消息。",
+      "wangyz1999/LiteLoaderQQNT-GPT-Reply": "通过 ChatGPT 为 QQ 对话生成回复。",
+      "xtaw/LiteLoaderQQNT-Daily-Card": "自动抽取 QQ 的每日幸运字符。",
+      "XiaWuSharve/LiteLoaderQQNT-MergeMessage": "把收到的消息汇成滚动文本，并保存到文件。",
+      "brx86/LiteLoaderQQNT-Remove-Suffix": "在消息显示时移除匹配的结尾文字，例如「喵～」。",
+      "adproqwq/LiteLoaderQQNT-QuickReply": "保存常用回复语，下次聊天时可以直接调用。",
+      "adproqwq/LiteLoaderQQNT-Kemisago": "把中文消息中的字替换为同音的化学物质用字。",
+      "WJZ-P/LiteLoaderQQNT-Encrypt-Chat": "在聊天窗口中加密发送文字、图片或文件。",
+      "WJZ-P/LiteLoaderQQNT-Echo-Message": "给聊天消息添加类似手机 QQ 的「+1」复读功能。",
+      "WJZ-P/LiteLoaderQQNT-Change-Summary": "修改图片和表情包在会话列表里显示的预览文字。",
+      "WJZ-P/LiteLoaderQQNT-Grab-RedBag": "自动领取聊天中收到的红包。",
+      "Bdbmzwsc/LiteLoaderQQNT-Auto-Format-Message": "发送前自动给中英文混排的消息补上空格。",
+      "elegantland/qqMessageBlocker": "按关键词、表情或群机器人等条件过滤聊天消息。",
+      "elegantland/qqMessageSave": "将 QQ 聊天中的消息内容保存下来。",
+      "WJZ-P/LiteLoaderQQNT-Stick-Emoji": "自动给聊天消息贴上 Emoji 表情回应。",
+      "TransparentLC/LiteLoaderQQNT-PGP-Encryption": "使用 PGP 加密要发送的消息，并自动解密收到的内容。",
+      "WongJingGitt/LiteLoaderQQNT-AutoForward": "把符合规则的消息自动转发给指定好友或群聊。",
+      "KyuharuTE/ark_sender": "从 QQ 发送 ARK 格式的消息卡片。"
+    }
+  },
+  {
+    "id": "media",
+    "label": "媒体工具",
+    "summaries": {
+      "xh321/LiteLoaderQQNT-Media-Local-View": "用系统默认的图片查看器或播放器打开聊天里的图片和视频。",
+      "xh321/LiteLoaderQQNT-QR-Decode": "识别聊天图片中的二维码，读取其中的内容。",
+      "xtaw/LiteLoaderQQNT-Audio-Sender": "选择本地音频文件，以 QQ 语音消息的形式发送。",
+      "lclichen/LiteLoaderQQNT-TTS": "用自定义语音合成服务把文字转成语音消息，也能发送现成音频。",
+      "pk5ls20/LiteLoaderQQNT-NekoImageGallerySearch": "在 QQ 内搜索 NekoImageGallery 图库中的图片。",
+      "bakyrd/QQScreenshotSwitch": "在 QQ 的新版截图工具和旧版截图工具之间切换。"
+    }
+  },
+  {
+    "id": "productivity",
+    "label": "效率工具",
+    "summaries": {
+      "xiyuesaves/LiteLoaderQQNT-lite_tools": "集中管理本地表情、图片搜索、消息时间显示等常用功能。",
+      "xh321/LiteLoaderQQNT-Directly-Jump": "用自己选择的浏览器直接打开聊天中的外部链接。",
+      "MisaLiu/LiteLoaderQQNT-QQCleaner": "清理 QQ 使用过程中产生的本地缓存。",
+      "PRO-2684/LiteLoaderQQNT-pURLfy": "清理分享链接中的跟踪参数，让网址更便于转发。",
+      "Eticeweng/LiteLoaderQQNT-Editor-Auto-Script": "在消息输入框用自定义指令插入文字或执行脚本。",
+      "xinyihl/LiteLoaderQQNT-PluginInstaller": "在 QQ 中安装 LiteLoader 插件。",
+      "ltxhhz/LL-plugin-list-viewer": "在 QQ 里浏览插件列表，安装插件并检查更新。",
+      "jiang-taibai/LiteLoaderQQNT-Quickly-Remove-Conversations": "用鼠标中键或自定义快捷键快速移除会话列表中的条目。",
+      "Ark-Aak/Arknights_Plugin": "在 QQ 中控制明日方舟助手 MAA，例如添加任务或查看游戏截图。",
+      "nyaruhodoo/LiteLoader-StarWand": "把图片或视频附件转为聊天媒体消息，也可按使用次数整理表情。",
+      "AliubYiero/LiteLoaderQQNT_HotkeyChangeWindow": "用 Alt 加数字键或方向键切换聊天窗口。",
+      "scarletborder/LiteLoaderQQNT-ForceExit": "从 QQ 主窗口直接终止客户端进程。",
+      "KomoriDev/qq-wakatime": "将 QQ 使用时长记录到 WakaTime。"
+    }
+  },
+  {
+    "id": "development",
+    "label": "开发扩展",
+    "summaries": {
+      "mo-jinran/chii-devtools": "用 F12 或 Ctrl + Shift + I 打开 Chii 调试工具，检查 QQ 窗口。",
+      "PRO-2684/Scriptio": "在 QQ 的渲染进程加载自定义 JavaScript 脚本。",
+      "xinyihl/LiteLoaderQQNT-JustF5": "开发或调试时按 F5 即可刷新当前 QQ 页面。",
+      "2891954521/LiteLoaderQQNT-OneBotApi-JS": "为 QQ 接入 OneBot 协议，供机器人应用调用。",
+      "xtaw/LiteLoaderQQNT-Euphony": "为其他 LiteLoader 插件提供共用功能，作为它们的前置依赖。",
+      "adproqwq/LiteLoaderQQNT-CheckUpdateModule": "为插件开发者提供检查和下载插件更新的接口。",
+      "PRO-2684/protocio": "注册自定义链接协议，让对应插件接收并处理链接。",
+      "bakyrd/LiteLoader-LittleHammer": "作者为「星之杖」提供的实验插件，当前版本的入口文件为空。",
+      "chrononeko/LiteLoaderQQNT-Plugin-Chronocat": "在 QQ 中运行基于 Satori 协议的 Chronocat 机器人框架。",
+      "chrononeko/LiteLoaderQQNT-Plugin-Chronocat-Engine-Chronocat-Api": "为 Chronocat 提供 API 引擎，供上层应用调用。",
+      "chrononeko/LiteLoaderQQNT-Plugin-Chronocat-Engine-Chronocat-Event": "为 Chronocat 提供事件引擎，处理 QQ 产生的事件。",
+      "chrononeko/LiteLoaderQQNT-Plugin-Chronocat-Engine-Media": "为 Chronocat 提供媒体引擎，处理框架中的媒体资源。",
+      "chrononeko/LiteLoaderQQNT-Plugin-Chronocat-Engine-Crychiccat": "在 Chronocat 中加载 Crychiccat 引擎，作为机器人框架的一部分。",
+      "QWXL/LiteLoaderQQNT-socket.io-support": "为 QQ 插件提供 Socket.IO 客户端连接能力。",
+      "scarletborder/LLQQNT-lib-moremenu": "让插件开发者把自定义操作添加到左下角的「更多」菜单。"
+    }
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "manifest_version": 4,
+  "type": "extension",
+  "name": "离线二维码识别",
+  "slug": "qr_code",
+  "description": "手动选择或 Alt 右击图片离线识别二维码，只显示文本。",
+  "version": "1.4.0-beta.3",
+  "authors": [
+    {
+      "name": "XiaoHe321",
+      "link": "https://github.com/xh321"
+    }
+  ],
+  "platform": [
+    "win32",
+    "linux",
+    "darwin"
+  ],
+  "injects": {
+    "renderer": "./renderer.js"
+  }
+}

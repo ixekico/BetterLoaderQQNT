@@ -1,0 +1,449 @@
+{
+  "mo-jinran/chii-devtools": {
+    "reason": "远程调试服务尚未限定到用户授权的调试连接。"
+  },
+  "PRO-2684/Scriptio": {
+    "reason": "已找到作者的 v4 源码，但原包向页面提供通用的主进程网络读取接口，需要限定来源和权限。"
+  },
+  "PRO-2684/transitio": {
+    "repository": "lianquke/transitio-QQNT",
+    "url": "https://codeload.github.com/lianquke/transitio-QQNT/zip/fea5e89c40781ae48024818af175372358ba8afb",
+    "bytes": 178396,
+    "sha256": "f08f8ba27b5af4ce0db09f694c87824335828f3bb9dc1bf97a48cec958095cb1",
+    "metadata": {
+      "slug": "transitio",
+      "name": "Transitio",
+      "version": "1.1.3",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "authors": [
+        {
+          "name": "PRO-2684",
+          "link": "https://github.com/PRO-2684"
+        }
+      ],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ]
+    }
+  },
+  "xiyuesaves/LiteLoaderQQNT-lite_tools": {
+    "url": "https://github.com/xiyuesaves/lite-tools/releases/download/v2.33.14/lite_tools_v4.zip",
+    "bytes": 522291,
+    "sha256": "6b37491dc61a6a31b375a7ecb8d877a94f814115b802b384a58c2802049b1358",
+    "repository": "xiyuesaves/lite-tools"
+  },
+  "hacker-frok/LiteLoaderQQNT-Plugin-Nostalgic": {
+    "url": "https://codeload.github.com/hacker-frok/LiteLoaderQQNT-Plugin-Nostalgic/zip/acc0fa3a561e7635ec1c0fad9ff05389209625c7",
+    "bytes": 263579,
+    "sha256": "1fe2c239b28a060dc98fbbee6ccd24fb7a97e86da63365c2d6710cf95a711c0b"
+  },
+  "xh321/LiteLoaderQQNT-Anti-Recall": {
+    "url": "https://github.com/xh321/LiteLoaderQQNT-Anti-Recall/releases/download/0.3.0/qq-anti-recall.zip",
+    "bytes": 2814664,
+    "sha256": "5299ce623e8b6a394cc6834ad3ca44f2345db8321c9066d6a1bc7ae733e9b16f"
+  },
+  "xh321/LiteLoaderQQNT-Media-Local-View": {
+    "url": "https://github.com/xh321/LiteLoaderQQNT-Media-Local-View/releases/download/0.1.15/media-local-view.zip",
+    "bytes": 12541,
+    "sha256": "46850c0f596046c4362f2f2badc66f2f4ee0c6cf4ef4654380b5bd035ed54713"
+  },
+  "xh321/LiteLoaderQQNT-Kill-Update": {
+    "url": "https://codeload.github.com/xh321/LiteLoaderQQNT-Kill-Update/zip/2b836aa4f3dd6dff00b839bf82c037fa5c7eeb4a",
+    "bytes": 7132,
+    "sha256": "77cae33c6d6a18c3c6b68e2f05c92b9fccb80a37b31e5284065aab921278c70f"
+  },
+  "xh321/LiteLoaderQQNT-Directly-Jump": {
+    "reason": "原包把链接拼入系统命令，需改为按协议校验的打开方式。"
+  },
+  "MUKAPP/LiteLoaderQQNT-DeepL": {
+    "url": "https://github.com/MUKAPP/LiteLoaderQQNT-DeepL/releases/download/v1.2.4/LiteLoaderQQNT-DeepL.zip",
+    "bytes": 58759,
+    "sha256": "7792cce82df6a89f50fa13d4b0de0cf2927fdd6daa22dc31ae4b8f0d71902331"
+  },
+  "qianxuu/LiteLoaderQQNT-Plugin-Demo-mode": {
+    "url": "https://github.com/qianxuu/LiteLoaderQQNT-Plugin-Demo-Mode/releases/download/v2.2.3/LiteLoaderQQNT-Plugin-Demo-Mode.zip",
+    "bytes": 9536,
+    "sha256": "2c26197d7a947a2a4a15bd63500edce2b915349baa39fa886a6e3b770e16dbd7"
+  },
+  "festoney8/LiteLoaderQQNT-Telegram-Theme": {
+    "url": "https://github.com/festoney8/LiteLoaderQQNT-Telegram-Theme/releases/download/v4.5.3/LiteLoaderQQNT-Telegram-Theme.zip",
+    "bytes": 1389354,
+    "sha256": "432505d44cce65c5aa9f73bb1b92302f4ae0c4555cca84d9f51ea0184c178b80"
+  },
+  "xinyihl/LiteLoaderQQNT-JustF5": {
+    "url": "https://github.com/xinyihl/LiteLoaderQQNT-JustF5/releases/download/0.1.0/LiteLoaderQQNT-JustF5-main.zip",
+    "bytes": 27149,
+    "sha256": "8a37a2b786af975335a1d74b5e27dd9e2e79a12f5122be10964a046b67ba228a"
+  },
+  "xtaw/LiteLoaderQQNT-Audio-Sender": {
+    "url": "https://github.com/xtaw/LiteLoaderQQNT-Audio-Sender/releases/download/1.0.4/LiteLoaderQQNT-Audio-Sender.zip",
+    "bytes": 115925,
+    "sha256": "da87ad8ca145b639d92d8f0dd2732f0911e3ef288f9ffc4fbde9fd735a275ce2"
+  },
+  "MiyakoLol/MomoTalkNTQQ-Theme": {
+    "url": "https://codeload.github.com/MiyakoLol/MomoTalkNTQQ-Theme/zip/3079bfca0d829793883d44de17d61be4883bc439",
+    "bytes": 211233,
+    "sha256": "a98d1d62ccb29f36e8d02756c847ce8ec2e6539c3dadd6899ddb2538a33ff23c"
+  },
+  "xtaw/LiteLoaderQQNT-Fake-Message": {
+    "reason": "原包自带旧客户端；转发记录构造与发送依赖原生消息接口。"
+  },
+  "mo-jinran/more-materials": {
+    "url": "https://codeload.github.com/mo-jinran/more-materials/zip/2fc9d9d57fc8042d7f433abaea639768c8ef1003",
+    "bytes": 6866,
+    "sha256": "46b519d9f8806875c71d745cade0ce5091536e690d136162600a4eac121465eb"
+  },
+  "ghostflyby/LiteLoaderQQNT-Native-Menu": {
+    "url": "https://github.com/ghostflyby/LiteLoaderQQNT-Native-Menu/releases/download/1.0.7/LiteLoaderQQNT-Native-Menu-release.zip",
+    "bytes": 16559,
+    "sha256": "66133ce1a262b014035f76fdf310412ba7789ac4d73918376f6557a22b9974d0"
+  },
+  "lclichen/LiteLoaderQQNT-TTS": {
+    "url": "https://github.com/lclichen/LiteLoaderQQNT-TTS/releases/download/0.7.5/text_to_speech.zip",
+    "bytes": 135924,
+    "sha256": "c35919c43158b880a2f6957d6c7ae84f2e231c65d5a2a364fc26ccfe158eebf1"
+  },
+  "d0j1a1701/LiteLoaderQQNT-Markdown": {
+    "url": "https://github.com/Ikaleio/LiteLoaderQQNT-Markdown/releases/download/2.4.1/Release.zip",
+    "bytes": 2860377,
+    "sha256": "fbcb9927bbf189e4b1b2a6a00c81ff6c14fb1aaad3dbf425375c794289f0b1b6",
+    "repository": "Ikaleio/LiteLoaderQQNT-Markdown"
+  },
+  "MisaLiu/LiteLoaderQQNT-QQCleaner": {
+    "url": "https://github.com/MisaLiu/LiteLoaderQQNT-QQCleaner/releases/download/1.0.1/LLQQCleaner.zip",
+    "bytes": 7032,
+    "sha256": "8bce6d7a59ce8b319b8ae70dfcdf94f1a220dade33bff81210c5595a40289006",
+    "metadata": {
+      "slug": "LLQQCleaner",
+      "version": "1.0.1",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "name": "QQCleaner",
+      "authors": [
+        {
+          "name": "MisaLiu"
+        }
+      ],
+      "entrypoints": [
+        "main",
+        "preload",
+        "renderer"
+      ]
+    }
+  },
+  "MisaLiu/LiteLoaderQQNT-Pangu": {
+    "url": "https://github.com/MisaLiu/LiteLoaderQQNT-Pangu/releases/download/1.0.3/LLPangu.zip",
+    "bytes": 2543,
+    "sha256": "c2e14a82ea5bbac5fba3d152637d808b4e0a8092f61793cf05531d7d55b74045",
+    "metadata": {
+      "slug": "LLPangu",
+      "version": "1.0.3",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "name": "Pangu",
+      "authors": [
+        {
+          "name": "MisaLiu"
+        }
+      ],
+      "entrypoints": [
+        "main"
+      ]
+    }
+  },
+  "2891954521/LiteLoaderQQNT-OneBotApi-JS": {
+    "reason": "机器人控制服务的监听与访问授权待适配。"
+  },
+  "yuyumoko/LiteLoaderQQNT-Plugin-Eencode": {
+    "reason": "原版文本及文件加解密已通过本地回读；聊天内收发、图片与文件传输仍待验收。"
+  },
+  "PRO-2684/LiteLoaderQQNT-pURLfy": {
+    "repository": "daizihan233/LiteLoaderQQNT-pURLfy",
+    "url": "https://codeload.github.com/daizihan233/LiteLoaderQQNT-pURLfy/zip/c9d9825dceec6e04124c1d01936f5137da795c9f",
+    "bytes": 437715,
+    "sha256": "d03d59599d8b33965cc60bccf1c8143081f93fe893e03e9af4f3401357c7864e",
+    "metadata": {
+      "slug": "purlfy",
+      "name": "pURLfy",
+      "version": "0.3.6",
+      "platforms": [
+        "win32",
+        "linux",
+        "darwin"
+      ],
+      "dependencies": [],
+      "authors": [
+        {
+          "name": "PRO-2684",
+          "link": "https://github.com/PRO-2684"
+        }
+      ],
+      "entrypoints": [
+        "renderer",
+        "main",
+        "preload"
+      ]
+    }
+  },
+  "xtaw/LiteLoaderQQNT-Euphony": {
+    "reason": "原版三个入口和消息模型已通过独立 Electron 验收，账号接口与真实收发尚待验证。"
+  },
+  "pk5ls20/LiteLoaderQQNT-NekoImageGallerySearch": {
+    "url": "https://github.com/NekoImageLand/LiteLoaderQQNT-NekoImageGallerySearch/releases/download/v0.2.1/LiteLoaderQQNT-NekoImage.zip",
+    "bytes": 2321143,
+    "sha256": "56310ff0ae476861099f1e0bbe962b481ee7036d5a1f3ca6ce685d8f7bd16f8e",
+    "repository": "NekoImageLand/LiteLoaderQQNT-NekoImageGallerySearch"
+  },
+  "hunyan1/LiteLoaderQQNT-Consent": {
+    "url": "https://codeload.github.com/hunyan1/LiteLoaderQQNT-Consent/zip/7ab95ff5088c96d33ffe27ff10ee3764f82807a5",
+    "bytes": 2718,
+    "sha256": "2ffbbeb0930854bdd3e808abfced6488ca98f7f49cb54f9f9baa705bfa90a679"
+  },
+  "Eticeweng/LiteLoaderQQNT-Editor-Auto-Script": {
+    "url": "https://github.com/Eticeweng/LiteLoaderQQNT-Editor-Auto-Script/releases/download/0.1.0/LiteLoaderQQNT-Editor-Auto-Script.zip",
+    "bytes": 8560,
+    "sha256": "e44a7c953553d498f963597be39a407c9bd01c9c7d0d9de5f7ff07677ae5d719"
+  },
+  "Eticeweng/LiteLoaderQQNT-Link-Preview": {
+    "url": "https://github.com/Eticeweng/LiteLoaderQQNT-Link-Preview/releases/download/0.1.3/LiteLoaderQQNT-Link-Preview.zip",
+    "bytes": 7563,
+    "sha256": "b971921fc7070327849d177e446ace5c4d0b0eb122679c8d1939fc5de03e7943"
+  },
+  "Server-WX/LiteLoaderQQNT-Translate": {
+    "reason": "原作者仓库和发行包地址返回 404。"
+  },
+  "adproqwq/LiteLoaderQQNT-AutoSendMessages": {
+    "reason": "原版需在后台按账号解析联系人并定时投递，依赖带账号授权的发送接口。"
+  },
+  "xinyihl/LiteLoaderQQNT-PluginInstaller": {
+    "reason": "系统 URL 协议可触发另一条装包流程，需要接入用户确认和包校验。"
+  },
+  "ltxhhz/LL-plugin-list-viewer": {
+    "reason": "原版使用独立的下载和安装路径，需要接入框架安装队列。"
+  },
+  "adproqwq/LiteLoaderQQNT-CheckUpdateModule": {
+    "url": "https://github.com/adproqwq/LiteLoaderQQNT-CheckUpdateModule/releases/download/v1.7.1/LiteLoaderQQNT_CheckUpdateModule.zip",
+    "bytes": 123227,
+    "sha256": "8a243c9528561edd22de921caa527b86d30a675c9dc51203e24aef68f84b98bf"
+  },
+  "wangyz1999/LiteLoaderQQNT-GPT-Reply": {
+    "url": "https://github.com/wangyz1999/LiteLoaderQQNT-GPT-Reply/releases/download/v2.0.1/LightLoaderQQNT-GPT-Reply.zip",
+    "bytes": 3313110,
+    "sha256": "ec47f4d1b71ba8c3d7538392ae593b3734798af3d2a007c5787696ecb930cd4c"
+  },
+  "xtaw/LiteLoaderQQNT-Daily-Card": {
+    "reason": "已补全原版 Euphony 依赖，账号凭据和服务端抽卡资格仍影响实际抽卡流程。"
+  },
+  "SyrieYume/starrail_ui": {
+    "url": "https://github.com/SyrieYume/starrail_ui/releases/download/v0.2.1/starrail_ui.zip",
+    "bytes": 8272436,
+    "sha256": "9dc05061e403ecc884f629268af05b8d8953f181daea4316e3a227ec0e970b3f"
+  },
+  "PRO-2684/protocio": {
+    "reason": "已找到作者的 v4 提交，系统协议唤起其他插件的操作还需经过用户确认。"
+  },
+  "XiaWuSharve/LiteLoaderQQNT-MergeMessage": {
+    "url": "https://codeload.github.com/XiaWuSharve/LiteLoaderQQNT-MergeMessage/zip/a59b85a7c34897e4eb8d9be255fa6068424994e3",
+    "bytes": 39371,
+    "sha256": "890d183fe867701ab75d4814f342ad25b097f2bb8d2d59d20bb9619dac89d0f0"
+  },
+  "brx86/LiteLoaderQQNT-Remove-Suffix": {
+    "url": "https://codeload.github.com/brx86/LiteLoaderQQNT-Remove-Suffix/zip/da69a08fc48663de77544c0584d21ad846e5e5ef",
+    "bytes": 22032,
+    "sha256": "6d2852eae3d49a3ba8c8984fb5b4204a46a29b8496d27db34e4eba802d03ea68"
+  },
+  "MingxuanGame/LiteLoaderQQNT-emojifix": {
+    "url": "https://codeload.github.com/MingxuanGame/LiteLoaderQQNT-emojifix/zip/cedbadfda794a29779d58b43d8b442931d2fddcd",
+    "bytes": 2767,
+    "sha256": "04475b83589610f1ae88d57ecda8e788bd09ef031b16bbf58fa98ef16d785042"
+  },
+  "huankong233/LiteLoaderQQNT-HK-Theme": {
+    "url": "https://codeload.github.com/huankong233/LiteLoaderQQNT-HK-Theme/zip/ab0d55d6edaf6b3ce979b2e6421afc08049501d1",
+    "bytes": 26833,
+    "sha256": "7a74c1d103dd31c2c8481f6e52e6fb558a46cd690333ddf72d8ce414693f12cc"
+  },
+  "bakyrd/QQScreenshotSwitch": {
+    "url": "https://codeload.github.com/bakyrd/QQScreenshotSwitch/zip/6a496e858fd92d3175a0c7f61f7ad6389d716196",
+    "bytes": 32505,
+    "sha256": "fb30fbe485b81bb01dd5f3a8ea2e39da9efbfce58c709c95423578cdda9a8bf6"
+  },
+  "adproqwq/LiteLoaderQQNT-QuickReply": {
+    "url": "https://github.com/adproqwq/LiteLoaderQQNT-QuickReply/releases/download/v1.1.1/QuickReply.zip",
+    "bytes": 12287,
+    "sha256": "ac8a918c69f978558cebbfaa6e495bac8c4a57df8c9daf3a46807f6e2b49364a"
+  },
+  "jiang-taibai/LiteLoaderQQNT-Quickly-Remove-Conversations": {
+    "url": "https://codeload.github.com/jiang-taibai/LiteLoaderQQNT-Quickly-Remove-Conversations/zip/a559e058f71026e79247a7211de6cfbe8e57f785",
+    "bytes": 401725,
+    "sha256": "8f22e4cc615aa7797106cc90ec8289c409fc0bdf183b8400daa52a557abd6bb8"
+  },
+  "MapleRecall/LiteLoaderQQNT-CCND": {
+    "url": "https://codeload.github.com/MapleRecall/LiteLoaderQQNT-CCND/zip/26e3cde2b31c124cf69fd6f1ada325e5df3420ba",
+    "bytes": 3340941,
+    "sha256": "b20380c92e6db875ffaaa67e583ee92a40dcfc7ef12ded14a64fb0f1f96e0c2c"
+  },
+  "Ark-Aak/Arknights_Plugin": {
+    "reason": "原包内嵌旧客户端，并根据入站聊天指令控制设备；还需独立的设备授权。"
+  },
+  "adproqwq/LiteLoaderQQNT-Kemisago": {
+    "url": "https://github.com/adproqwq/LiteLoaderQQNT-Kemisago/releases/download/v1.0.6/Kemisago.zip",
+    "bytes": 430277,
+    "sha256": "6d1e58aaf28f8d1404d1ff31ae5aaa3ccf437a6f695f71321c5a7587ce0229db"
+  },
+  "Stapxs/Stapxs-QQ-Lite-Theme": {
+    "url": "https://github.com/Stapxs/Stapxs-QQ-Lite-Theme/releases/download/v1.0.6/stapxs-qq-lite-theme.zip",
+    "bytes": 3163075,
+    "sha256": "7bedf81d6540a05e71555c69b078c6aca910638053460abc300ec0a36920b4fa"
+  },
+  "bakyrd/QQNoFlash": {
+    "url": "https://codeload.github.com/bakyrd/QQNoFlash/zip/09b5e4db838b62d28d62181f8d19629b0e79dca9",
+    "bytes": 18511,
+    "sha256": "ab7dd2a24a55e57a50d20da00f4d25de87e09e2af89768926d76db12b4348c9d"
+  },
+  "WJZ-P/LiteLoaderQQNT-Encrypt-Chat": {
+    "url": "https://github.com/WJZ-P/LiteLoaderQQNT-Encrypt-Chat/releases/download/v3.0.0/Encrypt-Chat-3.0.0.zip",
+    "bytes": 1046429,
+    "sha256": "3e62230901e46d561dc72f099e5c2088839e5f05e5d3d93df4d7e63f3326123a"
+  },
+  "nyaruhodoo/LiteLoader-StarWand": {
+    "url": "https://codeload.github.com/nyaruhodoo/LiteLoader-StarWand/zip/b7ce72911efdf712799ef479903e547fa1b4af10",
+    "bytes": 2171196,
+    "sha256": "1dafb66bf1743b4f43c3c8a84866fff5cfe3c4f50674e7b072d912157c22bd69"
+  },
+  "bakyrd/LiteLoader-LittleHammer": {
+    "reason": "作者提供的插件入口为空。"
+  },
+  "chrononeko/LiteLoaderQQNT-Plugin-Chronocat": {
+    "reason": "原版宿主已进入本地媒体引擎加载流程，完整 Satori 服务和账号传输尚待验收。"
+  },
+  "chrononeko/LiteLoaderQQNT-Plugin-Chronocat-Engine-Chronocat-Api": {
+    "reason": "已补全宿主依赖；联系人及消息操作仍待账号端到端验收。"
+  },
+  "chrononeko/LiteLoaderQQNT-Plugin-Chronocat-Engine-Chronocat-Event": {
+    "reason": "已补全宿主依赖；真实事件接收、转换和推送仍待验收。"
+  },
+  "chrononeko/LiteLoaderQQNT-Plugin-Chronocat-Engine-Media": {
+    "reason": "已通过正式版宿主与媒体引擎的转码联调；完整机器人会话仍需宿主通过账号验收。"
+  },
+  "chrononeko/LiteLoaderQQNT-Plugin-Chronocat-Engine-Crychiccat": {
+    "reason": "原生闭源引擎，上游列出 Windows x64 和 Linux x64；目标 QQ 构建与架构兼容性待验证。"
+  },
+  "WJZ-P/LiteLoaderQQNT-Echo-Message": {
+    "url": "https://github.com/WJZ-P/LiteLoaderQQNT-Echo-Message/releases/download/v2.0.1/Echo-Message-2.0.1.zip",
+    "bytes": 18528,
+    "sha256": "2e0c9b962291e5d09d71446938fa74e275fdf98c5dfdcaf9d89c46f6544da427"
+  },
+  "AliubYiero/LiteLoaderQQNT_HotkeyChangeWindow": {
+    "url": "https://github.com/AliubYiero/LiteLoaderQQNT_HotkeyChangeWindow/releases/download/1.0.1/LiteLoaderQQNT_HotkeyChangeWindow.zip",
+    "bytes": 7525,
+    "sha256": "928f07b97685ab662146e86607a007e8e870c109d62424226bbb01f001a6e19c"
+  },
+  "WJZ-P/LiteLoaderQQNT-Change-Summary": {
+    "url": "https://github.com/WJZ-P/LiteLoaderQQNT-Change-Summary/releases/download/v3.0.0/Change-Summary-3.0.0.zip",
+    "bytes": 16337,
+    "sha256": "aeb8f0aae669650ea6011b1264ecfe53f55842c3478f9156767963a5ffe47c25"
+  },
+  "WJZ-P/LiteLoaderQQNT-Grab-RedBag": {
+    "reason": "涉及账户红包操作，现有框架没有相应的用户授权接口。"
+  },
+  "LateDreamXD/QQNTnoTips": {
+    "url": "https://github.com/QuiltNT/QQNTnoTips/releases/download/v1.1.0/qqntnotips.zip",
+    "bytes": 2291,
+    "sha256": "3866f196489a0e008c645a6c564a58641bb1d6fa18925138583dcb9156e6d789",
+    "repository": "QuiltNT/QQNTnoTips"
+  },
+  "Bdbmzwsc/LiteLoaderQQNT-Auto-Format-Message": {
+    "url": "https://github.com/Bdbmzwsc/LiteLoaderQQNT-Auto-Format-Message/releases/download/0.0.1/LiteLoaderQQNT-Auto-Format-Message.zip",
+    "bytes": 14416,
+    "sha256": "f0b13476288f9a2faf66347acfe8283a9b06253aeccccc3281b7027ecc4c71bb"
+  },
+  "CarlGao4/LL-Sidebar-Simplify": {
+    "url": "https://codeload.github.com/CarlGao4/LL-Sidebar-Simplify/zip/22efb378064f1246861c6af86a9d84c65d7910e5",
+    "bytes": 7699,
+    "sha256": "dcaef43b96becc5480fe307381faa519a08609f69e4eaba897a6749b8cab30cd"
+  },
+  "QWXL/LiteLoaderQQNT-socket.io-support": {
+    "url": "https://github.com/QWXL/LiteLoaderQQNT-socket.io-support/releases/download/1.0.1/LiteLoaderQQNT-socket.io.zip",
+    "bytes": 29143,
+    "sha256": "c6b134a9e5de46b4022d4a9a98785832d48e37c5a8865eb694c79ad7494363f0"
+  },
+  "elegantland/qqMessageBlocker": {
+    "url": "https://codeload.github.com/elegantland/qqMessageBlocker/zip/2c0ba2f306037084aecdad1db4eedee860c6c569",
+    "bytes": 56851,
+    "sha256": "2162706883b3259c802276251d9ea7013fe8229a5dd32babe67ac40787f2ae7d"
+  },
+  "elegantland/qqMessageSave": {
+    "url": "https://codeload.github.com/elegantland/qqMessageSave/zip/b6082b2f7acd71f2ce09b075488f5846f4ff380d",
+    "bytes": 13237,
+    "sha256": "847c23217413e2ebeefec5e23e226122217824990063367b90008cd3dfca5e14"
+  },
+  "WJZ-P/LiteLoaderQQNT-Stick-Emoji": {
+    "url": "https://github.com/WJZ-P/LiteLoaderQQNT-Stick-Emoji/releases/download/v1.0.2/Stick-Emoji-1.0.2.zip",
+    "bytes": 22851,
+    "sha256": "f2ad0422e712aa5ccf1ba47ff4d165ce6268b2afcaac3928d180683c0d3ab100"
+  },
+  "TransparentLC/LiteLoaderQQNT-PGP-Encryption": {
+    "url": "https://github.com/TransparentLC/LiteLoaderQQNT-PGP-Encryption/releases/download/v0.2.1/LiteLoaderQQNT-PGP-Encryption.zip",
+    "bytes": 20363,
+    "sha256": "56d8c1e236e21c6a37bd7489b1e5e5d13b86b491f752dec4dc5280545d1282bf"
+  },
+  "WongJingGitt/LiteLoaderQQNT-AutoForward": {
+    "reason": "原包内嵌旧客户端；自动转发需要获授权的接收事件、联系人和消息发送接口。"
+  },
+  "pasical/Remove-Custom-Bubbles": {
+    "url": "https://codeload.github.com/pasical/Remove-Custom-Bubbles/zip/22e9cfb9c638ec166aa453905c83f9b4a02f3fa5",
+    "bytes": 17706,
+    "sha256": "3759656b5641e63672202fc27c5a4ce7bc0067064a35f42c02fb5e9e7b522d19"
+  },
+  "XCWQW1/LiteLoaderQQNT-Theme-S4U": {
+    "url": "https://github.com/XCWQW1/LiteLoaderQQNT-Theme-S4U/releases/download/v1.0.1/LiteLoaderQQNT-Theme-S4U.zip",
+    "bytes": 3344067,
+    "sha256": "58f2ecd9bac84104e655deeb997241160a7ee7633bf34652cfc54d8d607472bc"
+  },
+  "scarletborder/LLQQNT-lib-moremenu": {
+    "url": "https://github.com/scarletborder/LLQQNT-lib-moremenu/releases/download/release/lib-moremenu.zip",
+    "bytes": 3764,
+    "sha256": "2eb24a0b4c0eb1628658a67b48a6157b35adad3c95c2a169dd6117d2cd52e2ea"
+  },
+  "KyuharuTE/ark_sender": {
+    "reason": "依赖目录外的 NapCat.Framework，当前框架不提供其接口。"
+  },
+  "ZhouJump/qq-fuck-sidebar": {
+    "url": "https://codeload.github.com/ZhouJump/qq-fuck-sidebar/zip/a59ed80e54cf15c9f061d4aac5af086a8822e1c5",
+    "bytes": 5913,
+    "sha256": "89313d5b4de66e3d56cb5966d2a786d5a4b877afad8583a4c65db46c021b7aab"
+  },
+  "JoeYe-233/QQNT-LARGER-Close-Button": {
+    "url": "https://github.com/JoeYe-233/QQNT-LARGER-Close-Button/releases/download/0.0.1/QQNT-LARGER-Close-Button-0.0.1.zip",
+    "bytes": 3785,
+    "sha256": "e55748d3192e8a75656015cda9b372f54950d54ab07406301a19da608d1ec54a"
+  },
+  "scarletborder/LiteLoaderQQNT-ForceExit": {
+    "url": "https://github.com/scarletborder/LiteLoaderQQNT-ForceExit/releases/download/release/lite_loader_qqnt_force_exit.zip",
+    "bytes": 4314,
+    "sha256": "530c694c2c9f144c390ff25b826420a2f28ce784122cc52d3017aafffbb8692c"
+  },
+  "KomoriDev/qq-wakatime": {
+    "url": "https://github.com/KomoriDev/qq-wakatime/releases/download/v0.1.3/qq-wakatime.zip",
+    "bytes": 822377,
+    "sha256": "17731312fdbb6b62499c65a3516d634da6df5ab7d6d3e33a21a8e246165715cd"
+  },
+  "0-don/LiteLoaderQQNT-i18n": {
+    "url": "https://github.com/0-don/LiteLoaderQQNT-i18n/releases/download/v1.0.0/LiteLoaderQQNT-i18n.zip",
+    "bytes": 809138,
+    "sha256": "cdf994b1fe71547320e5cc7e348c9afe62a3e52476ee649c986268a2229c8796"
+  }
+}

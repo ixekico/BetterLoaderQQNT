@@ -1,0 +1,23 @@
+{
+  "manifest_version": 4,
+  "type": "framework",
+  "name": "Euphony · 本地消息模型",
+  "slug": "euphony-message-model",
+  "version": "1.1.1-local.1",
+  "description": "供本地插件构造消息链、拼接文本和转换调用方传入的消息元素。",
+  "authors": [
+    {
+      "name": "BetterLoader 适配",
+      "link": "https://github.com/xtaw/LiteLoaderQQNT-Euphony"
+    }
+  ],
+  "platform": [
+    "win32",
+    "linux",
+    "darwin"
+  ],
+  "dependencies": [],
+  "injects": {
+    "renderer": "./src/index.mjs"
+  }
+}

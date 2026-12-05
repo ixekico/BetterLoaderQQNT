@@ -1,0 +1,24 @@
+{
+  "manifest_version": 4,
+  "type": "extension",
+  "name": "ESC 快捷键",
+  "slug": "LiteLoaderQQNT-Esc-Shortcut-Key",
+  "description": "按 Esc 关闭弹窗或返回，保留输入框、菜单和组合键的原生行为。",
+  "version": "0.3.0-beta.3",
+  "authors": [
+    {
+      "name": "DDC",
+      "link": "https://github.com/zilewang7"
+    }
+  ],
+  "platform": [
+    "win32",
+    "linux",
+    "darwin"
+  ],
+  "injects": {
+    "main": "./main.js",
+    "preload": "./preload.js",
+    "renderer": "./renderer.js"
+  }
+}

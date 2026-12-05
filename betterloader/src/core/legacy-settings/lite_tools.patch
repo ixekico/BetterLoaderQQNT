@@ -1,0 +1,860 @@
+Index: src/render_modules/options.js
+===================================================================
+--- src/render_modules/options.js
++++ src/render_modules/options.js
+@@ -1,2 +1,3 @@
++import { sharedAppearanceChanged } from "./betterloader-appearance.mjs";
+ /**
+  * 应用程序的配置对象。
+@@ -141,11 +142,61 @@
+  * @type {Config}
+  */
+-const options = lite_tools.getOptions();
++const options = structuredClone(lite_tools.getOptions() ?? {});
++let sessionOptionsReady = Boolean(options.debug);
++let settingsView;
++let sharedConfigOwnedByMain = false;
++
++// Before QQ selects a per-account profile, edit the plugin's shared config.json.
++async function prepareSettings(view) {
++  settingsView = view;
++  if (sessionOptionsReady) return;
++  const active = lite_tools.getOptions(true);
++  if (active?.debug) {
++    Object.assign(options, structuredClone(active));
++    sharedConfigOwnedByMain = true;
++    return;
++  }
++  // An already running, older main process cannot handle the settings request.
++  const shared = await readSharedOptions();
++  // Account selection can finish during either read.
++  if (!sessionOptionsReady) Object.assign(options, shared);
++}
++
++async function readSharedOptions() {
++  const { recursiveAssignment } = await import("../main_modules/recursiveAssignment.js");
++  const response = await fetch(new URL("../config/configTemplate.json", import.meta.url));
++  if (!response.ok) throw new Error("无法读取工具箱默认配置");
++  const defaults = await response.json();
++  const stored = await LiteLoader.api.config.get("lite_tools", defaults);
++  return recursiveAssignment(stored, defaults);
++}
++
++async function readAppearanceOptions() {
++  if (sessionOptionsReady) return options;
++  const selected = lite_tools.getOptions();
++  return selected?.message ? selected : readSharedOptions();
++}
++
++function saveSettings() {
++  if (sessionOptionsReady || sharedConfigOwnedByMain) return lite_tools.setOptions(options);
++  return LiteLoader.api.config.set("lite_tools", options).then(saved => {
++    if (saved === false) throw new Error("配置未写入");
++    sharedAppearanceChanged();
++  }).catch(error => {
++    let alert = settingsView.querySelector("[data-settings-write-error]");
++    if (!alert) {
++      alert = document.createElement("p");
++      alert.dataset.settingsWriteError = "";
++      alert.setAttribute("role", "alert");
++      settingsView.prepend(alert);
++    }
++    alert.textContent = "保存通用配置失败：" + error.message;
++  });
++}
+ const updateFunctions = [];
+ 
+ lite_tools.updateOptions((event, newOpt) => {
+-  Object.keys(newOpt).forEach((key) => {
+-    options[key] = newOpt[key];
+-  });
++  sessionOptionsReady = Boolean(newOpt.debug);
++  Object.assign(options, structuredClone(newOpt));
+   dispatchUpdateOptions();
+ });
+@@ -169,3 +220,3 @@
+ }
+ 
+-export { options, updateOptions };
++export { options, updateOptions, readAppearanceOptions, prepareSettings, saveSettings, sessionOptionsReady };
+Index: src/renderer.js
+===================================================================
+--- src/renderer.js
++++ src/renderer.js
+@@ -4,6 +4,8 @@
+  */
+ import "./render_modules/hookVue3.js";
+-import { options, updateOptions } from "./render_modules/options.js";
++import { installAppearance } from "./render_modules/betterloader-appearance.mjs";
++import { options, updateOptions, readAppearanceOptions, prepareSettings } from "./render_modules/options.js";
+ import { first } from "./render_modules/first.js";
++installAppearance(readAppearanceOptions, updateOptions);
+ /**
+  * 根据页面哈希决定加载页面模块
+@@ -63,8 +65,8 @@
+  * @param {Element} view 设置页面容器
+  */
+-function onSettingWindowCreated(view) {
+-  import("./pages/configView.js").then((module) => {
+-    module.onConfigView(view);
+-  });
++async function onSettingWindowCreated(view) {
++  await prepareSettings(view);
++  const { onConfigView } = await import("./pages/configView.js");
++  await onConfigView(view);
+ }
+ 
+Index: src/render_modules/addOptionLi.js
+===================================================================
+--- src/render_modules/addOptionLi.js
++++ src/render_modules/addOptionLi.js
+@@ -1,3 +1,3 @@
+-import { options } from "./options.js";
++import { options, saveSettings } from "./options.js";
+ import { switchButtons } from "./eggs.js";
+ import { setValueByPath } from "./ObjectPathUtils.js";
+@@ -25,5 +25,5 @@
+       setValueByPath(options, `${objKey}[${index}].${key}`, this.classList.contains("is-active"));
+       this.classList.toggle("is-active");
+-      lite_tools.setOptions(options);
++      saveSettings();
+       switchButtons();
+     });
+Index: src/render_modules/addSwitchEventlistener.js
+===================================================================
+--- src/render_modules/addSwitchEventlistener.js
++++ src/render_modules/addSwitchEventlistener.js
+@@ -1,3 +1,3 @@
+-import { options } from "./options.js";
++import { options, saveSettings } from "./options.js";
+ import { switchButtons } from "./eggs.js";
+ import { getValueByPath, setValueByPath } from "./ObjectPathUtils.js";
+@@ -31,7 +31,8 @@
+     }
+     target.addEventListener("click", function (event) {
+-      const newValue = this.classList.toggle("is-active");
++      const newValue = !getValueByPath(options, optionKey);
++      this.classList.toggle("is-active", newValue);
+       setValueByPath(options, optionKey, newValue);
+-      lite_tools.setOptions(options);
++      saveSettings();
+       if (callback) {
+         callback(event, newValue);
+Index: src/render_modules/tailList.js
+===================================================================
+--- src/render_modules/tailList.js
++++ src/render_modules/tailList.js
+@@ -1,5 +1,5 @@
+ import { tailElement } from "./HTMLtemplate.js";
+ import { deleteIcon, foldIcon } from "./svg.js";
+-import { options } from "./options.js";
++import { options, saveSettings } from "./options.js";
+ import { debounce } from "./debounce.js";
+ // 配置界面日志
+@@ -126,5 +126,5 @@
+     log("更新options");
+     options.tail.list = this.list;
+-    lite_tools.setOptions(options);
++    saveSettings();
+   }
+ }
+Index: src/pages/configView.js
+===================================================================
+--- src/pages/configView.js
++++ src/pages/configView.js
+@@ -1,2 +1,3 @@
++import { showAppearanceFeedback } from "../render_modules/betterloader-appearance.mjs";
+ // 防抖函数
+ import { debounce } from "../render_modules/debounce.js";
+@@ -8,5 +9,5 @@
+ import { SwitchEventlistener } from "../render_modules/addSwitchEventlistener.js";
+ // 加载配置信息
+-import { options, updateOptions } from "../render_modules/options.js";
++import { options, updateOptions, saveSettings, sessionOptionsReady } from "../render_modules/options.js";
+ // 后缀类
+ import { TailList } from "../render_modules/tailList.js";
+@@ -36,5 +37,6 @@
+   document.querySelectorAll(".nav-item.liteloader,.nav-bar.liteloader .nav-item").forEach((node) => {
+     if (node.textContent === "轻量工具箱") {
+-      node.querySelector(".q-icon").innerHTML = pluginIcon;
++      const icon = node.querySelector(".q-icon, .q-svg-icon");
++      if (icon) icon.innerHTML = pluginIcon;
+     }
+   });
+@@ -43,7 +45,6 @@
+   log("开始初始化");
+   // 初始化常量
+-  const plugin_path = LiteLoader.plugins.lite_tools.path.plugin;
+-  const css_file_path = `local:///${plugin_path}/src/css/view.css`;
+-  const html_file_path = `local:///${plugin_path}/src/html/view.html`;
++  const css_file_path = new URL("../css/view.css", import.meta.url).href;
++  const html_file_path = new URL("../html/view.html", import.meta.url).href;
+   log("css_file_path", css_file_path);
+   log("html_file_path", html_file_path);
+@@ -57,11 +58,14 @@
+ 
+   // HTMl
+-  const html_text = await (await fetch(html_file_path)).text();
++  const response = await fetch(html_file_path);
++  if (!response.ok) throw new Error("工具箱设置文件加载失败 (" + response.status + ")");
++  const html_text = await response.text();
+   view.insertAdjacentHTML("afterbegin", html_text);
++  showAppearanceFeedback(view);
+   log("dom加载完成");
+ 
+   // 防抖更新配置方法
+   const debounceSetOptions = debounce(() => {
+-    lite_tools.setOptions(options);
++    saveSettings();
+   }, 100);
+ 
+@@ -88,5 +92,5 @@
+      * @type {FontData[]}
+      */
+-    const systemFonts = await window.queryLocalFonts();
++    const systemFonts = await (window.queryLocalFonts?.().catch(() => []) ?? []);
+     const fontListEl = view.querySelector(".font-list");
+     const fontInputEl = view.querySelector(".font-input");
+@@ -230,5 +234,5 @@
+           const showVlaue = event.target.innerText;
+           setValueByPath(options, configPath, newValue);
+-          lite_tools.setOptions(options);
++          saveSettings();
+           el.querySelector("input.setting-input")?.setAttribute("value", showVlaue);
+           el.querySelector("div.setting-view")?.setAttribute("data-value", showVlaue);
+@@ -277,5 +281,6 @@
+   // 头像黏贴消息框效果
+   addSwitchEventlistener("message.avatarSticky.enabled", ".avatarSticky", (_, enabled) => {
+-    view.querySelector(".avatar-bottom-li").classList.toggle("disabled-switch", !enabled);
++    view.querySelector(".avatar-bottom-li").classList.remove("disabled-switch");
++    view.querySelector(".avatar-bottom").closest("li").classList.toggle("disabled-switch", !enabled);
+   });
+ 
+@@ -656,9 +661,14 @@
+   });
+ 
+-  // 监听独立配置文件切换
+-  const userConfig = await lite_tools.getUserConfig();
+-  const authData = await getAuthData();
+   const standaloneConfiguration = view.querySelector(".standaloneConfiguration");
+-  if (userConfig && authData) {
++  standaloneConfiguration.classList.add("disabled-switch");
++  standaloneConfiguration.title = "当前编辑通用配置";
++  // A missing account API affects only the per-account switch.
++  async function enableAccountSettings() {
++    const userConfig = await lite_tools.getUserConfig();
++    const authData = await getAuthData();
++    if (!userConfig || !authData) return;
++    standaloneConfiguration.classList.remove("disabled-switch");
++    standaloneConfiguration.removeAttribute("title");
+     standaloneConfiguration.classList.toggle("is-active", userConfig.has(authData.uid));
+     standaloneConfiguration.addEventListener("click", () => {
+@@ -671,9 +681,14 @@
+       }
+     });
+-  } else {
+-    standaloneConfiguration.classList.add("disabled-switch");
+-    standaloneConfiguration.setAttribute("title", "当前环境无法启用");
+   }
++  let accountSettingsRequested = false;
++  function checkAccountSettings() {
++    if (!sessionOptionsReady || accountSettingsRequested) return;
++    accountSettingsRequested = true;
++    enableAccountSettings().catch(() => { standaloneConfiguration.title = "账号配置暂不可用"; });
++  }
+ 
++  checkAccountSettings();
++
+   // 选择ffmpge路径
+   const ffmpegPath = view.querySelector(".select-ffmpeg-path");
+@@ -784,4 +799,8 @@
+   // 监听设置文件变动
+   updateOptions((opt) => {
++    checkAccountSettings();
++    for (const control of view.querySelectorAll(".q-switch[data-config]")) {
++      control.classList.toggle("is-active", !!getValueByPath(opt, control.dataset.config));
++    }
+     log("检测到配置更新", opt);
+     view.querySelector(".select-background-wallpaper-clear").value = opt.background.url;
+Index: src/main_modules/config.js
+===================================================================
+--- src/main_modules/config.js
++++ src/main_modules/config.js
+@@ -56,5 +56,5 @@
+  * 重命名旧的配置文件
+  */
+-if (existsSync(oldConfigPath)) {
++if (existsSync(oldConfigPath) && !existsSync(defaultConfigPath)) {
+   renameSync(oldConfigPath, defaultConfigPath);
+ }
+@@ -67,4 +67,16 @@
+  * @param {String} userId 根据 userId 来判断读取哪个配置文件
+  */
++export function escapeProtectionEnabled() {
++  if (!configPath) loadSharedConfig();
++  return config.preventEscape === true;
++}
++
++function loadSharedConfig() {
++  const saved = LiteLoader.api.config.get("lite_tools", configTemplate);
++  config = recursiveAssignment(saved, configTemplate);
++  loadConfigPath = pluginDataPath;
++  configPath = defaultConfigPath;
++}
++
+ function loadUserConfig(userId) {
+   /**
+@@ -73,11 +85,10 @@
+   const standalonePath = userConfig.get(userId);
+   let loadConfig;
+-  if (standalonePath) {
+-    log("找到独立配置");
+-    loadConfigPath = join(pluginDataPath, standalonePath);
+-  } else {
+-    log("使用默认配置");
+-    loadConfigPath = pluginDataPath;
++  if (!standalonePath) {
++    loadSharedConfig();
++    pushUpdate();
++    return;
+   }
++  loadConfigPath = join(pluginDataPath, standalonePath);
+   configPath = join(loadConfigPath, "config.json");
+   if (!existsSync(loadConfigPath)) {
+@@ -118,6 +129,7 @@
+ function updateConfig(newConfig) {
+   log("更新配置文件", newConfig);
++  if (configPath === defaultConfigPath) LiteLoader.api.config.set("lite_tools", newConfig);
++  else writeFileSync(configPath, JSON.stringify(newConfig, null, 2));
+   config = newConfig;
+-  writeFileSync(configPath, JSON.stringify(newConfig, null, 2));
+   pushUpdate();
+ }
+@@ -126,5 +138,6 @@
+  * 初始化 ipcMain 监听
+  */
+-ipcMain.on("LiteLoader.lite_tools.getOptions", (event) => {
++ipcMain.on("LiteLoader.lite_tools.getOptions", (event, forSettings) => {
++  if (forSettings === true && !configPath) loadSharedConfig();
+   log("返回配置文件", config);
+   event.returnValue = config;
+Index: dist/main.js
+===================================================================
+--- dist/main.js
++++ dist/main.js
+@@ -24723,5 +24723,6 @@
+     return defaultOptions;
+   }
+-  let obj = {};
++  const obj = { ...fileOptions };
++  delete obj.__proto__;
+   for (const key in defaultOptions) {
+     if (Object.hasOwnProperty.call(defaultOptions, key)) {
+@@ -24759,18 +24760,29 @@
+   (0, import_fs2.mkdirSync)(pluginDataPath, { recursive: true });
+ }
+-if ((0, import_fs2.existsSync)(oldConfigPath)) {
++if ((0, import_fs2.existsSync)(oldConfigPath) && !(0, import_fs2.existsSync)(defaultConfigPath)) {
+   (0, import_fs2.renameSync)(oldConfigPath, defaultConfigPath);
+ }
+ var userConfig = new UserConfig(userConfigPath);
++function escapeProtectionEnabled() {
++  if (!configPath) loadSharedConfig();
++  return config.preventEscape === true;
++}
++
++function loadSharedConfig() {
++  const saved = LiteLoader.api.config.get("lite_tools", configTemplate);
++  config = recursiveAssignment(saved, configTemplate);
++  loadConfigPath = pluginDataPath;
++  configPath = defaultConfigPath;
++}
++
+ function loadUserConfig(userId) {
+   const standalonePath = userConfig.get(userId);
+   let loadConfig;
+-  if (standalonePath) {
+-    log("找到独立配置");
+-    loadConfigPath = (0, import_path.join)(pluginDataPath, standalonePath);
+-  } else {
+-    log("使用默认配置");
+-    loadConfigPath = pluginDataPath;
++  if (!standalonePath) {
++    loadSharedConfig();
++    pushUpdate();
++    return;
+   }
++  loadConfigPath = (0, import_path.join)(pluginDataPath, standalonePath);
+   configPath = (0, import_path.join)(loadConfigPath, "config.json");
+   if (!(0, import_fs2.existsSync)(loadConfigPath)) {
+@@ -24797,9 +24809,11 @@
+ function updateConfig(newConfig) {
+   log("更新配置文件", newConfig);
++  if (configPath === defaultConfigPath) LiteLoader.api.config.set("lite_tools", newConfig);
++  else (0, import_fs2.writeFileSync)(configPath, JSON.stringify(newConfig, null, 2));
+   config = newConfig;
+-  (0, import_fs2.writeFileSync)(configPath, JSON.stringify(newConfig, null, 2));
+   pushUpdate();
+ }
+-import_electron2.ipcMain.on("LiteLoader.lite_tools.getOptions", (event) => {
++import_electron2.ipcMain.on("LiteLoader.lite_tools.getOptions", (event, forSettings) => {
++  if (forSettings === true && !configPath) loadSharedConfig();
+   log("返回配置文件", config);
+   event.returnValue = config;
+@@ -26101,10 +26115,20 @@
+ 
+ // src/main_modules/preventEscape.js
++let quitRequestedAt = -Infinity;
++require("electron").app.on("before-quit", () => { quitRequestedAt = performance.now(); });
+ function preventEscape(window) {
+-  window.webContents.on("before-input-event", async (event, input) => {
+-    if (input.key == "Escape" && config.preventEscape && window.isFocused()) {
+-      event.preventDefault();
+-    }
++  let escapeAt = -Infinity;
++  window.webContents.prependListener("before-input-event", (_event, input) => {
++    if (input.type !== "keyDown") return;
++    escapeAt = -Infinity;
++    if (input.key !== "Escape" || input.alt || input.control || input.shift || input.meta || input.isComposing || input.isAutoRepeat) return;
++    if (!/#\/(?:main\/message|chat|setting|image-viewer|forward)(?:[/?]|$)/.test(window.webContents.getURL())) return;
++    if (escapeProtectionEnabled()) escapeAt = performance.now();
+   });
++  window.on("blur", () => { escapeAt = -Infinity; });
++  window.prependListener("close", event => {
++    if (escapeAt > quitRequestedAt && performance.now() - escapeAt <= 180 && escapeProtectionEnabled()) event.preventDefault();
++    escapeAt = -Infinity;
++  });
+ }
+ 
+@@ -28877,8 +28901,8 @@
+ function onBrowserWindowCreated(window) {
+   try {
++    preventEscape(window);
+     captureWindow(window);
+     proxyIpcMessage(window);
+     proxySend(window);
+-    preventEscape(window);
+     proxyOn(window);
+   } catch (err2) {
+Index: src/preload.js
+===================================================================
+--- src/preload.js
++++ src/preload.js
+@@ -27,5 +27,5 @@
+   getSidebar: (msg) => ipcRenderer.invoke("LiteLoader.lite_tools.getSidebar", msg),
+   // 获取配置文件
+-  getOptions: () => ipcRenderer.sendSync("LiteLoader.lite_tools.getOptions"),
++  getOptions: (forSettings = false) => ipcRenderer.sendSync("LiteLoader.lite_tools.getOptions", forSettings),
+   // 更新配置文件
+   setOptions: (options) => ipcRenderer.send("LiteLoader.lite_tools.setOptions", options),
+Index: src/main_modules/recursiveAssignment.js
+===================================================================
+--- src/main_modules/recursiveAssignment.js
++++ src/main_modules/recursiveAssignment.js
+@@ -9,5 +9,6 @@
+     return defaultOptions;
+   }
+-  let obj = {};
++  const obj = { ...fileOptions };
++  delete obj.__proto__;
+   for (const key in defaultOptions) {
+     if (Object.hasOwnProperty.call(defaultOptions, key)) {
+Index: src/pages/mainMessage.js
+===================================================================
+--- src/pages/mainMessage.js
++++ src/pages/mainMessage.js
+@@ -4,5 +4,5 @@
+ import "../render_modules/messageTail.js";
+ // 消息列表监听
+-import { chatMsgAreaTip } from "../render_modules/observerMessageList.js";
++import "../render_modules/observerMessageList.js";
+ // 配置模块
+ import { options, updateOptions } from "../render_modules/options.js";
+@@ -17,6 +17,4 @@
+ // 通用聊天消息列表处理模块
+ import { chatMessageList } from "../render_modules/chatMessageList.js";
+-// 阻止拖拽多选消息
+-import { touchMoveSelectin } from "../render_modules/touchMoveSelectin.js";
+ // 更新输入框上方功能列表
+ import { observeChatTopFunc } from "../render_modules/observeChatTopFunc.js";
+@@ -44,5 +42,4 @@
+ 
+ addEventqContextMenu();
+-touchMoveSelectin("chat-msg-area");
+ chatMessageList();
+ newMessageRecall();
+@@ -133,6 +130,4 @@
+   log("更新页面");
+ 
+-  // 消息合并功能判断右侧悬浮按钮是否显示
+-  chatMsgAreaTip();
+ 
+   // 监听消息列表滚动
+@@ -239,5 +234,6 @@
+   // 消息列表气泡数字调整
+   document.querySelectorAll(".recent-contact-item .item__info .item__summary .summary-bubble div.vue-component,.list-item .list-item__container .list-item__summary .summary-bubble .vue-component").forEach((el) => {
+-    el.__VUE__[0].props.countLimit = options.message.removeBubbleLimit ? Number.MAX_SAFE_INTEGER : 99;
++    const props = el.__VUE__?.[0]?.props;
++    if (props && typeof props.countLimit === "number") props.countLimit = options.message.removeBubbleLimit ? Number.MAX_SAFE_INTEGER : 99;
+   });
+ 
+@@ -276,5 +272,5 @@
+   if (options.message.unlockMainMinSize) {
+     setIsNarrowWindow?.(false);
+-  } else if (document.querySelector(".two-col-layout__main").offsetWidth < twoLayOut?.__VUE__?.[0]?.props?.mainMinWidth) {
++  } else if (document.querySelector(".two-col-layout__main")?.offsetWidth < twoLayOut?.__VUE__?.[0]?.props?.mainMinWidth) {
+     setIsNarrowWindow?.(true);
+   }
+Index: src/pages/chatMessage.js
+===================================================================
+--- src/pages/chatMessage.js
++++ src/pages/chatMessage.js
+@@ -5,5 +5,5 @@
+ import { newMessageRecall } from "../render_modules/messageRecall.js";
+ // 消息列表监听
+-import { chatMsgAreaTip } from "../render_modules/observerMessageList.js";
++import "../render_modules/observerMessageList.js";
+ // 监听输入框上方功能
+ import { observerChatArea } from "../render_modules/observerChatArea.js";
+@@ -14,6 +14,4 @@
+ // 通用聊天消息列表处理模块
+ import { chatMessageList } from "../render_modules/chatMessageList.js";
+-// 阻止拖拽多选消息
+-import { touchMoveSelectin } from "../render_modules/touchMoveSelectin.js";
+ // 更新输入框上方功能列表
+ import { observeChatTopFunc } from "../render_modules/observeChatTopFunc.js";
+@@ -30,5 +28,4 @@
+ 
+ addEventqContextMenu();
+-touchMoveSelectin("chat-msg-area");
+ chatMessageList();
+ newMessageRecall();
+@@ -48,6 +45,4 @@
+   log("更新聊天页面配置");
+ 
+-  // 消息合并功能判断右侧悬浮按钮是否显示
+-  chatMsgAreaTip();
+ 
+   // 禁用贴纸
+Index: src/main.js
+===================================================================
+--- src/main.js
++++ src/main.js
+@@ -37,8 +37,8 @@
+ function onBrowserWindowCreated(window) {
+   try {
++    preventEscape(window);
+     captureWindow(window);
+     proxyIpcMessage(window);
+     proxySend(window);
+-    preventEscape(window);
+     proxyOn(window);
+   } catch (err) {
+Index: src/main_modules/preventEscape.js
+===================================================================
+--- src/main_modules/preventEscape.js
++++ src/main_modules/preventEscape.js
+@@ -1,16 +1,20 @@
+-import { config } from "./config.js";
++import { app } from "electron";
++import { escapeProtectionEnabled } from "./config.js";
+ 
+-/**
+- * 防止在按下 Esc 键时关闭窗口。
+- *
+- * @param {BrowserWindow} window - 需要防止关闭的窗口。
+- * @return {void} 此函数不返回任何内容。
+- */
++let quitRequestedAt = -Infinity;
++app.on("before-quit", () => { quitRequestedAt = performance.now(); });
+ export function preventEscape(window) {
+-  window.webContents.on("before-input-event", async (event, input) => {
+-    // 阻止按下 ESC 键时关闭窗口
+-    if (input.key == "Escape" && config.preventEscape && window.isFocused()) {
+-      event.preventDefault();
+-    }
++  let escapeAt = -Infinity;
++  window.webContents.prependListener("before-input-event", (_event, input) => {
++    if (input.type !== "keyDown") return;
++    escapeAt = -Infinity;
++    if (input.key !== "Escape" || input.alt || input.control || input.shift || input.meta || input.isComposing || input.isAutoRepeat) return;
++    if (!/#\/(?:main\/message|chat|setting|image-viewer|forward)(?:[/?]|$)/.test(window.webContents.getURL())) return;
++    if (escapeProtectionEnabled()) escapeAt = performance.now();
+   });
++  window.on("blur", () => { escapeAt = -Infinity; });
++  window.prependListener("close", event => {
++    if (escapeAt > quitRequestedAt && performance.now() - escapeAt <= 180 && escapeProtectionEnabled()) event.preventDefault();
++    escapeAt = -Infinity;
++  });
+ }
+Index: src/render_modules/observerMessageList.js
+===================================================================
+--- src/render_modules/observerMessageList.js
++++ src/render_modules/observerMessageList.js
+@@ -1,2 +1,3 @@
++import { bindRenderedSender } from "./toolbox-message-groups.mjs";
+ import { options, updateOptions } from "./options.js";
+ import { messageRecall } from "./messageRecall.js";
+@@ -30,10 +31,4 @@
+ 
+ /**
+- * 历史消息合并状态
+- * @type {Map}
+- */
+-let msgElMergeType = new Map();
+-
+-/**
+  * 匹配链接正则
+  * @type {RegExp}
+@@ -86,14 +81,8 @@
+   }
+ 
+-  const msgMergerMap = new Map();
+-
+-  let currentMainId = null;
+-
+   // 循环消息列表
+   for (let index = 0; index < msgListRef.curMsgs.length; index++) {
+     // 当前消息
+     const item = msgListRef.curMsgs[index];
+-    // 上一条消息
+-    const prevItem = msgListRef.curMsgs[index - 1];
+     // 当前消息元素
+     const messageEl = document.querySelector(`[id="${item.id}"] .message`);
+@@ -106,54 +95,6 @@
+     }
+ 
+-    // 消息合并逻辑
+-    if (
+-      messageEl &&
+-      msgRecord?.elements?.[0]?.grayTipElement === null &&
+-      options.message.avatarSticky.enabled &&
+-      options.message.mergeMessage
+-    ) {
+-      // 判断当前消息是不是子消息
+-      if (isChildMessage(prevItem?.data, item?.data)) {
+-        messageEl.classList.remove("merge-main");
+-        messageEl.classList.add("merge", "merge-child");
+-        msgMergerMap.delete(item.id);
+-        msgMergerMap.get(currentMainId)?.add(item.id);
+-        msgElMergeType.set(item.id, "merge-child");
+-      } else {
+-        messageEl.classList.remove("merge-child");
+-        messageEl.classList.add("merge", "merge-main");
+-        currentMainId = item.id;
+-        msgMergerMap.set(currentMainId, new Set());
+-        msgElMergeType.set(item.id, "merge-main");
+-      }
+-
+-      // 如果缓存消息大于100000，则移除10%最早的数据
+-      if (msgElMergeType.size >= MAX_CACHE_SIZE) {
+-        const array = Array.from(msgElMergeType);
+-        const arrayLength = array.length;
+-        msgElMergeType = new Map(array.splice(0, arrayLength - arrayLength * 0.1));
+-      }
+-    }
++    if (messageEl) bindRenderedSender(messageEl, item.id, msgRecord?.senderUid || msgRecord?.senderUin, !!msgRecord?.anonymousExtInfo?.anonymousNick);
+   }
+-
+-  // 计算消息合并后的头像浮动高度
+-  msgMergerMap.keys().forEach((mainId) => {
+-    const mainEl = document.querySelector(`[id="${mainId}"] .message .message-container`);
+-    const childs = msgMergerMap.get(mainId);
+-    let height = mainEl.offsetHeight; // 减去主消息的padding-top
+-
+-    childs.forEach((childId) => {
+-      const childEl = document.querySelector(`[id="${childId}"] .message`);
+-      if (childEl) {
+-        height += childEl.offsetHeight;
+-      }
+-    });
+-    height = height - 4;
+-
+-    const avatarEl = mainEl.querySelector(".avatar-span");
+-    if (avatarEl) {
+-      avatarEl.style.height = `${height}px`;
+-    }
+-  });
+ }
+ 
+@@ -295,4 +236,5 @@
+   if (target?.classList?.contains?.("message")) {
+     const messageEl = target;
++    bindRenderedSender(messageEl, msgRecord?.msgId, msgRecord?.senderUid || msgRecord?.senderUin, !!msgRecord?.anonymousExtInfo?.anonymousNick);
+     if (messageEl) {
+       if (chatTypes.includes(msgRecord?.chatType)) {
+@@ -500,12 +442,4 @@
+         }
+ 
+-        // 连续消息合并
+-        if (options.message.avatarSticky.enabled && options.message.mergeMessage) {
+-          const oldType = msgElMergeType.get(msgRecord?.msgId);
+-          if (oldType) {
+-            messageEl.classList.add("merge", oldType);
+-          }
+-        }
+-
+         // 添加url预览信息
+         if (options.message.previreUrl.enabled) {
+@@ -577,126 +511,4 @@
+ 
+ /**
+- * 判断当前消息是不是子消息
+- * @return {Boolean}
+- */
+-function isChildMessage(prevRecord, record) {
+-  // 如果其中一个参数为空则直接返回false
+-  if (!(prevRecord && record)) {
+-    return false;
+-  }
+-
+-  // uni是否一致
+-  const uniEqual = prevRecord?.senderUid === record?.senderUid;
+-
+-  // 匿名昵称是否一致
+-  const anonymousEqual = prevRecord?.anonymousExtInfo?.anonymousNick === record?.anonymousExtInfo?.anonymousNick;
+-
+-  // 消息是不是灰色提示
+-  const grayTip = prevRecord?.elements?.[0]?.grayTipElement === null;
+-
+-  // 消息有没有显示时间
+-  const showTime = options.message.mergeMessageKeepTime ? !record?.showTimestamp : true;
+-
+-  // 返回是不是主消息
+-  return uniEqual && anonymousEqual && grayTip && showTime;
+-}
+-
+-// 一个全局点击监听器，用于处理防剧透图片点击事件
+-document.addEventListener("click", (e) => {
+-  const maskEl = e.target.closest(".lite-tools-nsfw-mask.show-mask");
+-  if (maskEl) {
+-    e.preventDefault();
+-    e.stopPropagation();
+-    maskEl.classList.remove("show-mask");
+-    const msgId = maskEl.getAttribute("element-id") || maskEl.closest(".ml-item").getAttribute("id");
+-    checkNSFW.add(msgId);
+-    // 如果缓存消息大于MAX_CACHE_SIZE，则移除10%最早的数据
+-    if (checkNSFW.size >= MAX_CACHE_SIZE) {
+-      const array = Array.from(checkNSFW);
+-      const arrayLength = array.length;
+-      checkNSFW = new Set(array.splice(0, arrayLength - arrayLength * 0.1));
+-    }
+-  }
+-});
+-
+-// 监听peer更新
+-addEventPeerChange((newPeer) => {
+-  peer = newPeer;
+-  checkNSFW = new Set();
+-});
+-
+-// 动态时间
+-function autoTime(sendTime) {
+-  const sendTimeStamp = new Date(sendTime);
+-  const nowTimeStamp = new Date();
+-  const diff = nowTimeStamp - sendTimeStamp;
+-  const diffYear = Math.floor(diff / 1000 / 60 / 60 / 24 / 30 / 12);
+-  const diffMonth = Math.floor(diff / 1000 / 60 / 60 / 24 / 30);
+-  const diffDay = Math.floor(diff / 1000 / 60 / 60 / 24);
+-  const diffHour = Math.floor(diff / 1000 / 60 / 60);
+-  const diffMin = Math.floor(diff / 1000 / 60);
+-  const diffSec = Math.floor(diff / 1000);
+-  if (diffYear > 0) {
+-    return `${diffYear} 年前`;
+-  } else if (diffMonth > 0) {
+-    return `${diffMonth} 个月前`;
+-  } else if (diffDay > 0) {
+-    return `${diffDay} 天前`;
+-  } else if (diffHour > 0) {
+-    return `${diffHour} 小时前`;
+-  } else if (diffMin > 0) {
+-    return `${diffMin} 分钟前`;
+-  } else if (diffSec > 0) {
+-    return `${diffSec} 秒前`;
+-  } else {
+-    return "当前";
+-  }
+-}
+-
+-// 每隔30秒更新一次动态时间
+-setInterval(() => {
+-  if (options.message.showMsgElapsedTime) {
+-    document.querySelectorAll(".lite-tools-time").forEach((item) => {
+-      const newTime = autoTime(item.getAttribute("data-date") * 1);
+-      item.innerText = newTime;
+-      item.setAttribute("time", newTime);
+-    });
+-  }
+-}, 30 * 1000);
+-
+-// 配置更新时触发
+-updateOptions(() => {
+-  if (showMsgElapsedTime !== options.message.showMsgElapsedTime) {
+-    showMsgElapsedTime = options.message.showMsgElapsedTime;
+-    if (options.message.showMsgElapsedTime) {
+-      document.querySelectorAll(".lite-tools-time").forEach((item) => {
+-        const newTime = autoTime(item.getAttribute("data-date") * 1);
+-        item.innerText = newTime;
+-        item.setAttribute("time", newTime);
+-      });
+-    } else {
+-      document.querySelectorAll(".lite-tools-time").forEach((item) => {
+-        const newTime = absTime(item.getAttribute("data-date") * 1);
+-        item.innerText = newTime;
+-        item.setAttribute("time", newTime);
+-      });
+-    }
+-  }
+-});
+-
+-// 绝对时间
+-function absTime(sendTime) {
+-  return new Intl.DateTimeFormat("zh-CN", {
+-    year: TIME_FORMAT_MAPPING[options.message.showMsgTimeDateFormat[0]],
+-    month: TIME_FORMAT_MAPPING[options.message.showMsgTimeDateFormat[1]],
+-    day: TIME_FORMAT_MAPPING[options.message.showMsgTimeDateFormat[2]],
+-    hour: TIME_FORMAT_MAPPING[options.message.showMsgTimeFormat[0]],
+-    minute: TIME_FORMAT_MAPPING[options.message.showMsgTimeFormat[1]],
+-    second: TIME_FORMAT_MAPPING[options.message.showMsgTimeFormat[2]],
+-    timeZoneName: options.message.showMsgTimeZone ? "shortOffset" : undefined,
+-  }).format(new Date(sendTime));
+-}
+-
+-/**
+  * 初始化监听器
+  */
+@@ -716,9 +528,2 @@
+ }
+ initObserver();
+-
+-export function chatMsgAreaTip() {
+-  if (options.message.mergeMessage) {
+-    document.body.classList.toggle("lite-tools-merge-message-tip-top-btn-fix", document.querySelector(".chat-msg-area__tip--top-btn"));
+-    document.body.classList.toggle("lite-tools-merge-message-tip-bottom-fix", document.querySelector(".chat-msg-area__tip--bottom"));
+-  }
+-}
+Index: src/render_modules/chatMessageList.js
+===================================================================
+--- src/render_modules/chatMessageList.js
++++ src/render_modules/chatMessageList.js
+@@ -18,19 +18,5 @@
+     document.body.classList.remove("avatar-sticky", "avatar-end");
+   }
+-  // 是否保留时间
+-  if (options.message.avatarSticky.enabled && options.message.mergeMessage && options.message.mergeMessageKeepTime) {
+-    document.body.classList.add("merge-message-keep-time");
+-  } else {
+-    document.body.classList.remove("merge-message-keep-time");
+-  }
+-  // 是否开启消息合并
+-  if (options.message.avatarSticky.enabled && options.message.mergeMessage) {
+-    document.body.classList.add("merge-message");
+-  } else {
+-    document.body.classList.remove("merge-message");
+-    document.querySelectorAll(".avatar-span").forEach((el) => {
+-      el.style.height = "unset";
+-    });
+-  }
++
+ }
+ 

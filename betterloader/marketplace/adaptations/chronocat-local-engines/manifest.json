@@ -1,0 +1,23 @@
+{
+  "manifest_version": 4,
+  "type": "framework",
+  "name": "Chronocat · 本地引擎宿主",
+  "slug": "chronocat-local-engines",
+  "version": "0.2.19-local.1",
+  "description": "在进程内加载引擎、按名称和优先级注册方法，供本地媒体引擎调用。",
+  "authors": [
+    {
+      "name": "BetterLoader 适配",
+      "link": "https://github.com/chrononeko/LiteLoaderQQNT-Plugin-Chronocat"
+    }
+  ],
+  "platform": [
+    "win32",
+    "linux",
+    "darwin"
+  ],
+  "dependencies": [],
+  "injects": {
+    "main": "./index.cjs"
+  }
+}

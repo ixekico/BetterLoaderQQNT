@@ -1,0 +1,198 @@
+/* 基础、重置和全局通用样式 */
+@use "variables" as *;
+
+// 背景透明样式 - 根据是否强制覆盖使用不同优先级
+%bg-none {
+    background: none;
+}
+
+// 强制覆盖背景样式（用于夜间模式）
+// 当 html 有 mspring_force_night_mode_background 时使用 !important
+// 否则使用普通样式
+@mixin bg-none-conditional {
+    background: none;
+    
+    html.mspring_force_night_mode_background & {
+        background: none !important;
+    }
+}
+
+#app {
+
+    // 主页
+    .global-container {
+        .container-content {
+
+            // 消息列表和聊天界面
+            .message-panel,
+            // 左侧消息列表
+            .recent-contact {
+                @include bg-none-conditional;
+            }
+
+            // 侧栏
+            .sidebar {
+                .sidebar-nav {
+                    @include bg-none-conditional;
+                }
+            }
+
+            // 联系人界面
+            .contact-layout {
+
+                // 联系人列表和联系人详情
+                &,
+                // 联系人列表
+                .contact,
+                // 联系人详情
+                .contact-profile {
+                    @include bg-none-conditional;
+                }
+
+                // 好友通知/群通知界面
+                .sys-notify {
+
+                    // 界面
+                    &,
+                    // 列表
+                    .sys-notify-list .viewport-list__inner {
+                        @extend %bg-none;
+                    }
+                }
+
+                // 联系人列表
+                .contact {
+                    @extend %bg-none;
+
+                    .tab {
+
+                        // 切换 tab
+                        .tab-header {
+                            @extend %bg-none;
+                        }
+                    }
+                }
+            }
+        }
+
+        /* QQ主题背景 */
+        .q-miracle-background {
+            @include bg-none-conditional;
+        }
+    }
+
+    // 独立聊天界面
+    .chat-container {
+        .container-content {
+
+            // 消息列表和聊天界面
+            &,
+            // 左侧消息列表
+            .recent-contact {
+                @include bg-none-conditional;
+            }
+        }
+
+        /* QQ主题背景 */
+        .q-miracle-background {
+            @include bg-none-conditional;
+        }
+    }
+
+    // 文件管理页面
+    .container:has(.file-manager-main) {
+
+        // 侧栏
+        .nav-bar-container {
+            @extend %bg-none;
+        }
+
+        .file-manager-main {
+            @extend %bg-none;
+        }
+    }
+
+    // 收藏界面
+    .favorites-layout {
+
+        // 顶栏
+        .panel-header {
+            @extend %bg-none;
+        }
+    }
+
+    // 申请加群/加好友界面
+    .discover_container {
+        .discover-contact-info {
+            @include bg-none-conditional;
+        }
+
+        .form-item__action {
+            @extend %bg-none;
+        }
+    }
+
+    // 独立好友信息窗口需要遮蔽原生 Acrylic/Mica 背景。
+    .standalone-mini-profile-container {
+        background: rgb(from var(--background-color-light) r g b / 1) !important;
+
+        #mini-buddy-profile {
+            background: inherit !important;
+        }
+    }
+
+    // 资料卡窗口内的填充层与卡片背景保持一致。
+    body:has(.standalone-mini-profile-container) & .mini-buddy {
+        background: rgb(from var(--background-color-light) r g b / 1) !important;
+    }
+
+
+    // 好友管理器
+    .contact-management {
+        .viewport-list__inner {
+            @extend %bg-none;
+        }
+    }
+}
+
+body.q-theme-tokens-dark #app .standalone-mini-profile-container,
+body.q-theme-tokens-dark #app .standalone-mini-profile-container #mini-buddy-profile,
+body.q-theme-tokens-dark:has(.standalone-mini-profile-container) #app .mini-buddy,
+body[q-theme="dark"] #app .standalone-mini-profile-container,
+body[q-theme="dark"] #app .standalone-mini-profile-container #mini-buddy-profile,
+body[q-theme="dark"]:has(.standalone-mini-profile-container) #app .mini-buddy {
+    background: rgb(from var(--background-color-dark) r g b / 1) !important;
+}
+
+#app {
+
+    // 输入框、下拉菜单按钮
+    .q-input,
+    .q-textarea,
+    .q-pulldown-menu-button {
+        border-radius: 8px;
+        background: var(--msp-container);
+
+        /* 搜索框等点击之后粉线的圆角 */
+        .q-input__inner:focus,
+        .q-textarea__inner:focus {
+            border-radius: 8px !important;
+        }
+    }
+
+    // 发送按钮
+    .send-btn-wrap,
+    // .top-bar__adder,
+    // .search-input,
+    // .record-search,
+    // .search,
+    // .guilds-item-btn .q-button,
+    // 好友界面切换tab
+    .radio-tab {
+        border-radius: 8px !important;
+    }
+
+    .q-button {
+        border-radius: 8px;
+    }
+}

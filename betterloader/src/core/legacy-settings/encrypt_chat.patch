@@ -1,0 +1,15 @@
+Index: src/utils/SettingListeners.js
+===================================================================
+--- src/utils/SettingListeners.js
++++ src/utils/SettingListeners.js
+@@ -186,5 +186,9 @@
+     //监听点击复制按钮，并且写入UID到左侧
+     async uidBtnListener() {
+-        const uid = app.__vue_app__.config.globalProperties.$store.state.common_Auth.authData.uid
++        const uid = document.getElementById("app")?.__vue_app__?.config.globalProperties.$store?.state.common_Auth?.authData?.uid
++        if (!uid) {
++            this.document.querySelector("#uid-btn").disabled = true
++            return
++        }
+         this.document.querySelector("#uid").innerText = uid
+         this.document.querySelector("#uid-btn").addEventListener('click', () => {

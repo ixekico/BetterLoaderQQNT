@@ -1,0 +1,45 @@
+name: Verify BetterLoader
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    name: Verify BetterLoader (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        working-directory: betterloader
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Compare package sources across Git line-ending settings
+        if: runner.os == 'Linux'
+        shell: bash
+        run: |
+          for mode in true false; do
+            git -c core.autocrlf="$mode" checkout-index --all --prefix="$RUNNER_TEMP/checkout-$mode/"
+          done
+          diff -qr "$RUNNER_TEMP/checkout-true/betterloader" "$RUNNER_TEMP/checkout-false/betterloader"
+          cmp LICENSE "$GITHUB_WORKSPACE/LICENSE"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - run: npm install --global pnpm@11.19.0
+      - run: pnpm install --frozen-lockfile --ignore-scripts
+      - run: pnpm exec playwright install --with-deps chromium
+        if: runner.os == 'Linux'
+      - run: pnpm exec playwright install chromium
+        if: runner.os == 'macOS'
+      - run: pnpm verify
+        env:
+          BROWSER_CHANNEL: ${{ runner.os == 'Windows' && 'msedge' || 'chromium' }}

@@ -1,0 +1,16 @@
+/.upstreams/
+/.impeccable/
+/artifacts/
+/betterloader/prototypes/
+/betterloader/verification/registry/
+/betterloader/verification/interactive-ring/
+/betterloader/verification/ring-studies/
+/betterloader/verification/site-reflow/
+/betterloader/verification/visual-*/
+/betterloader/verification/*.png
+/betterloader/verification/*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db

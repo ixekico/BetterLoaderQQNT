@@ -1,0 +1,23 @@
+{
+  "manifest_version": 4,
+  "type": "theme",
+  "name": "MSpring Theme",
+  "slug": "mspring-theme",
+  "description": "轻量 MSpring 主题；自动为强调色选取清晰的文字颜色。",
+  "version": "2.1.1-beta.3",
+  "authors": [
+    {
+      "name": "MUKAPP",
+      "link": "https://github.com/MUKAPP"
+    }
+  ],
+  "platform": [
+    "win32",
+    "linux",
+    "darwin"
+  ],
+  "injects": {
+    "renderer": "./renderer.js",
+    "main": "./main.js"
+  }
+}

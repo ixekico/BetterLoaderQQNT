@@ -1,0 +1,18 @@
+Index: renderer.js
+===================================================================
+--- renderer.js
++++ renderer.js
+@@ -164,5 +164,5 @@
+         link.addEventListener("click", openURL);
+     });
+-    if (pluginStore?.createBrowserWindow) {
++    if (window.pluginStore?.createBrowserWindow) {
+         log("PluginStore detected");
+         const link = $("#transitio-snippets");
+@@ -174,5 +174,5 @@
+                 openURL.call(link);
+             } else {
+-                pluginStore.createBrowserWindow("transitio");
++                window.pluginStore.createBrowserWindow("transitio");
+             }
+         });

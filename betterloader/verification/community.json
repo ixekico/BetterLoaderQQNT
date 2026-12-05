@@ -1,0 +1,1783 @@
+{
+  "schemaVersion": 1,
+  "scope": "offline-installer-fixture",
+  "pluginCodeExecuted": false,
+  "staticReviewScope": "入口内的字面量导入或插件引用是待复核线索；不解析打包器内部模块、不追踪动态导入。",
+  "total": 49,
+  "passed": 49,
+  "failed": 0,
+  "filesCompared": 1722,
+  "results": [
+    {
+      "repo": "MUKAPP/LiteLoaderQQNT-MSpring-Theme",
+      "slug": "mspring_theme",
+      "version": "1.5.3",
+      "archive": "MUKAPP--LiteLoaderQQNT-MSpring-Theme.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "c722dfb08bd92dc27450102650742030225c99384fb9d54bf69c5ede2867f83f",
+      "entrySha256": {
+        "main/liteloader.js": "cb4915c4a080e451a14e71f1ac216af0efa2fba9a1209b79356e408a2f489caa",
+        "manifest.json": "d9b3734842b3f07c9f5e9e7547208f6dd71ac2de72626aea7808341f93d21306",
+        "preload/index.js": "f70d4f82cbf6eaa94e32e25664617c0a9e871c61f33d8211c3859bf89f17cb99",
+        "renderer/liteloader.js": "531afb46942f8a40f56eb40bdbff48045a9658fa130f49cf1ea4ab80ba84c0d1"
+      },
+      "filesCompared": 29,
+      "treeSha256": "5c44aa9ab13ccf2f90b4a6cd552cedf2a942e924db3aac1f757ac7891ff0a3be",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "mo-jinran/window-on-top",
+      "slug": "window_on_top",
+      "version": "0.1.7",
+      "archive": "mo-jinran--window-on-top.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "b69ea568e36d3a4e161e06ff605874489c479423c5faaa993773231fa5928bca",
+      "entrySha256": {
+        "manifest.json": "4b56049d2bbe16d576118b10be52447700c87fe875e51b15be4acd6de4ca7827",
+        "src/main.js": "1cb107713664a16853f83fe494ead398ef14550f1d6fe0feb80c8b69c7fa321b",
+        "src/preload.js": "04a2a140b726d2368782579a5f30324485aa53cec8d42fbd645599333f9eb702"
+      },
+      "filesCompared": 5,
+      "treeSha256": "919864c7de860b12a6e4a1df2b7a2ec80d4c6e16b240de8ab7d9a0f633ebd96a",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "hacker-frok/LiteLoaderQQNT-Plugin-Nostalgic",
+      "slug": "nostalgic",
+      "version": "1.1.11",
+      "archive": "hacker-frok--LiteLoaderQQNT-Plugin-Nostalgic.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "2713c0aff50f4248875f4830b9da2d4cb3451d684f4f0a6f15113abecd90d122",
+      "entrySha256": {
+        "manifest.json": "e18bfea5f483045de911c0a722c0d7d897e865c2b6ca20f8b2ef544deb9eb770",
+        "src/main.js": "f4ecc65adf806e2603885df2bf21603b5b80d2334461cf3a7a51be119ecebf0a",
+        "src/preload.js": "83d841cab3e022e8d8ff254bff74d4a3ca71664b9dacc4243520d8ad5dc54d70",
+        "src/renderer.js": "4e0483bdbe3c2526b8fcfb4bafc39082aa6d5479f9764b0a46f97d026e802a32"
+      },
+      "filesCompared": 12,
+      "treeSha256": "feecc4c9e59a3d9c8cbaf6ac8f10a6ed55cff22584d84367e584e6d7f8517be9",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "xh321/LiteLoaderQQNT-Media-Local-View",
+      "slug": "media_local_view",
+      "version": "0.1.15",
+      "archive": "xh321--LiteLoaderQQNT-Media-Local-View.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "b3ca2d081f1036a95a61f4798809af9792ebb47ff43eabc5f17dbbc53023e7c6",
+      "entrySha256": {
+        "main.js": "a89ffc9eb4988d1b8e3cd6e23c73835afd1b0952ea05ccd601f4f42a20dc47c5",
+        "manifest.json": "e8bf4eaa08160f97ff1f99a088fa82f851d4d83bb44e9663153333064430e6af",
+        "preload.js": "736ce0b8c7c4f6c30490f385cba841104ce877599a4713998fc9e40f0ea7c81b",
+        "renderer.js": "0c09ae213a5d75e13ef8636be49ca6c95f8154bf5df3d94bb8c12beac1acc227"
+      },
+      "filesCompared": 7,
+      "treeSha256": "cd26cbda6e75d268834b3c07d1fef8e79aa4ec8e1710efb98da56ea9eee205f8",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "xh321/LiteLoaderQQNT-QR-Decode",
+      "slug": "qr_code",
+      "version": "1.3.12",
+      "archive": "xh321--LiteLoaderQQNT-QR-Decode.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "050b3fcc9d9b28b326f3ef07cebb4c3dd7043e48a50679ab0dd3fb199bb54b1b",
+      "entrySha256": {
+        "manifest.json": "1ce426434c2b26643f467515b8b59a54246b2b6684bce1cb436f7d0c19905699",
+        "src/main.js": "378effa9dc9b319e8818861c9a4f223dca8aead95c54751ec951f2f194b6a39b",
+        "src/preload.js": "6a528b61416f5b899764a09bd34126590d54ec1537fa6206bbc5946924d93ead",
+        "src/renderer.js": "f03414177ba0a39c9f2779430a088d24e920f20db9b443d220830d9439708ea7"
+      },
+      "filesCompared": 10,
+      "treeSha256": "48f3799230760b6a4f7e926bff9092853cc60e003c0375598ee44dd71439a7a9",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "xh321/LiteLoaderQQNT-Custom-CSS",
+      "slug": "custom_css",
+      "version": "0.1.1",
+      "archive": "xh321--LiteLoaderQQNT-Custom-CSS.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "25a9d5c4fca81c9ca3782c174caf43af6f0cc178ba7a99756947805f01c87871",
+      "entrySha256": {
+        "main.js": "525181af5bd25185851594d0e9efc3a0973f37e443fcc050cc2192c2eb5b4bce",
+        "manifest.json": "b36cfeabd4635a086aa934043b650cf56b80fb24699bee1d726fe5011b829b9c",
+        "preload.js": "a70338abff9aeff350c1f464bc0b0dacd202ef719b27599c4b09db4f1f935355",
+        "renderer.js": "a9e1078fffc3bd371be7bc9abda3a8f6cdaf6e528201f3e05e9b05ac1f0a1d12"
+      },
+      "filesCompared": 8,
+      "treeSha256": "3be296379835f2e87f056e94a36f67d12eac6492856d520f03aefa84f0c0b0b4",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "xh321/LiteLoaderQQNT-Background-Plugin",
+      "slug": "background_plugin",
+      "version": "0.2.24",
+      "archive": "xh321--LiteLoaderQQNT-Background-Plugin.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "5c40e89eed480de7e546108c9c92698096c1098a874411ed45caa036129260be",
+      "entrySha256": {
+        "main.js": "6ead984ee8db4d7b21a7b15c5b3d3a2c250350a131f1def17edcdb65bb6ddf71",
+        "manifest.json": "98684c90e3be2b11359e0f306cc540b1f4b69d3d3c8e600f5415e8ed0107bae9",
+        "preload.js": "7b7126e33046d682847500fb2cde268f1782e71797977cc30fda065739964cd6",
+        "renderer.js": "7b36d4b35a88c5d4380c9f8f55166c9586ee53d0e034a65e3c386c60effbd0d0"
+      },
+      "filesCompared": 87,
+      "treeSha256": "00065476a815cfc51bea973dc19b4c1b8dc53ad98b9427e1af02bb7d7e4d76fc",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [
+          {
+            "name": "iconv-lite",
+            "declared": true,
+            "bundledDirectory": true
+          },
+          {
+            "name": "mime",
+            "declared": true,
+            "bundledDirectory": true
+          },
+          {
+            "name": "object-path",
+            "declared": true,
+            "bundledDirectory": true
+          }
+        ],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "hacker-frok/LiteLoaderQQNT-Plugin-Brevity-btn",
+      "slug": "brevity-btn",
+      "version": "1.0.7",
+      "archive": "hacker-frok--LiteLoaderQQNT-Plugin-Brevity-btn.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "3c5a4cab8ba9b185c43c77e735ac615eb1ea458645c4c7dbb34b3a93b69ef558",
+      "entrySha256": {
+        "manifest.json": "5c344593c2bf8b0951da3d44f70b5e05742a1bf70301a841214e07094fdd0f54",
+        "src/main.js": "84cb84259e03126abb737cca62abbd6dc6963faa76fb82ba94b051554621e80b",
+        "src/preload.js": "3fb38df7a06de2249d6af1a10b4e9fbb9bedbe3d083143208c625d7e90aa0751",
+        "src/renderer.js": "b0566304818c2e9d14ed6a743f11c0aca672ebc24c2b0468a2027f5c1ee917e8"
+      },
+      "filesCompared": 8,
+      "treeSha256": "f9f1addac00e66907976d91ca5bd1f17a12ab245e8b5125bd0c2546c3da77103",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "MUKAPP/LiteLoaderQQNT-DeepL",
+      "slug": "deepl_plugin",
+      "version": "1.2.4",
+      "archive": "MUKAPP--LiteLoaderQQNT-DeepL.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "adc87fc00b01f7b101a5f9fca518b2c6e3a6ec4833878ff0d7012dc20cd59ce9",
+      "entrySha256": {
+        "manifest.json": "7767fd47c0f669025d2e531d6a12ed6256387ac2792a87b1e670cee147ef0f6a",
+        "src/main.js": "84444ebddfe572faf06415ff2b0402feaf4b0ab2aa33934297fa91381b873a2b",
+        "src/preload.js": "92c5f0ce9ade0f4bb28318a51ca1437b9c70da4b8b151dcca78f62b5a0f83425",
+        "src/renderer.js": "0774ab6a9a3c8b32819d06a4063e029f8efb52efcacba08d43a333eff44f371b"
+      },
+      "filesCompared": 37,
+      "treeSha256": "19eea14d0292863230dd7d217be2aeae6615a264a1f76de409c2ac18d8a552f4",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [
+          "plugininstaller"
+        ],
+        "literalNpmImports": [
+          {
+            "name": "@ifyour/deeplx",
+            "declared": true,
+            "bundledDirectory": true
+          }
+        ],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "qianxuu/LiteLoaderQQNT-Plugin-Demo-mode",
+      "slug": "DemoMode",
+      "version": "2.2.3",
+      "archive": "qianxuu--LiteLoaderQQNT-Plugin-Demo-mode.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "a19e77dd058b93353a6b9a388a3bfe84337cc589bcee8405b0066c58f10188d7",
+      "entrySha256": {
+        "manifest.json": "d860b5e96c9a2290b61640129530d58413889d1e471b69b1fb2cbec1e597fb2a",
+        "src/main.js": "e141ccd6960907dbf272ec690940b918c02d2e7750cfccd59e3537f83fd3cf63",
+        "src/preload.js": "389de2f5fa3ac43fda46b1038224be284988b5473f55eaa6d66596f3661949b2",
+        "src/renderer.js": "5f7ac33428e03ab7758f20b6e1b9fd9d4339991e88600fef79cf3c105b163be5"
+      },
+      "filesCompared": 10,
+      "treeSha256": "59021b68349767a60cec00e45732aa9599a07e3724044c1a321b7a3b6a2fa67c",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "festoney8/LiteLoaderQQNT-Telegram-Theme",
+      "slug": "telegram_theme",
+      "version": "4.5.3",
+      "archive": "festoney8--LiteLoaderQQNT-Telegram-Theme.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "8c45aaeba07047224a71f354103c6056ef8ca2d78922cee4787248e631026e34",
+      "entrySha256": {
+        "manifest.json": "9d1fe8660f4f49919c20bdcbd9e3443636142fb6905fa11859df9415fd6ca9ff",
+        "src/main.js": "6b32094c1df6037702231fe573e133519eee315f978c36e55938674fdba64e4a",
+        "src/preload.js": "d169856268bf2a067713e15fc6679ff5eee5d5c8efba61b60d6ab4006dd02029",
+        "src/renderer.js": "d7e782a44d5adbc049c2d147a1f62a71d41c78b29d288c9d3351505036ce1dea"
+      },
+      "filesCompared": 22,
+      "treeSha256": "2a0184ca7c4c3318af25ff0072e4da2ce10b9f27a517505360506fdc2b184d8d",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "xinyihl/LiteLoaderQQNT-JustF5",
+      "slug": "justf5",
+      "version": "0.1.0",
+      "archive": "xinyihl--LiteLoaderQQNT-JustF5.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "be10cc83a7bdb53e02077172d36e1a670cc262c2bc6cdcbb532d7df1704910c6",
+      "entrySha256": {
+        "main.js": "17f59430df45cbdf812019679c04f06b120014e341afd3e35e95bd9a48876019",
+        "manifest.json": "fbed2bf893c0af91db5a4113bb7cd6b895b4ef09f211d7f1a2a1a60be36965fa"
+      },
+      "filesCompared": 5,
+      "treeSha256": "18ebb73f36daca6c0378d9e08582da03a550650e198383d71abc4a9aac6c1798",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "xtaw/LiteLoaderQQNT-Audio-Sender",
+      "slug": "audio_sender",
+      "version": "1.0.4",
+      "archive": "xtaw--LiteLoaderQQNT-Audio-Sender.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "cca8990013fa80485d9c5ed4e01b99b14abedb7bae95bdc72f61453919875200",
+      "entrySha256": {
+        "manifest.json": "1454272190a2435192b5bcc960dacdb708432d4797da70099694724ea0927fd2",
+        "src/main.js": "415b07a7edaf90e431b25cbd75d6fdf617dae0480290474bd252b85146412404",
+        "src/preload.js": "595851f54e7c566b7b0bb5e7b51af313213efe16b91cd4a24d658625e47c11a7",
+        "src/renderer.js": "594d533ca9be96568a6b982af382f8c61b88aa8d06d3b616d762c130fcd421ce"
+      },
+      "filesCompared": 32,
+      "treeSha256": "98a3a1c2b530ea209f6019ffbcdd7e39a3faf9fab1db724cf1195abaa8f9889c",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "MiyakoLol/MomoTalkNTQQ-Theme",
+      "slug": "momotalk_theme",
+      "version": "4.0.1",
+      "archive": "MiyakoLol--MomoTalkNTQQ-Theme.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "30fb5d04fb59d689ef02a448b051dfdff2c274420da01224ead83ad395df6b78",
+      "entrySha256": {
+        "manifest.json": "208415e7be3fb9dbe50ce48bbfed32f7cc86e29cc9829dbd51e57a13b3b52f56",
+        "src/main.js": "9bb94101da08bea6c673eaacde7bff92c3ff1560f392622c473612b5e46c08a6",
+        "src/preload.js": "f021b3ceca5d0f1fc791ebf035d7812dce53d5825b8406b0d206c896138d6485",
+        "src/renderer.js": "a3f3d11d476189b2aaf758687b41206bdc3ccc3c9c98705102e199cdce80de0d"
+      },
+      "filesCompared": 18,
+      "treeSha256": "549f3fe350d4c2e20e39b9001733d6bf036dbdecf94798acbafab3ab56f908e2",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "mo-jinran/more-materials",
+      "slug": "more_materials",
+      "version": "1.1.2",
+      "archive": "mo-jinran--more-materials.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "64bcb4450ea137f3cf53b3c9cc21fa571cc0d1dc59611e8f43e13da5ee4b2a8e",
+      "entrySha256": {
+        "manifest.json": "76f4db72e8b89437272e3338a313f6e6bdf65aba60f9a896f83c5659d5821a82",
+        "src/main.js": "817634497b0f81c092641c9f147967b576496135edde0af2aef26c744ea741f6",
+        "src/preload.js": "f2703823e3dd476d0387379c71f95b30f96210a3b403f70b0ae7a703527d9920",
+        "src/renderer.js": "231e2fe234d63dcec7a4ff987c3679ae99b821a234641b5c113040745ad78f2d"
+      },
+      "filesCompared": 8,
+      "treeSha256": "e555817eab7fff265d3d009d802b6139b7e2eec40563cd46af23c7903674d366",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "ghostflyby/LiteLoaderQQNT-Native-Menu",
+      "slug": "native-menu",
+      "version": "1.0.7",
+      "archive": "ghostflyby--LiteLoaderQQNT-Native-Menu.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "643ea7300bbd17d3afe0af4dbac028cbe45592d959c4e9b46487a48cbf9ae57c",
+      "entrySha256": {
+        "dist/main.js": "6e60424cc99100bf05ae334bfae890a734186bfafb4ca97e1d1078aff2b61d5d",
+        "dist/preload.js": "4b4069c6e517a17700fe0dd54d6db48ed42b6dc905677f019abc58b534c72469",
+        "dist/renderer.js": "4f8e4f87d20cf936484c96b7bdec9f69786ee05e2c57655aa8c2dc451c601652",
+        "manifest.json": "a222968c92c21840fb86f637bdc984a27c404ed360f0a22b12cfffbd7cec5ea2"
+      },
+      "filesCompared": 7,
+      "treeSha256": "d7aba96af32b6b5ece57c44ef9ec3ac3adc7d0f5adc821db79ff249437e9c159",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "lclichen/LiteLoaderQQNT-TTS",
+      "slug": "text_to_speech",
+      "version": "0.7.5",
+      "archive": "lclichen--LiteLoaderQQNT-TTS.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "341d0b5b3fa50b46161178a30ae8bf7b3c9ade9124f0958589ecb3a9ecd3cd83",
+      "entrySha256": {
+        "manifest.json": "007a4386b31fb72595befbc0abe975ffea3d0302933579bfb53ac183c0400ce2",
+        "src/main.js": "dac6da1d51aa45bf3b6fc00352751d2aa9568799c70175b8db8d49e903b94ca6",
+        "src/preload.js": "ce3011817c3b44b1f501572e40e2001b3289d4e35946a996f2e439f70cfb619d",
+        "src/renderer.js": "65184b9f65916c3b9183f21cabbef61bf3791461244d6500936337e9604fe97d"
+      },
+      "filesCompared": 23,
+      "treeSha256": "bdc5600d4f6835464fbf63a44d4f52d54c75d9c02adcc1686c8f15ce9e56f05c",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "d0j1a1701/LiteLoaderQQNT-Markdown",
+      "slug": "markdown_it",
+      "version": "2.4.1",
+      "archive": "d0j1a1701--LiteLoaderQQNT-Markdown.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "7135a8f3383687686fbe49cfd00ed62b104d0ecc3ca5ff24247745e575302691",
+      "entrySha256": {
+        "dist/main.js": "4e63f5826528569f515c7baaa9f3e2a3e757ec6b5feb281ae3f988ff025a4728",
+        "dist/renderer.js": "b08be3d62cef4fb4bfba6ecd0b1e494f77da0698b5a09989c2a2e351bf2f773d",
+        "manifest.json": "8a1867678677867bd308a666c6f6624377a88c6a425287d9eca8389a105d7410",
+        "src/preload.js": "b34ab2061048937ff4925fd8380417cc444c3099b7b2be14f9893692d5e6b541"
+      },
+      "filesCompared": 112,
+      "treeSha256": "16aab3a73e2af041b35f0907ca15d9998070e19d0531d0e93d83122f1116cee6",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [
+          {
+            "name": "zustand",
+            "declared": true,
+            "bundledDirectory": false
+          }
+        ],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "yuyumoko/LiteLoaderQQNT-Plugin-Eencode",
+      "slug": "eencode",
+      "version": "2.1.4",
+      "archive": "yuyumoko--LiteLoaderQQNT-Plugin-Eencode.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "77647e6896320ac8fa81be027b73ec6a93af07fe8a834f0f7f85c2eb5bc386d8",
+      "entrySha256": {
+        "injects/main.js": "9e16b5e1cb6b4999b52d3f7de83da29c43499927c04ed96c1922e3e55d2c8533",
+        "injects/preload.js": "8fc0592c5f01d90fadc3a60024c065c929aaf01c283548feadf3a6dc5ca6e229",
+        "injects/renderer.js": "11642e7c75dd092c5af890a1a3eabc80d2accbd59dd0ab1f66bdbec30de1ac6b",
+        "manifest.json": "27ae49230b124d8c9873f885d9ca9d3e66499704d4f745f157e9d2bc73897bd9"
+      },
+      "filesCompared": 644,
+      "treeSha256": "4300c19eca19ff1c955126ee3bac979ee53134f5dcfc12da82205004adca28b1",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [
+          "euphony"
+        ],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [
+          {
+            "name": "request",
+            "declared": true,
+            "bundledDirectory": true
+          }
+        ],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "xtaw/LiteLoaderQQNT-Euphony",
+      "slug": "euphony",
+      "version": "1.1.1",
+      "archive": "xtaw--LiteLoaderQQNT-Euphony.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "f70e265e81aa6ebb4b131fbb27bd0182bc32b732e4a77f17c1d14f03d96cc6b0",
+      "entrySha256": {
+        "manifest.json": "c471ce6f5d3a91c55d834bfd260436dd96ee1a2f1b5b1e22e697fba6a62a0d43",
+        "src/main/main.js": "a3f275740e4e729ddc5c0586227a4255704082850f32af36cb9a40a16a241d53",
+        "src/main/preload.js": "88858b3ce12a91d23eb22c3eb78fff0011067d97bcbc3435bba0ccfbe60aff21",
+        "src/main/renderer.js": "24aadcc9513c1cd8fc3a2a66d7c81fc1aa5e9982aea8a63d1c7dda7af4da0d5f"
+      },
+      "filesCompared": 28,
+      "treeSha256": "fed3ee73d93a213a2c233e14fda93e0d4cc1d9b518ce7a147ab874e446602333",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "pk5ls20/LiteLoaderQQNT-NekoImageGallerySearch",
+      "slug": "image_search",
+      "version": "0.2.1",
+      "archive": "pk5ls20--LiteLoaderQQNT-NekoImageGallerySearch.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "94deb7d1a52deaccd9177dc4acdbaa50b58ea42077da8a00e5c9d795f0c61e49",
+      "entrySha256": {
+        "main/main.js": "7bd59bd308964ba9c0b9d68be38193b08b31ac6dc8136046332e861cdee4dbf6",
+        "manifest.json": "3c6b9342a750a4c1efdfe7dc88f95c44e87c6370c607988fb54af5367b44b613",
+        "preload/preload.js": "53ee1b019f0924ed50fd956577954e163dd406bb8d383c1dac9da87c152e8236",
+        "renderer/renderer.mjs": "66830b623a158befe64983752da21bf389bd566f2f34a32a33a4189d97494853"
+      },
+      "filesCompared": 8,
+      "treeSha256": "aec303b56f30507f6d2cc77cdef196229750add3ba16efadcc5577c8bfd57bf3",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [
+          {
+            "name": "quill",
+            "declared": false,
+            "bundledDirectory": false
+          }
+        ],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "Eticeweng/LiteLoaderQQNT-Link-Preview",
+      "slug": "link_preview",
+      "version": "0.1.3",
+      "archive": "Eticeweng--LiteLoaderQQNT-Link-Preview.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "6e9447d5ad1665ade0ced210553bcb138ab481f6d3bd86d899ef8284af40d90b",
+      "entrySha256": {
+        "manifest.json": "8dbbf95a0fefaab7387ec56ec8a5e559a3b67399ff21a11603a275535f2acdaf",
+        "src/main.js": "1464812b7734b358073585a0f3b8ebf046f9640c90fd53f9583ef62aa082a3db",
+        "src/preload.js": "d2d65e639c60b15811353c3115f4141c1a27ce517e2467db36946194e492f10c",
+        "src/renderer.js": "9ffd0ef5fb56a2aa38fa771439c82e36a4280e9b010dfe54ea2d669932f47982"
+      },
+      "filesCompared": 7,
+      "treeSha256": "ce13a8695ef965aa28ef4a5b06bd6c765705afbae47457f7ef7d9e7c416b753f",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "adproqwq/LiteLoaderQQNT-CheckUpdateModule",
+      "slug": "LiteLoaderQQNT_CheckUpdateModule",
+      "version": "1.7.1",
+      "archive": "adproqwq--LiteLoaderQQNT-CheckUpdateModule.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "c1a55d8c70a23683bff26aa082e286aa518aefe4578f092588a7d663f2503de2",
+      "entrySha256": {
+        "main/index.js": "308c99726134a76ddd3e56b4d2d313c34462f580e4f305a0710f9e12611b836b",
+        "manifest.json": "5f575fe5c16e8e269807f81c7b7883371a4d68541d26b384521fd7de5b95e044",
+        "preload/index.js": "a7ecf713d39dcd89462012204a7b02a857d008b8b1bc6524baa0f455506d9f11",
+        "renderer/index.js": "4d43ef755d27191eb76160f4ca7953345b9ebbb9c221e565a452717d308c5f5e"
+      },
+      "filesCompared": 8,
+      "treeSha256": "189e126d42ef829efaef05385c946f0cdbc2fbd6f524c2163769912425b79ef9",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "wangyz1999/LiteLoaderQQNT-GPT-Reply",
+      "slug": "gpt_reply",
+      "version": "v2.0.1",
+      "archive": "wangyz1999--LiteLoaderQQNT-GPT-Reply.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "2f312c7fe28955b8c5eb5b1e0c3edeceb42160a9d0b673b6a864c7da7b4462bd",
+      "entrySha256": {
+        "manifest.json": "d0ace8f0992d578b3158a5e3981d29dc1959d086e3832437b9f2e31601730749",
+        "src/main.js": "13a2913498f43082d74ec94dcb591f392818102d1dacba80f082fa52ce371e2b",
+        "src/preload.js": "2dbe2f569fdad2b462efd1bd7bca77f0260e77671764efb861a7364ce79111eb",
+        "src/renderer.js": "8556618bb521cb538c0dd0b361d526b2bb5cd40ecac3cb8b71b9ab2e4df59d97"
+      },
+      "filesCompared": 20,
+      "treeSha256": "2fd5f9e0cb08aec141b5e7122fb0754f844a6e5a656cef4ac0dccf6c73088d4e",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [
+          {
+            "name": "duckduckgo-ai-chat-cjs",
+            "declared": true,
+            "bundledDirectory": false
+          },
+          {
+            "name": "openai",
+            "declared": true,
+            "bundledDirectory": false
+          }
+        ],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "xtaw/LiteLoaderQQNT-Daily-Card",
+      "slug": "daily_card",
+      "version": "1.0.3",
+      "archive": "xtaw--LiteLoaderQQNT-Daily-Card.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "84f667d13d1c9103a8d8eee8a7ac19907eeb6a556f7c22744ee087948ed3c78d",
+      "entrySha256": {
+        "manifest.json": "82a0097b1b50ebec6fc879c752af9a39ac7ef784eef0fe03caeb4f4a0c1f0a5d",
+        "src/main.js": "2b3b531dd24a109507968caeeb2d294413deb5becb721d2e48a89f5b6802241c",
+        "src/preload.js": "0620fe0bb10fa8fff973b14be69c467c8ce46e902bcd90cc6985d88d6b862fcb",
+        "src/renderer.js": "4a18fc72058db528d204ec5433ef4ab837aa0e6679bb61a3087e654f2673a682"
+      },
+      "filesCompared": 15,
+      "treeSha256": "b0bb2d1e8019338e11bda90ce914e142f9369a5db61f631e7c38e3be5d12939f",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "requiredPlugins": [
+          "euphony"
+        ],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "SyrieYume/starrail_ui",
+      "slug": "starrail_ui",
+      "version": "0.2.1",
+      "archive": "SyrieYume--starrail_ui.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "79f97acb87091396cd6ba37395ce4e2d8efe72faafa7a08c7dc0bd3872c8bdf0",
+      "entrySha256": {
+        "manifest.json": "72a67bdc333cc2a9d8072222cdc2074d374fc6173eebe2c269712e6d04b5a408",
+        "src/main.js": "fb40f8dd35dd58f0c9309a49ebd6993dfa76340338b8cb56d5a3729324811d15",
+        "src/preload.js": "76aaf7a8da3c4261d2866986f4af90ce08c3213a33c34d9a8179abe2a03d0fd3",
+        "src/renderer.js": "5c7207f7be02c9c1913da721d46663a19e805fd22bf670907f575853c45ed008"
+      },
+      "filesCompared": 29,
+      "treeSha256": "131582a274ec0d3c06f016be78b7f49513b19725dad3aa7b06c928c293d5806f",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [
+          "plugininstaller"
+        ],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "XiaWuSharve/LiteLoaderQQNT-MergeMessage",
+      "slug": "merge_messages",
+      "version": "0.1.0",
+      "archive": "XiaWuSharve--LiteLoaderQQNT-MergeMessage.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "042c3d6c47cadf272d639fbcbb47947444041bf585ca76092df2d3071ad8df5c",
+      "entrySha256": {
+        "manifest.json": "2f7e798f280bb2661e51de14a45d44caed6862e5acbe3d7c0ff36b32fca6d5f5",
+        "src/main.js": "efba8e59f823dfa00aa5855350ef91d01696f3833061c7fc19e1d71077f80906",
+        "src/preload.js": "13e86000b7b0d89fe2ab325b228df7d7b89c19d90db02145a1a3387155ee33bb",
+        "src/renderer.js": "78f34785ad1c918bc1edb8862a99525dc7a5419896084f8e21df7a5d8bfa4e67"
+      },
+      "filesCompared": 34,
+      "treeSha256": "8b7cc047d89777fb022b0b5bae17aaf65efd8c40c19e1086199912149a65fe26",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": [
+          "清单图片未随包：icon",
+          "清单图片未随包：thumb"
+        ]
+      },
+      "ok": true
+    },
+    {
+      "repo": "brx86/LiteLoaderQQNT-Remove-Suffix",
+      "slug": "plugin_remove_suffix",
+      "version": "0.1.5",
+      "archive": "brx86--LiteLoaderQQNT-Remove-Suffix.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "a2fb8a584af71c2ee27a6061424998d29c96cc1b009bbbd1cf1c639bc3dd9253",
+      "entrySha256": {
+        "manifest.json": "73ceed3b200cd4f98874b1758449b93938de67232689b41e90a369310a3f1738",
+        "renderer.js": "44d785155e8aca5bf1178f6b12e8d8b0a8e61a1ca711aba80944045df26c1594"
+      },
+      "filesCompared": 6,
+      "treeSha256": "9432925df209dea92a0ebdeec6b66a875b27fe4f2fa6692ab1972f7b6eb0887b",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "MingxuanGame/LiteLoaderQQNT-emojifix",
+      "slug": "emojifix",
+      "version": "0.2.1",
+      "archive": "MingxuanGame--LiteLoaderQQNT-emojifix.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "88f60077334e5c5af575d728adf546324424b8b1b254d2df4fa994bfb994371b",
+      "entrySha256": {
+        "manifest.json": "8bc33ffb4a0d9c7bac65e81492ced698cc42577f5e71d06e852379d6c7d1e287",
+        "renderer.js": "d3712186b8a9ed52782ac0238582a66cab1b6603b88cd101dbe57600d93c45cd"
+      },
+      "filesCompared": 4,
+      "treeSha256": "70b2d8ec86b5d37f5afb0ca4e7ff6c7c4253cd993a0366711b15d16d38037d34",
+      "normalizedSingularAuthor": true,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "huankong233/LiteLoaderQQNT-HK-Theme",
+      "slug": "LiteLoaderQQNT-HK-Theme",
+      "version": "1.0.6",
+      "archive": "huankong233--LiteLoaderQQNT-HK-Theme.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "0ec89516c0ba50ab702ed6aca038c668b28f91cbe74d6948b1fec49cbca41306",
+      "entrySha256": {
+        "manifest.json": "defa5caa76072f5a1745141749160d161b0489a32b0c186573fb5748a0a7a3ca",
+        "src/main.js": "afc1ab8a4a3d42e0a81bb7f953fdee2329ddd047efdeb4577471c0f86a7e2764",
+        "src/preload.js": "8245512a946efc461bf2d84e956f3eecb7546fde11c655f8b3a9c1063c943575",
+        "src/renderer.js": "1885e06a1fe05a8e9040a44c8d6c5185f68136d6a254d292fc2575325fa4419e"
+      },
+      "filesCompared": 13,
+      "treeSha256": "f7662d95122e6f2e877feacaf7f7cc134cb0eca274293b8535211c1e2f689617",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "bakyrd/QQScreenshotSwitch",
+      "slug": "qqsss",
+      "version": "1.0.2",
+      "archive": "bakyrd--QQScreenshotSwitch.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "d71c3fce1368ef0a66579dbd128ea7b0f29a36355ef06bf8abb569e2ae71b4b7",
+      "entrySha256": {
+        "index.js": "c8b69120f710f5de38f391b6ccda22904a7b5f86f4d13723dc1a84ff0ac92ff4",
+        "manifest.json": "759554cb08ddfd231ec114f2b59b30cf923e98ad397495d413efb1487ded7961"
+      },
+      "filesCompared": 3,
+      "treeSha256": "c5b71fc6af09102ccef2261a75fb500ce915c2063e33ae2e69647bd7c71a06ee",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "adproqwq/LiteLoaderQQNT-QuickReply",
+      "slug": "QuickReply",
+      "version": "1.1.1",
+      "archive": "adproqwq--LiteLoaderQQNT-QuickReply.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "bee619f2d67ff5d1dba13bc6da75145f9adfbd4fe3e7ab3efcb58efc4fe7b704",
+      "entrySha256": {
+        "main/index.js": "6904e47964cad4336a8e55caa7323d056fae373a9bb2a69ae98b7710694c40ef",
+        "manifest.json": "afd3835d45d1095df32c9add5f0827d4ece717089b91f1d7f4a1d12d72dddc81",
+        "renderer/index.js": "0535e977025824b999d73538c931ac25a34f49cb27dd8c24a3c79cac22ce40cf"
+      },
+      "filesCompared": 9,
+      "treeSha256": "efac2c3ff2f7d188d125718fe420251adbdddcdde963cbbbd14e7e6ca0a0957a",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [
+          "LiteLoaderQQNT_CheckUpdateModule"
+        ],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "MapleRecall/LiteLoaderQQNT-CCND",
+      "slug": "CanCanNeed",
+      "version": "0.3.0",
+      "archive": "MapleRecall--LiteLoaderQQNT-CCND.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "4ad83c2247157bfd3ef92c1fd845c7201331ecd4d16f2be82c119b764bd4f28d",
+      "entrySha256": {
+        "manifest.json": "b09e2422d88741a7b195049bc00af8707941e4300b1ed36d33d4ed756c35dabd",
+        "src/main.js": "be6ced0bf46190a0e297712aaa7c30ac277e161ab4f67049468e6f86cd31a6e9",
+        "src/preload.js": "05735edfb9586b35515622bacd14be6428944b4bfdbe422f3a8fdd478bd8a961",
+        "src/renderer.js": "5c0a9ce0cce030e9a957b9817923ddc46138f52439c9a270039d86269549fce9"
+      },
+      "filesCompared": 23,
+      "treeSha256": "8841d12e8156a32b51fbebe322fa837e806c3d46fe8bb3d599813cc6f513a3f6",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "adproqwq/LiteLoaderQQNT-Kemisago",
+      "slug": "Kemisago",
+      "version": "1.0.6",
+      "archive": "adproqwq--LiteLoaderQQNT-Kemisago.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "d669009ee19d0cb976188063110a55d8eaab982cee7cdc2edf6b6034ae07e5c9",
+      "entrySha256": {
+        "main/index.js": "0ec00977a8e605b1cc154a7f7490b17f880a2880a937426fc6028e1d3e8267ba",
+        "manifest.json": "f6698e1dfebe01e8e9e808ccf6dc13276a07b8072ef67eaad524d147f9dd8bb1",
+        "renderer/index.js": "5594630fa97ddc03cea704dcbf5dfa34c6acdd44c8025bc4cf5ab1e14dfac739"
+      },
+      "filesCompared": 9,
+      "treeSha256": "8b77ca34aff14d571faee699caeaed378ab17d457df08a38e9156b1f3058f99d",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [
+          "LiteLoaderQQNT_CheckUpdateModule"
+        ],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "Stapxs/Stapxs-QQ-Lite-Theme",
+      "slug": "border-card-ui-theme",
+      "version": "1.0.7",
+      "archive": "Stapxs--Stapxs-QQ-Lite-Theme.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "cd8c92c82ea7568a9de935d77b0f249c7998bce6364c75fda8ea9526bc5f840b",
+      "entrySha256": {
+        "manifest.json": "d9dc13db5ab6e5d5ddacdf5b68a363da1ab32b488a051b45c3617eac5f693079",
+        "src/main.js": "67d704abebc65314d9a0ba56f5dcb92a32538b68167f05bff0e35c61cba9502e",
+        "src/preload.js": "07a5306240d4b71ab50583eb4bdc9142888be93f0912b1f857c49b26a3995987",
+        "src/renderer.js": "a173e64736d990540de9d73c2ec75a3e079865410925ec9be23691ca0a0a4ae3"
+      },
+      "filesCompared": 21,
+      "treeSha256": "f8e8275cc3a3e765ab28f1873aa69d81740083539ffd1064cc1eca9c3feb685e",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "bakyrd/QQNoFlash",
+      "slug": "qqnoflash",
+      "version": "0.1.0",
+      "archive": "bakyrd--QQNoFlash.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "7b9faa7ae908f3c5f7dcc6f63ce01c4c71a312cbd4d1657d2b3d41966961fc8b",
+      "entrySha256": {
+        "index.js": "5484b2ecf752fe3560269b0ea0de7aa1d714933167c7d6573813d2ad55381665",
+        "manifest.json": "cdf7cefd92f2c5c0367ddb55ea5fbbbbfc6baafea22b350a27b5ee8de3308af2"
+      },
+      "filesCompared": 3,
+      "treeSha256": "32d8084ac22ed59ee2b3641862ec09ac0836ece7b6e6d0ace5ecc0e83a7d46ca",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "WJZ-P/LiteLoaderQQNT-Encrypt-Chat",
+      "slug": "encrypt_chat",
+      "version": "3.0.0",
+      "archive": "WJZ-P--LiteLoaderQQNT-Encrypt-Chat.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "7b559b9d2c834e91e323aac1c1c0f5f7830ff716e2db9206b430c239ae0f7ed7",
+      "entrySha256": {
+        "manifest.json": "00bf04ef1c735673b6a9f83958f752adc7f3e3db785917a5ae9ee6b1f39f97b8",
+        "src/main.js": "d7515dfd0619f1c27d879b3787c9c2007ca791ff3ca028ee23407db00fb9a7a4",
+        "src/preload.js": "95555105bfd58443add13eaea190a795f1f9dd95353622569afea004e621bf99",
+        "src/renderer.js": "c7b0a65095763706008b0d0223387ea31c2bdd530c76ec50c1701eff695ec363"
+      },
+      "filesCompared": 273,
+      "treeSha256": "230e5444076f25e2febc61d4f70f9d50bac51e10a7e2dbbc4135b44dcd21db17",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "WJZ-P/LiteLoaderQQNT-Echo-Message",
+      "slug": "echo_message",
+      "version": "2.0.1",
+      "archive": "WJZ-P--LiteLoaderQQNT-Echo-Message.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "089675bd1d72ec60d1ea6052e4936131e69deed54faeda669a82ff7329d6072f",
+      "entrySha256": {
+        "manifest.json": "51670e5d060312eb00f4b2f4b0ace7b349c4e73a0d9b7e8fb05beafad8e814db",
+        "src/main.js": "aacf4c8aee1ec8d19a1a355d23809e35ee405dbb2ccc186f989cf75eca47b069",
+        "src/preload.js": "a754023802c1132d8a2e5312f3cd7c03ba7f9f3ebd396eabd7e9395ca5d07ce3",
+        "src/renderer.js": "a65930a6518d47ad56198c7cdd3e86623347d1f536fa0517dd079ab0fd2cec18"
+      },
+      "filesCompared": 10,
+      "treeSha256": "ec0e477320c39cba1ccd271f0dffb11db319cf506a5330b2a394dc798f278b97",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [
+          "onLogin"
+        ],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "AliubYiero/LiteLoaderQQNT_HotkeyChangeWindow",
+      "slug": "hotkey_change_window",
+      "version": "1.0.1",
+      "archive": "AliubYiero--LiteLoaderQQNT_HotkeyChangeWindow.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "165fafe7b9c9e15b8d42248031da3ce2ed25234d2fe07e99cb628ccbf741416e",
+      "entrySha256": {
+        "dist/renderer.js": "33d890221d6d35dad4af76069e85a723acf9cc5324a155432dbdac53ed98f5c2",
+        "manifest.json": "8aa1c1480dbfa1786ce40f520bdb0defeffaa2536c15edb38d5efcd04d7041b6"
+      },
+      "filesCompared": 5,
+      "treeSha256": "5bccafa054abef6654e35a753fe34020d47b5c51eccbe7946d477e341ccad37d",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "Bdbmzwsc/LiteLoaderQQNT-Auto-Format-Message",
+      "slug": "auto_format_message",
+      "version": "0.0.1",
+      "archive": "Bdbmzwsc--LiteLoaderQQNT-Auto-Format-Message.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "0b4d973817c8e726ce68e8bc3cf2f2d5ba83df9bc0b92643389c7b52664d4777",
+      "entrySha256": {
+        "manifest.json": "f062d5688cd755a6a2b06f1705385e3be316996bebd538c1eaee97aee943ca80",
+        "src/main.js": "2fd0973b919c6e7184f9b5a3b0d6a1a937350588ed4ca1e374a7598f34daa494",
+        "src/preload.js": "7a53550b180dcb0cb25e508098111526e032f7fc35ec249466e20cb7076f4bbc",
+        "src/renderer.js": "64e96828717e1fb67325041b9ecc17bd622305c9b9fb9dbf96f2f82ff47c6023"
+      },
+      "filesCompared": 5,
+      "treeSha256": "d8f07e091b8c8199689f58da9e439d82f155748cb2971e2ab8143b62e8f1ad70",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "CarlGao4/LL-Sidebar-Simplify",
+      "slug": "sidebar_simplify",
+      "version": "0.2.0",
+      "archive": "CarlGao4--LL-Sidebar-Simplify.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "2d2cec808c60087abecbd796aadb68f6de6b69087ad047d7bff11343546820fb",
+      "entrySha256": {
+        "manifest.json": "ac4adb882b225e97bbcecc822d1eb8137e8fad7646c196d17ca3629dc0cd7916",
+        "src/main.js": "6fe8f9098dbc6562288487d5ed29e3b641ec5e22601a490576a409ab9f9b377c",
+        "src/preload.js": "36bdf608dcda88afe1e5c6def9fe87b36b9a863ee4b19e2d0bac035d7354c210",
+        "src/renderer.js": "d6cf16d396fb166c1368cf2f9c162ba96bcad3afc2aeda94e834f4563faa2983"
+      },
+      "filesCompared": 7,
+      "treeSha256": "3ee82c8ad0e63fccc4d8dcc9f13e08f8e73114377638f7a41aea69299a479584",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [
+          "onLogin"
+        ],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "elegantland/qqMessageBlocker",
+      "slug": "message_blocker",
+      "version": "2.1.2",
+      "archive": "elegantland--qqMessageBlocker.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "088a7b2c11d3aebd376bb423a27c9b79983b1a9630ebbb5825ddffd9d3e96aa6",
+      "entrySha256": {
+        "manifest.json": "b44073257c9a86a90dbf3c0a8d22cd56b25c3872dbeb380ecaa1a8d43ac551d5",
+        "src/main.js": "c1f361e949046a785a57eb9e01676dcaab54e1ce96de5f7b4495ddc02c667926",
+        "src/preload.js": "aa0738b8db2bd9959566c93be74160498cf2479f26e9c770827d3c0cfe860f3f",
+        "src/renderer.js": "769aaf206788c71180037a0e0748ab02222207c788ea259d00c0beb48866a9d3"
+      },
+      "filesCompared": 7,
+      "treeSha256": "c256a847ac1212911742abe9c2cd581839bfc70ca91300f826213e3b1273cfff",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "WJZ-P/LiteLoaderQQNT-Stick-Emoji",
+      "slug": "stick_emoji",
+      "version": "1.0.2",
+      "archive": "WJZ-P--LiteLoaderQQNT-Stick-Emoji.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "81917766b6630a9a78bb321db0a4d6407b6caba142674037342d571d9f746a83",
+      "entrySha256": {
+        "manifest.json": "28405cfb39bcd02202014e6ed133d5c1a5c4f4be7e9a2606e74a9d63ac3fa247",
+        "src/main.js": "9d8b6668521a409ffc608e8400a53703756dfc0088a4508642c713899f8b9cc5",
+        "src/preload.js": "df3d56470ab699fbf7086ea57131ecdee2c20565330ef20b81b3f0f50524eff2",
+        "src/renderer.js": "482bdddef90037b6312d494c0f9adf9636e289779ac924e7ea26ff59f5ecf226"
+      },
+      "filesCompared": 18,
+      "treeSha256": "80c141c2ad343366fbf1887e5bfefb573695b04bbf42b26d627e01c8a8c2a294",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "pasical/Remove-Custom-Bubbles",
+      "slug": "Remove-Custom-Bubbles",
+      "version": "1.1.0",
+      "archive": "pasical--Remove-Custom-Bubbles.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "a3f443b4134a61aa3052fcde38961709f640f231d95533baee00ff07371ceb9d",
+      "entrySha256": {
+        "manifest.json": "c9c303d18db106ebabf7c81fdde35a7a9720ade79c8609ab8b5f48d9fb7c7830",
+        "src/main.js": "1cce161d9871e0767ba581452a35644c2f3ae1dd0ab4e36979825893d0780bd7",
+        "src/preload.js": "983b80d4f230ea18c5aa6bcbf2466f9a4d9079acc1869a5fc28ea9c0101b21d2",
+        "src/renderer.js": "7b6daf112d26049e91ecb1b23e59ca8be6647b8925590e50132cc23d44c35a3e"
+      },
+      "filesCompared": 9,
+      "treeSha256": "5e4554c0876e69fdbd51d48e80d1cb18e607dc0b542d330cd6e0ea23a448e3ce",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "LateDreamXD/llqqnt-custom_msgbub",
+      "slug": "custom_msgbub",
+      "version": "0.1.0-pre",
+      "archive": "LateDreamXD--llqqnt-custom_msgbub.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "62e79c5f0a12966fd3bec46b250ee20a36920b1fc59029fe428cbc546e0226b4",
+      "entrySha256": {
+        "main/index.js": "a33bef0464a6bbecf3ee7468e948fd67812913f35468b0c9ca2bb535ab725ab1",
+        "manifest.json": "8ba41d4fc9b5fe8ddbfea24f61c02ddafbe663fd3e3461432b7198fdd720614b",
+        "preload/index.js": "73be6b73a1edc8ac2e7060c31d2d76150277ebf6bdb7b48a30a90abdd00d0a21",
+        "renderer/index.js": "bdc6ba0795bc233b85985aec5a151bc490f6fd343f79695f7bd9904b24f6a476"
+      },
+      "filesCompared": 11,
+      "treeSha256": "99d47567f3681e1025c47dc1d36bbe427c4fb575345bb67adb29e812ab694396",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [
+          "onLogin"
+        ],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "XCWQW1/LiteLoaderQQNT-Theme-S4U",
+      "slug": "s4u_template",
+      "version": "1.0.0",
+      "archive": "XCWQW1--LiteLoaderQQNT-Theme-S4U.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "e509d3e1aee17a6b9a32576b267aa811289ed26d24691e6a619b88daa7d210ed",
+      "entrySha256": {
+        "dist/main/index.cjs": "b3ca85095a7f979357bd2246dba47d009625c78fae35965ee876cfcd0caa686c",
+        "dist/preload/index.cjs": "4dd82175cbbfa502ca9c3b3960daa7633722d13bd610f3bee264cb0c908ebc74",
+        "dist/renderer/index.js": "6b26bbcd4ee9850fd1e0b19db6d511acbf58c284cc097d28e5348889e484528c",
+        "manifest.json": "8fe4edb945c171a6335a4e21d0f49491acf3a2a9f6fced32bf0deaa9777065d6"
+      },
+      "filesCompared": 32,
+      "treeSha256": "91a0b6da8cca1d1d704dc2520e5fab9df79aefeb6f24dc8ff2148a088147241e",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "ZhouJump/qq-fuck-sidebar",
+      "slug": "fuck_sidebar",
+      "version": "0.1.2",
+      "archive": "ZhouJump--qq-fuck-sidebar.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "93d8c1faf80a8bf3b511c6a10acf6eda5a1867a4b06d81f506be02559c98d853",
+      "entrySha256": {
+        "manifest.json": "aa7b6db89215102c35f80f2a22ab61bf926bed79ddc69dad8be4470beccbdac3",
+        "src/main.js": "9803af1614ddd681f53ba9c756a0c1c328058e9802cc0b097926ddafbe6d9252",
+        "src/preload.js": "fb484170f0a9164e47e48db22a182bc60210dca42c08323cf7c4d250871d37ec",
+        "src/renderer.js": "a545cdb3729c004fe39dae05eda492bfcec068d500ec95395da685503ba67411"
+      },
+      "filesCompared": 8,
+      "treeSha256": "41535c6ea5aafa7937833d6ed7f029e9476803fe513f55e9e6e9d981722a209b",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "JoeYe-233/QQNT-LARGER-Close-Button",
+      "slug": "LARGER_close_button",
+      "version": "0.0.1",
+      "archive": "JoeYe-233--QQNT-LARGER-Close-Button.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "fa980b4494757592166f5f8bb158b8aa658b6a9501e11d1effb169efa517276f",
+      "entrySha256": {
+        "manifest.json": "b3a1659bb4cb42f28f1007e8a0a4fe3da29c5d8daade2bff401ec86e0f595c24",
+        "src/preload.js": "1706980ab81ca4d616ef691942cc42123aea3770fb80b268481a8feb5ffe5301"
+      },
+      "filesCompared": 5,
+      "treeSha256": "760ebe0ad35a9fc9c804743d1f5ab11905cd0df467b726a95da3d184e8a3257a",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    },
+    {
+      "repo": "0-don/LiteLoaderQQNT-i18n",
+      "slug": "liteloaderqqnt-i18n",
+      "version": "1.0.0",
+      "archive": "0-don--LiteLoaderQQNT-i18n.zip",
+      "phases": [
+        "archive",
+        "stage",
+        "applyPending",
+        "readManifest",
+        "scan",
+        "entryHashes",
+        "retainedFiles",
+        "metadataReview"
+      ],
+      "sha256": "4b5d1e874d9a483134557f3c2141bb330d8f0d7cc1203e1338342aa6c3a0dc8a",
+      "entrySha256": {
+        "dist/src/main.js": "010afb5ea694e2e88e387bbb0a6f8e933c717edb5e92508d7528c225e5cc81cc",
+        "dist/src/preload.js": "8f73e6716bb02f6fbb0ba302f07512b32abf56dc8abb4a6127628a35266e92ae",
+        "dist/src/renderer.js": "c13339b3467cc6ad810a144a345a18382cab0dec7a183a6cc5578d540874f91e",
+        "manifest.json": "e088594d290ae05f0a7422ce1c256de629fe683200f78ff163abecf592fb70ab"
+      },
+      "filesCompared": 8,
+      "treeSha256": "6a2530d77fa4ec8baec8777d3957914b7a644f349e801e1dd48814259ceaf21a",
+      "normalizedSingularAuthor": false,
+      "review": {
+        "declaredPlugins": [],
+        "outsidePackSet": [],
+        "unsupportedMainHookExports": [],
+        "entryPluginReferencesNotDeclared": [],
+        "literalNpmImports": [],
+        "warnings": []
+      },
+      "ok": true
+    }
+  ]
+}

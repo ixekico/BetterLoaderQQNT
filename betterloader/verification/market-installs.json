@@ -1,0 +1,531 @@
+{
+  "scope": "market download, digest, dependency staging, apply and discovery",
+  "pluginCodeExecuted": false,
+  "total": 71,
+  "passed": 71,
+  "checked": 71,
+  "results": [
+    {
+      "slug": "anti_recall",
+      "version": "0.3.0",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "audio_sender",
+      "version": "1.0.4",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "auto_format_message",
+      "version": "0.0.1",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "background_plugin",
+      "version": "0.2.24-betterloader.1",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "border-card-ui-theme",
+      "version": "1.0.7",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "brevity-btn",
+      "version": "1.1.0-beta.3",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "CanCanNeed",
+      "version": "0.3.0",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "change_summary",
+      "version": "3.0.0",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "chronocat-local-engines",
+      "version": "0.2.19-local.1",
+      "platform": "win32",
+      "dependencies": [],
+      "variantOf": "chronocat",
+      "name": "Chronocat · 本地引擎宿主",
+      "ready": true
+    },
+    {
+      "slug": "chronocat-media-local",
+      "version": "0.2.19-wav.1",
+      "platform": "win32",
+      "dependencies": [
+        "chronocat-local-engines"
+      ],
+      "variantOf": "chronocat-engine-media",
+      "name": "Chronocat Media · WAV 转 SILK",
+      "ready": true
+    },
+    {
+      "slug": "consent",
+      "version": "0.1.0",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "custom_css",
+      "version": "0.2.0-beta.3",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "custom_msgbub",
+      "version": "0.1.0-pre.betterloader.1",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "deepl_plugin",
+      "version": "1.2.4",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "DemoMode",
+      "version": "2.2.3",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "echo_message",
+      "version": "2.0.1",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "editor_auto_script",
+      "version": "0.1.0",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "eencode-text",
+      "version": "2.1.4-text.1",
+      "platform": "win32",
+      "dependencies": [
+        "euphony-message-model"
+      ],
+      "variantOf": "eencode",
+      "name": "歪比巴卜 · 文本编解码",
+      "ready": true
+    },
+    {
+      "slug": "emojifix",
+      "version": "0.2.1",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "encrypt_chat",
+      "version": "3.0.0",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "euphony-message-model",
+      "version": "1.1.1-local.1",
+      "platform": "win32",
+      "dependencies": [],
+      "variantOf": "euphony",
+      "name": "Euphony · 本地消息模型",
+      "ready": true
+    },
+    {
+      "slug": "fuck_sidebar",
+      "version": "0.1.2",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "gpt_reply",
+      "version": "v2.0.1",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "hotkey_change_window",
+      "version": "1.0.1",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "image_search",
+      "version": "0.2.1",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "justf5",
+      "version": "0.1.0",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "Kemisago",
+      "version": "1.0.6",
+      "platform": "win32",
+      "dependencies": [
+        "LiteLoaderQQNT_CheckUpdateModule"
+      ],
+      "ready": true
+    },
+    {
+      "slug": "kill-update",
+      "version": "0.1.6",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "LARGER_close_button",
+      "version": "0.0.1",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "lib_moremenu",
+      "version": "1.0.0",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "link_preview",
+      "version": "0.1.3",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "lite_loader_qqnt_force_exit",
+      "version": "1.0.0",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "lite_tools",
+      "version": "2.33.14",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "liteloader-star-wand",
+      "version": "0.2.0",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "LiteLoaderQQNT_CheckUpdateModule",
+      "version": "1.7.1",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "LiteLoaderQQNT-Esc-Shortcut-Key",
+      "version": "0.3.0-beta.3",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "LiteLoaderQQNT-HK-Theme",
+      "version": "1.0.6",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "liteloaderqqnt-i18n",
+      "version": "1.0.0",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "LLPangu",
+      "version": "1.0.3",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "LLQQCleaner",
+      "version": "1.0.1",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "markdown_it",
+      "version": "2.4.1",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "media_local_view",
+      "version": "0.1.15",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "merge_messages",
+      "version": "0.1.0",
+      "platform": "win32",
+      "dependencies": [
+        "euphony"
+      ],
+      "requiresInstalled": "euphony",
+      "ready": true
+    },
+    {
+      "slug": "message_blocker",
+      "version": "2.1.2",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "Message_Save",
+      "version": "1.1.1",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "momotalk_theme",
+      "version": "4.0.1",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "more_materials",
+      "version": "1.1.2",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "mspring-theme",
+      "version": "2.1.1-beta.3",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "native-menu",
+      "version": "1.0.7",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "nostalgic",
+      "version": "1.1.11",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "PGP_Encryption",
+      "version": "0.2.1",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "plugin_remove_suffix",
+      "version": "0.1.5",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "purlfy",
+      "version": "0.3.6",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "qqnoflash",
+      "version": "0.1.0",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "qqntnotips",
+      "version": "1.1.0",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "qqsss",
+      "version": "1.0.2",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "qr_code",
+      "version": "1.4.0-beta.3",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "QuicklyRemoveConversations",
+      "version": "1.2.2",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "QuickReply",
+      "version": "1.1.1",
+      "platform": "win32",
+      "dependencies": [
+        "LiteLoaderQQNT_CheckUpdateModule"
+      ],
+      "ready": true
+    },
+    {
+      "slug": "Remove-Custom-Bubbles",
+      "version": "1.1.0",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "s4u_template",
+      "version": "1.0.0",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "sidebar_simplify",
+      "version": "0.2.0",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "socket_qqnt",
+      "version": "1.0.1",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "starrail_ui",
+      "version": "0.2.1",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "stick_emoji",
+      "version": "1.0.2",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "telegram_chat",
+      "version": "0.1.0",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "telegram_theme",
+      "version": "4.5.3",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "text_to_speech",
+      "version": "0.7.5",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "transitio",
+      "version": "1.1.3",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "wakatime",
+      "version": "0.1.3",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    },
+    {
+      "slug": "window_on_top",
+      "version": "0.2.0-beta.3",
+      "platform": "win32",
+      "dependencies": [],
+      "ready": true
+    }
+  ],
+  "projects": {
+    "total": 89,
+    "installationVerified": 66,
+    "pending": 23
+  },
+  "scopedPackagesPassed": 4
+}

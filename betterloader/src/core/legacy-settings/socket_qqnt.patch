@@ -1,0 +1,10 @@
+Index: src/renderer.js
+===================================================================
+--- src/renderer.js
++++ src/renderer.js
+@@ -7,5 +7,4 @@
+     callback(io)
+ }
+-executeWhenIoLoaded()
+ window.executeWhenIoLoaded = executeWhenIoLoaded
+ 
