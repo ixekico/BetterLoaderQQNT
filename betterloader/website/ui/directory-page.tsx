@@ -18,7 +18,7 @@ function Intro({ core, onBrowse }: Pick<DirectoryProps, 'onBrowse'> & { core: Do
                 <div className="page-width home-hero">
                     <div className="home-copy">
                         <h1 id="home-title">BetterLoader</h1>
-                        <p>LiteLoaderQQNT 的独立维护分支。<br />在 QQ 设置里安装、启停和管理插件。</p>
+                        <p>独立的 QQNT 插件框架。<br />在 QQ 设置里安装、启停和管理插件。</p>
                         <div className="home-actions">
                             <Button render={<a href={'downloads/' + core.filename} download />} nativeButton={false} role="link" size="lg" shape="pill">
                                 <DownloadIcon aria-hidden />下载 BetterLoader</Button>

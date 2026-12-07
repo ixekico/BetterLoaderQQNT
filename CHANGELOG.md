@@ -1,5 +1,12 @@
 # 更新记录
 
+## v0.0.2
+
+- 修复轻量工具箱的「显示消息发送时间」。开关和格式变化会更新已加载的消息，与连续消息合并同时使用时也能显示。
+- 官网首页使用独立 QQNT 插件框架的介绍，页脚保留对 LiteLoaderQQNT 的致谢。
+
+已经安装轻量工具箱 2.33.14 的用户，升级框架后用「安装本地插件」重新导入[原版 ZIP](https://github.com/xiyuesaves/lite-tools/releases/download/v2.33.14/lite_tools_v4.zip)。安装器会应用新版适配，继续使用原配置。
+
 ## v0.0.1
 
 - 提供 Windows、macOS 和 Linux 的安装脚本，可在支持的 QQNT 安装上启用框架，并提供升级、回退和卸载。

@@ -150,7 +150,7 @@ export function Site({ base, brandUrl, books, sourceFile, repositoryUrl, content
         <footer className="page-width site-footer"><nav aria-label="项目资源">
             <a href={repositoryUrl}>GitHub 仓库</a>
             {sourceFile && <a download href={base + 'downloads/' + sourceFile}>下载源码</a>}
-            <a href="https://github.com/LiteLoaderQQNT/LiteLoaderQQNT">LiteLoaderQQNT 上游</a>
+            <a href="https://github.com/LiteLoaderQQNT/LiteLoaderQQNT">致谢 LiteLoaderQQNT</a>
         </nav></footer>
     </>;
 }

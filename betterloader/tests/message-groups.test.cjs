@@ -20,7 +20,7 @@ test('compact message groups follow virtual-list order, sender identity and chat
             .avatar-span { width:32px; height:32px } .user-name { height:15px }
             .msg-content-container { display:inline-block; padding:4px 10px; border-radius:16px; background:#ddd }
         </style><div id="app"><div class="ml-list" id="list" role="log"></div></div>` });
-        const files = ['toolbox-message-groups.mjs','toolbox-list-mount.mjs','toolbox-group-avatar.mjs','toolbox-appearance.mjs','toolbox-unread.mjs'];
+        const files = ['toolbox-message-groups.mjs','toolbox-list-mount.mjs','toolbox-group-avatar.mjs','toolbox-message-time.mjs','toolbox-appearance.mjs','toolbox-unread.mjs'];
         const file = pathname.startsWith('/src/common/chat-style/') || files.includes(pathname.slice(1)) ?
             'src/common/chat-style/' + path.posix.basename(pathname) : pathname.slice(1);
         if (!files.some(name => file === 'src/common/chat-style/' + name) &&
@@ -298,4 +298,44 @@ test('compact message groups follow virtual-list order, sender identity and chat
         assert.deepEqual(await page.evaluate(() => window.saved),{groups:false,floating:true,keepTime:false});
     });
     assert.deepEqual(errors,[]);
+    await t.test('show message time updates mounted rows without making group separators visible', async () => {
+        await page.goto(origin+'/?fixture=message-time#/main/message');
+        const stamp = new Date(2026,11,7,15,24,36).getTime();
+        await page.evaluate(async stamp => {
+            const original = document.querySelector('#list');
+            for (const id of ['first','second']) {
+                const item = document.createElement('article');
+                item.id=id; item.className='ml-item'; item.dataset.senderUid='same';
+                item.innerHTML='<div class="message"><div class="message__timestamp">QQ separator</div><div class="message-container"><div class="user-name">测试</div><div class="message-content__wrapper"><div class="msg-content-container">测试消息</div></div></div></div>';
+                original.append(item);
+            }
+            const { installAppearance } = await import('/src/common/chat-style/toolbox-appearance.mjs');
+            const { noteMessageTime } = await import('/src/common/chat-style/toolbox-message-time.mjs');
+            document.querySelector('#first .message').__VUE__=[{props:{msgRecord:{msgTime:String(stamp/1000)}}}];
+            noteMessageTime(document.querySelector('#second .message'),stamp + 1000);
+            const message={mergeMessage:true,mergeMessageKeepTime:false,showMsgTime:false,showMsgTimeFormat:'220',showMsgTimeDateFormat:'000'};
+            installAppearance(async () => ({message}), apply => {
+                window.changeTime = patch => { Object.assign(message,patch); apply({message}); };
+            });
+        },stamp);
+        const times = page.locator('time[data-bl-toolbox-time]');
+        await expect(page.locator('#second')).toHaveAttribute('data-lt-group','last');
+        await expect(times).toHaveCount(0);
+        await page.evaluate(() => changeTime({showMsgTime:true}));
+        await expect(times).toHaveText(['15:24','15:24']);
+        await expect(times.first()).toBeVisible();
+        await expect(times.nth(1)).toBeVisible();
+        await expect(page.locator('#second .message__timestamp')).toBeHidden();
+        await page.evaluate(() => changeTime({showMsgTimeFormat:'222',showMsgTimeToSenderName:true}));
+        await expect(times).toHaveText(['15:24:36','15:24:37']);
+        await expect(page.locator('#first .user-name time')).toBeVisible();
+        await expect(page.locator('#second .message-content__wrapper time')).toBeVisible();
+        await page.evaluate(() => changeTime({showMsgElapsedTime:true}));
+        await expect(times.first()).toHaveText(/前|刚刚/);
+        await page.evaluate(() => { document.querySelector('#second').id='recycled'; });
+        await expect(page.locator('#recycled time')).toHaveCount(0);
+        await page.evaluate(() => changeTime({showMsgTime:false}));
+        await expect(times).toHaveCount(0);
+        assert.deepEqual(errors,[]);
+    });
 });

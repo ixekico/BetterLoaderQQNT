@@ -5,7 +5,7 @@
 <h1 align="center">BetterLoaderQQNT</h1>
 
 <p align="center">
-  <a href="betterloader/package.json"><img src=".github/readme/badge-version.svg" alt="版本 v0.0.1"></a>
+  <a href="betterloader/package.json"><img src=".github/readme/badge-version.svg" alt="版本 v0.0.2"></a>
   <a href="https://github.com/ixekico/BetterLoaderQQNT/actions/workflows/syntax-check.yml"><img src="https://github.com/ixekico/BetterLoaderQQNT/actions/workflows/syntax-check.yml/badge.svg" alt="持续集成：GitHub Actions"></a>
   <a href="LICENSE"><img src=".github/readme/badge-license.svg" alt="许可证：MIT"></a>
   <a href="betterloader/docs/install.md"><img src=".github/readme/badge-platform.svg" alt="支持 Windows、macOS 和 Linux"></a>

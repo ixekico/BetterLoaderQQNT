@@ -1,12 +1,12 @@
 {
   "name": "betterloader-qqnt",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "private": true,
-  "description": "LiteLoaderQQNT 独立维护分支 / 本地开发预览",
+  "description": "独立的 QQNT 插件框架和插件管理器",
   "main": "./src/main.js",
   "types": "./types/index.d.ts",
   "license": "MIT",
-  "author": "LiteLoaderQQNT and BetterLoaderQQNT contributors",
+  "author": "BetterLoaderQQNT contributors",
   "packageManager": "pnpm@11.19.0",
   "engines": {
     "node": ">=22.12.0"

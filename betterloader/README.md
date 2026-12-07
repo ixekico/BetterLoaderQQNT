@@ -1,6 +1,6 @@
 # BetterLoaderQQNT
 
-BetterLoader 是 LiteLoaderQQNT 的独立维护分支，沿用 v4 插件清单。下载并解压核心 ZIP，Windows 打开 `Install.cmd`，Linux 运行 `sh ./Install.sh`，macOS 打开 `Install.command`。脚本自动查找原版 QQ 并配置入口，升级、回退和卸载保留插件与配置。[安装指南](docs/install.md)
+BetterLoader 是独立的 QQNT 插件框架，支持 v4 插件清单。下载并解压核心 ZIP，Windows 打开 `Install.cmd`，Linux 运行 `sh ./Install.sh`，macOS 打开 `Install.command`。脚本自动查找原版 QQ 并配置入口，升级、回退和卸载保留插件与配置。[安装指南](docs/install.md)
 
 ## 在本地使用
 
@@ -31,6 +31,6 @@ pnpm preview
 
 `dist/downloads/` 含可分发的核心与维护插件，`dist/site/` 是官网和静态市场。单独放在 `local-packages/` 的社区包只用于本地核验，不随官网发布。运行 `node tools/check-community.cjs` 可对本地锁定包重跑暂存与扫描。
 
-## 来源
+## 致谢
 
-基于 [LiteLoaderQQNT](https://github.com/LiteLoaderQQNT/LiteLoaderQQNT) 提交 `1a8c9707c3673e0491445a1d6d7a86f0a1aa8000`，并从本工作区已有 Git 树 `651f8b0bf631427db64ba5dcac18fee88403efa6` 找回早期维护版。核心保留上游 MIT 许可；每个维护插件各自附有 LICENSE、NOTICE、UPSTREAM 和使用说明。独立项目，不是原官网或腾讯的发布版本。
+感谢 [LiteLoaderQQNT](https://github.com/LiteLoaderQQNT/LiteLoaderQQNT) 项目及其贡献者。框架保留相关 MIT 许可和版权声明。每个维护插件各自附有 LICENSE、NOTICE、UPSTREAM 和使用说明。

@@ -1,6 +1,7 @@
 // The channel carries invalidations and a list of confirmed visual effects, never chat content.
 import { watchUnread } from './toolbox-unread.mjs';
 import { watchMessageGroups } from './toolbox-message-groups.mjs';
+import { watchMessageTimes } from './toolbox-message-time.mjs';
 import { watchList } from './toolbox-list-mount.mjs';
 const list = ':is(.recent-contact, .recent-contact-list, .two-col-layout__aside)';
 const sender = ':is(.user-name, .message-name, .message-sender, .message-container .msg-content-container > .message-header)';
@@ -49,7 +50,7 @@ export function installAppearance(read, onOptions) {
             }
         }`;
     let sheet, inChat = false, generation = 0, channel, input, start, stopUnread, stopGroups, escapeGuard;
-    let routeKey, stopDiscovery, groupsFloat, ended = false;
+    let routeKey, stopDiscovery, groupsFloat, messageTimes, ended = false;
     const narrow = matchMedia('(max-width:700px)');
     let back = false, drag = false;
     const confirmed = new Set();
@@ -121,6 +122,12 @@ export function installAppearance(read, onOptions) {
             escapeGuard.abort(); escapeGuard = undefined;
         }
         if (!inChat) return;
+        if (options.message?.showMsgTime) {
+            if (messageTimes) messageTimes.update(options.message);
+            else messageTimes = watchMessageTimes(options.message);
+        } else if (messageTimes) {
+            messageTimes.stop(); messageTimes = undefined;
+        }
         const flags = visualFlags(options);
         const merge = !standalone && !!options.message?.mergeMessage;
         if (!standalone) root.toggleAttribute('data-lt-keep-time', !!options.message?.mergeMessageKeepTime);
@@ -166,6 +173,7 @@ export function installAppearance(read, onOptions) {
         input?.abort(); input = undefined; release();
         stopUnread?.(); stopUnread = undefined;
         stopGroups?.(); stopGroups = undefined;
+        messageTimes?.stop(); messageTimes = undefined;
         escapeGuard?.abort(); escapeGuard = undefined;
         if (!standalone) root.removeAttribute('data-lt-keep-time');
         channel?.close(); channel = undefined;

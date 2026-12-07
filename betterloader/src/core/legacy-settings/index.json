@@ -72,6 +72,7 @@
       "src/render_modules/toolbox-unread.mjs": "common/chat-style/toolbox-unread.mjs",
       "src/render_modules/toolbox-list-mount.mjs": "common/chat-style/toolbox-list-mount.mjs",
       "src/render_modules/toolbox-message-groups.mjs": "common/chat-style/toolbox-message-groups.mjs",
+      "src/render_modules/toolbox-message-time.mjs": "common/chat-style/toolbox-message-time.mjs",
       "src/render_modules/toolbox-group-avatar.mjs": "common/chat-style/toolbox-group-avatar.mjs"
     }
   },

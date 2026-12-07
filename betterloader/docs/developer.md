@@ -23,7 +23,7 @@
 | preload | CommonJS | 有需要时向页面暴露一个小接口 |
 | main | CommonJS | 处理窗口级能力和需要特权的本地操作 |
 
-`onSettingWindowCreated(view)` 可能重复触发。在 view 内查找控件，不往 document 重复挂监听。主进程仍提供 `onBrowserWindowCreating` 与 `onBrowserWindowCreated`。本分支不提供全局宿主 IPC 监听、账号登录探测和远程目录自动装包。
+`onSettingWindowCreated(view)` 可能重复触发。在 view 内查找控件，不往 document 重复挂监听。主进程仍提供 `onBrowserWindowCreating` 与 `onBrowserWindowCreated`。BetterLoader 的插件接口不提供全局宿主 IPC 监听、账号登录探测和远程目录自动装包。
 
 主进程的 `config.get/set` 是同步接口，批量异步使用 `config.setAsync`；渲染进程的 `config.get/set` 返回 Promise。单插件启停使用 `plugin.setEnabled(slug, enabled)`，全局开关使用 `plugin.setGlobalEnabled(enabled)`。旧接口 `plugin.disable(slug, undone)` 的第二个参数表示撤销禁用。API 类型位于 `types/index.d.ts`。
 

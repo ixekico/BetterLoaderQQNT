@@ -13,7 +13,7 @@ body:
     attributes:
       label: 版本和系统
       description: 填写 BetterLoader 版本、QQ 完整构建号及操作系统。
-      placeholder: BetterLoader v0.0.1，QQ 9.9.xx-xxxxx，Windows 11 x64
+      placeholder: BetterLoader v0.0.2，QQ 9.9.xx-xxxxx，Windows 11 x64
     validations:
       required: true
   - type: textarea

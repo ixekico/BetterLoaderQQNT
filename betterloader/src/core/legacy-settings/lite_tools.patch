@@ -591,11 +591,14 @@ Index: src/render_modules/observerMessageList.js
 ===================================================================
 --- src/render_modules/observerMessageList.js
 +++ src/render_modules/observerMessageList.js
-@@ -1,2 +1,3 @@
+@@ -1,3 +1,5 @@
+-import { options, updateOptions } from "./options.js";
 +import { bindRenderedSender } from "./toolbox-message-groups.mjs";
- import { options, updateOptions } from "./options.js";
++import { noteMessageTime } from "./toolbox-message-time.mjs";
++import { options } from "./options.js";
  import { messageRecall } from "./messageRecall.js";
-@@ -30,10 +31,4 @@
+ import { forwardMessage } from "./nativeCall.js";
+@@ -30,10 +32,4 @@
  
  /**
 - * 历史消息合并状态
@@ -606,7 +609,31 @@ Index: src/render_modules/observerMessageList.js
 -/**
   * 匹配链接正则
   * @type {RegExp}
-@@ -86,14 +81,8 @@
+@@ -48,13 +44,4 @@
+ 
+ /**
+- * 时间格式映射
+- * @type {Object}
+- */
+-const TIME_FORMAT_MAPPING = {
+-  1: "numeric",
+-  2: "2-digit",
+-};
+-
+-/**
+  * 获取当前peer
+  */
+@@ -62,9 +49,4 @@
+ 
+ /**
+- * 获取当前时间显示方案
+- */
+-let showMsgElapsedTime = options.message.showMsgElapsedTime;
+-
+-/**
+  * 处理当前可见的消息列表
+  */
+@@ -86,14 +68,8 @@
    }
  
 -  const msgMergerMap = new Map();
@@ -621,7 +648,7 @@ Index: src/render_modules/observerMessageList.js
 -    const prevItem = msgListRef.curMsgs[index - 1];
      // 当前消息元素
      const messageEl = document.querySelector(`[id="${item.id}"] .message`);
-@@ -106,54 +95,6 @@
+@@ -106,54 +82,9 @@
      }
  
 -    // 消息合并逻辑
@@ -652,8 +679,10 @@ Index: src/render_modules/observerMessageList.js
 -        const arrayLength = array.length;
 -        msgElMergeType = new Map(array.splice(0, arrayLength - arrayLength * 0.1));
 -      }
--    }
-+    if (messageEl) bindRenderedSender(messageEl, item.id, msgRecord?.senderUid || msgRecord?.senderUin, !!msgRecord?.anonymousExtInfo?.anonymousNick);
++    if (messageEl) {
++      bindRenderedSender(messageEl, item.id, msgRecord?.senderUid || msgRecord?.senderUin, !!msgRecord?.anonymousExtInfo?.anonymousNick);
++      noteMessageTime(messageEl, msgRecord?.msgTime);
+     }
    }
 -
 -  // 计算消息合并后的头像浮动高度
@@ -677,13 +706,62 @@ Index: src/render_modules/observerMessageList.js
 -  });
  }
  
-@@ -295,4 +236,5 @@
+@@ -295,4 +226,6 @@
    if (target?.classList?.contains?.("message")) {
      const messageEl = target;
++    noteMessageTime(messageEl, msgRecord?.msgTime);
 +    bindRenderedSender(messageEl, msgRecord?.msgId, msgRecord?.senderUid || msgRecord?.senderUin, !!msgRecord?.anonymousExtInfo?.anonymousNick);
      if (messageEl) {
        if (chatTypes.includes(msgRecord?.chatType)) {
-@@ -500,12 +442,4 @@
+@@ -401,47 +334,4 @@
+         }
+ 
+-        // 插入消息时间
+-        if (slotEl && options.message.showMsgTime) {
+-          if (!messageEl.querySelector(".lite-tools-time")) {
+-            const find = (msgRecord?.msgTime ?? 0) * 1000;
+-            if (find) {
+-              const showTime = options.message.showMsgElapsedTime ? autoTime(find) : absTime(find);
+-
+-              // 完整时间
+-              const fullTime = new Intl.DateTimeFormat("zh-CN", {
+-                timeStyle: "full",
+-                dateStyle: "full",
+-              }).format(new Date(find));
+-
+-              const newTimeEl = document.createElement("div");
+-              newTimeEl.innerText = showTime;
+-              newTimeEl.title = `${fullTime}`;
+-              newTimeEl.setAttribute("time", showTime);
+-              newTimeEl.setAttribute("data-date", find);
+-              newTimeEl.classList.add("lite-tools-time");
+-
+-              /**
+-               * @type {Element}
+-               */
+-              const senderNameEl = messageEl.querySelector(".user-name");
+-              if (options.message.showMsgTimeToSenderName && senderNameEl) {
+-                senderNameEl.classList.add("disabled-send-time");
+-                if (messageEl.querySelector(".message-container--self") && !options.message.selfMsgToLeft) {
+-                  if (messageEl.querySelector(".q-tag")) {
+-                    senderNameEl.classList.add("self-and-tag");
+-                    senderNameEl.insertAdjacentElement("beforeend", newTimeEl);
+-                  } else {
+-                    senderNameEl.insertAdjacentElement("afterbegin", newTimeEl);
+-                  }
+-                } else {
+-                  senderNameEl.insertAdjacentElement("beforeend", newTimeEl);
+-                }
+-              } else {
+-                slotEl.appendChild(newTimeEl);
+-              }
+-            }
+-          }
+-        }
+-
+         // 插入+1按钮
+         if (slotEl && options.message.replaceBtn && !msgRecord?.lite_tools_recall) {
+@@ -500,12 +390,4 @@
          }
  
 -        // 连续消息合并
@@ -696,7 +774,7 @@ Index: src/render_modules/observerMessageList.js
 -
          // 添加url预览信息
          if (options.message.previreUrl.enabled) {
-@@ -577,126 +511,4 @@
+@@ -577,126 +459,4 @@
  
  /**
 - * 判断当前消息是不是子消息
@@ -823,7 +901,7 @@ Index: src/render_modules/observerMessageList.js
 -/**
   * 初始化监听器
   */
-@@ -716,9 +528,2 @@
+@@ -716,9 +476,2 @@
  }
  initObserver();
 -
